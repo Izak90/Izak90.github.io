@@ -1,0 +1,7 @@
+﻿{
+  "name": "isaac-lopes-cv",
+  "private": true,
+  "scripts": { "pdf": "node tools/export-pdf.cjs" },
+  "devDependencies": { "@playwright/test": "1.65.1" }
+}
+
