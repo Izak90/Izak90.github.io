@@ -22,4 +22,6 @@ Os downloads são ficheiros PDF pré-gerados: não exigem instalação de depend
 
 CV de duas páginas A4, numa única coluna, com texto selecionável, contactos no corpo do documento e títulos convencionais. Sem fotografias, gráficos de competências ou tabelas. Inclui resumo, competências, realizações, experiência por ordem cronológica inversa, formação e certificações. A leitura varia conforme o sistema ATS; não há garantia universal de classificação ou parsing.
 
+A primeira página reúne o resumo, as competências e as duas funções Java mais recentes. A segunda continua a experiência e apresenta realizações, certificação e formação. Cada função identifica empregador, cliente e datas; a função interna da Universidade EDP identifica a entidade. O site apresenta as duas experiências recentes abertas e o download do PDF junto à apresentação inicial.
+
 As realizações não incluem métricas não fornecidas. A versão/data/identificador da certificação OCA não foram indicados. O cargo mais recente mantém a data «Fev 2025 – Presente» do CV fornecido.

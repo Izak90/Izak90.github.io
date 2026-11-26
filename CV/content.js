@@ -7,23 +7,25 @@ window.cvContent = {
     explore: 'Explorar percurso', download: 'Descarregar CV em PDF', pdfLabel: 'CV para candidaturas', pdfNote: 'PDF A4 com texto selecionável, numa só coluna e com secções completas.',
     focus: 'O MEU FOCO', verbs: 'Construir.<br>Integrar.<br><em>Evoluir.</em>', certification: 'Certificação',
     headings: ['Resumo profissional', 'Competências essenciais', 'Principais realizações', 'Experiência profissional', 'Formação académica', 'Certificações'],
-    summary: 'Java Backend Developer com experiência em aplicações empresariais nos setores da energia, banca e administração pública. Especializado em Java 8/11/17, Spring Boot, Quarkus e arquiteturas de microserviços, com experiência em integração de sistemas legados e projetos de migração. Combino desenvolvimento backend com liderança de equipas, mentoria, revisão de código e práticas Agile. Experiência em pipelines de CI/CD com Jenkins e GitHub Actions e deployments em Oracle WebLogic. Utilizo inteligência artificial (IA) como apoio para acelerar o desenvolvimento e melhorar processos, aplicando esta abordagem na criação e evolução deste website de CV bilingue.',
+    summary: 'Java Backend Developer nos setores da energia, banca e administração pública. Experiência com Java, Spring Boot e Quarkus, migração para microserviços e integração REST/SOAP. Combino desenvolvimento backend com liderança de equipas, mentoria e práticas de qualidade e entrega contínua.',
+    labels: { employer: 'Empregador', client: 'Cliente', organisation: 'Entidade', data: 'Dados', services: 'Serviços', primary: 'Especialização', additional: 'Ferramentas e práticas' },
     all: 'Todas', categories: ['Backend', 'Entrega & qualidade', 'Equipas'], count: 'grupos de competências apresentados.',
     skills: [
-      ['Linguagens e frameworks', 'Java 8, 11 e 17; Spring Boot; Quarkus; Vaadin; T-SQL; PL/SQL; C# .NET', 'backend'],
-      ['Arquitetura e dados', 'Microserviços; REST APIs; SOAP; arquitetura orientada a eventos; Oracle SOA Suite; Oracle Database; SQL Server; MongoDB', 'backend'],
-      ['DevOps e ferramentas', 'Jenkins; GitHub Actions; Docker; Kubernetes; Git; WebLogic; Kafka UI; Log Analytics; Sonar; Nexus; Swagger / OpenAPI', 'delivery'],
+      ['Linguagens', 'Java 8, 11 e 17; T-SQL; PL/SQL; C# .NET', 'backend'],
+      ['Frameworks', 'Spring Boot; Quarkus; Vaadin', 'backend'],
+      ['Arquitetura e integração', 'Microserviços; APIs REST; SOAP; arquitetura orientada a eventos; Oracle SOA Suite; Swagger / OpenAPI', 'backend'],
+      ['Bases de dados', 'Oracle Database; SQL Server; MongoDB', 'backend'],
+      ['Entrega e ferramentas', 'Jenkins; GitHub Actions; Docker; Kubernetes; Git; WebLogic; Kafka UI; Log Analytics; Sonar; Nexus', 'delivery'],
       ['Qualidade de software', 'Testes unitários, de integração, performance, regressão e APIs; revisão de código', 'delivery'],
-      ['Desenvolvimento assistido por IA', 'Inteligência artificial aplicada à aceleração do desenvolvimento e à melhoria de processos; aplicação prática neste website de CV bilingue', 'delivery'],
+      ['Desenvolvimento assistido por IA', 'Inteligência artificial aplicada à aceleração do desenvolvimento e à melhoria de processos', 'delivery'],
       ['Liderança e metodologias', 'Coordenação de equipas; mentoria; comunicação com stakeholders; resolução de conflitos; priorização; Scrum; Kanban', 'people'],
       ['Idiomas', 'Português: nativo; Inglês: fluente', 'people']
     ],
     achievements: [
-      ['Migração para microserviços', 'Colaborei na migração de uma aplicação monolítica da EDP para microserviços, desenvolvendo serviços com Quarkus e Spring Boot e assegurando a integração do backend.'],
-      ['Automatização da entrega', 'Utilizei pipelines Jenkins e, posteriormente, GitHub Actions para simplificar os workflows de CI/CD na EDP.'],
-      ['Liderança e modernização', 'Liderei uma equipa de desenvolvimento na Autoridade Tributária e Aduaneira, coordenando prioridades com Kanban e contribuindo para a evolução de aplicações e integrações REST/SOAP.'],
-      ['Desempenho e qualidade', 'Otimizei o acesso a SQL Server e MongoDB e implementei testes unitários e de integração no projeto EDP.'],
-      ['IA aplicada ao desenvolvimento', 'Criei e evoluí este website de CV com apoio de IA, desde a implementação ao conteúdo em português e inglês e à geração de PDFs para candidaturas, como exemplo prático de aceleração e melhoria do processo de desenvolvimento.']
+      ['Modernização · EDP', 'Contributo para a migração de uma aplicação monolítica para microserviços com Quarkus e Spring Boot.'],
+      ['Entrega · EDP', 'Utilização de Jenkins e GitHub Actions para simplificar os workflows de CI/CD.'],
+      ['Liderança · Autoridade Tributária', 'Coordenação de equipa com Kanban e contributo para a evolução de aplicações e integrações REST/SOAP.'],
+      ['Qualidade · EDP', 'Otimização do acesso a SQL Server e MongoDB e implementação de testes unitários e de integração.'],
     ],
     jobs: [
       ['Java Backend Developer', 'Autoridade Tributária e Aduaneira | Minsait', 'Fev 2025 – Presente', [
@@ -54,23 +56,25 @@ window.cvContent = {
     explore: 'Explore my experience', download: 'Download CV as PDF', pdfLabel: 'Application CV', pdfNote: 'Single-column A4 PDF with selectable text and complete sections.',
     focus: 'MY FOCUS', verbs: 'Build.<br>Integrate.<br><em>Evolve.</em>', certification: 'Certification',
     headings: ['Professional Summary', 'Core Skills', 'Key Achievements', 'Professional Experience', 'Education', 'Certifications'],
-    summary: 'Java Backend Developer with experience building enterprise applications in energy, banking and public administration. Skilled in Java 8/11/17, Spring Boot, Quarkus and microservices architecture, with a background in legacy system integration and migration projects. Combines backend development with team leadership, mentoring, code reviews and Agile practices. Experienced in CI/CD pipelines using Jenkins and GitHub Actions and deployments on Oracle WebLogic. Uses artificial intelligence (AI) to help accelerate development and improve processes, applying this approach to the creation and evolution of this bilingual CV website.',
+    summary: 'Java Backend Developer across energy, banking and public administration. Experience with Java, Spring Boot and Quarkus, microservices migration and REST/SOAP integration. Combines backend development with team leadership, mentoring, software quality and continuous delivery practices.',
+    labels: { employer: 'Employer', client: 'Client', organisation: 'Organisation', data: 'Data', services: 'Services', primary: 'Specialisation', additional: 'Tools and practices' },
     all: 'All', categories: ['Backend', 'Delivery & quality', 'Teams'], count: 'skill groups displayed.',
     skills: [
-      ['Languages and frameworks', 'Java 8, 11 and 17; Spring Boot; Quarkus; Vaadin; T-SQL; PL/SQL; C# .NET', 'backend'],
-      ['Architecture and data', 'Microservices; REST APIs; SOAP; event-driven architecture; Oracle SOA Suite; Oracle Database; SQL Server; MongoDB', 'backend'],
-      ['DevOps and tools', 'Jenkins; GitHub Actions; Docker; Kubernetes; Git; WebLogic; Kafka UI; Log Analytics; Sonar; Nexus; Swagger / OpenAPI', 'delivery'],
+      ['Programming languages', 'Java 8, 11 and 17; T-SQL; PL/SQL; C# .NET', 'backend'],
+      ['Frameworks', 'Spring Boot; Quarkus; Vaadin', 'backend'],
+      ['Architecture and integration', 'Microservices; REST APIs; SOAP; event-driven architecture; Oracle SOA Suite; Swagger / OpenAPI', 'backend'],
+      ['Databases', 'Oracle Database; SQL Server; MongoDB', 'backend'],
+      ['Delivery and tools', 'Jenkins; GitHub Actions; Docker; Kubernetes; Git; WebLogic; Kafka UI; Log Analytics; Sonar; Nexus', 'delivery'],
       ['Software quality', 'Unit, integration, performance, regression and API testing; code reviews', 'delivery'],
-      ['AI-assisted development', 'Artificial intelligence applied to accelerating development and improving processes; practical application in this bilingual CV website', 'delivery'],
+      ['AI-assisted development', 'Artificial intelligence applied to accelerating development and improving processes', 'delivery'],
       ['Leadership and methodologies', 'Team coordination; mentoring; stakeholder communication; conflict resolution; prioritisation; Scrum; Kanban', 'people'],
       ['Languages', 'Portuguese: native; English: fluent', 'people']
     ],
     achievements: [
-      ['Microservices migration', 'Contributed to the migration of an EDP monolithic application to microservices, developing services with Quarkus and Spring Boot and ensuring backend integration.'],
-      ['Delivery automation', 'Used Jenkins and later GitHub Actions pipelines to streamline CI/CD workflows at EDP.'],
-      ['Leadership and modernisation', 'Led a development team at the Portuguese Tax and Customs Authority, coordinating priorities with Kanban and contributing to application evolution and REST/SOAP integrations.'],
-      ['Performance and quality', 'Optimised access to SQL Server and MongoDB and implemented unit and integration testing on the EDP project.'],
-      ['AI in software development', 'Created and evolved this CV website with AI assistance, covering implementation, Portuguese and English content, and application PDF generation, as a practical example of accelerating and improving the development process.']
+      ['Modernisation · EDP', 'Contributed to migrating a monolithic application to microservices with Quarkus and Spring Boot.'],
+      ['Delivery · EDP', 'Used Jenkins and GitHub Actions to streamline CI/CD workflows.'],
+      ['Leadership · Tax and Customs Authority', 'Coordinated a team using Kanban and contributed to application evolution and REST/SOAP integrations.'],
+      ['Quality · EDP', 'Optimised access to SQL Server and MongoDB and implemented unit and integration testing.']
     ],
     jobs: [
       ['Java Backend Developer', 'Portuguese Tax and Customs Authority | Minsait', 'Feb 2025 – Present', [
