@@ -3,8 +3,12 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
+const os=require('node:os');
 const {extractEntries}=require('./comunicacao-source.cjs');
 const {validateBank}=require('./validate.cjs');
+const {execFileSync}=require('node:child_process');
+const {concepts}=require('./fixtures/comunicacao-learning.cjs');
+const {renderSummary,figures}=require('./render-comunicacao-summary.cjs');
 const root=path.resolve(__dirname,'..');
 const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const json=f=>JSON.parse(read(f));
@@ -82,4 +86,76 @@ test('Comunicação: registo, motores partilhados, fila própria, Workbook e pre
  const sim=read('centro_estudo/comunicacao-no-fitness_simulador.html');
  assert.ok(sim.includes('../simuladores/uc05_comunicacao_no_fitness.html'));
  assert.ok(sim.includes('Simulação UC — Workbook'));
+});
+
+test('Comunicação: guia independente com 80 percursos de aprendizagem e 16 respostas recolhidas',()=>{
+ assert.equal(concepts.length,80);
+ for(const [i,c] of concepts.entries()){
+  assert.equal(c.id,`com-detail-${String(i+1).padStart(3,'0')}`);
+  for(const key of ['definition','development','recognition','application'])assert.ok(c[key].trim(),`${c.id}: ${key}`);
+  assert.match(c.source,/(Aula [1-4]|Lista), pp?\./);
+  assert.ok(summary.includes(c.definition.replaceAll('&','&amp;')),c.id);
+ }
+ assert.equal((summary.match(/Como compreender\./g)||[]).length,80);
+ assert.equal((summary.match(/Como reconhecer\./g)||[]).length,80);
+ assert.equal((summary.match(/Aplicação · exemplo pedagógico criado/g)||[]).length,80);
+ assert.ok(summary.includes('Caso fictício recorrente'));
+ assert.ok(summary.includes('Arco completo comentado'));
+ assert.ok(summary.includes('ABT comentado'));
+ assert.ok(summary.includes('Narrativa profissional completa'));
+ assert.ok(summary.includes('Todos os fatores da Lista'));
+ for(const item of source.items)assert.ok(summary.includes(`<strong>${item.id} · Módulo`),item.id);
+ for(const content of summary.matchAll(/<details>([\s\S]*?)<\/details>/g)){
+  assert.match(content[1],/Ver resposta de referência/);
+  assert.match(content[1],/study-source/);
+ }
+});
+
+test('Comunicação: seis figuras locais explicadas, ligadas e disponíveis no precache',()=>{
+ const sw=read('sw.js');
+ assert.equal(Object.keys(figures).length,6);
+ for(const [name,,alt,explanation] of Object.values(figures)){
+  const file=`assets/comunicacao/${name}.webp`;
+  const bytes=fs.readFileSync(path.join(root,file));
+  assert.equal(bytes.toString('ascii',0,4),'RIFF');
+  assert.equal(bytes.toString('ascii',8,12),'WEBP');
+  assert.ok(bytes.length<100000,file);
+  assert.ok(sw.includes(`'./${file}'`),file);
+  assert.ok(summary.includes(`href="../${file}"`),file);
+  assert.ok(summary.includes(`alt="${alt}"`),file);
+  assert.ok(summary.includes(explanation),file);
+ }
+ assert.equal((summary.match(/<figure /g)||[]).length,6);
+});
+
+test('Comunicação: modo isolado determinista preserva bancos, exames e outras páginas',()=>{
+ const preserved=[file,'centro_estudo/comunicacao-no-fitness_treino.html','centro_estudo/comunicacao-no-fitness_simulador.html','scripts/fixtures/comunicacao-saberes.json','docs/COMUNICACAO_COVERAGE.md','simuladores/uc05_comunicacao_no_fitness.html','sw.js'];
+ const before=preserved.map(read);
+ execFileSync(process.execPath,[path.join(__dirname,'render-comunicacao-summary.cjs')]);
+ assert.deepEqual(preserved.map(read),before);
+ assert.equal(read('centro_estudo/comunicacao-no-fitness_resumo.html'),summary);
+ assert.equal(renderSummary(summary),summary);
+ assert.ok(read('scripts/build-comunicacao.cjs').includes("require('./render-comunicacao-summary.cjs').renderSummary(summary)"));
+});
+
+test('Comunicação: exercício inspirador usa compromisso cumprível e mantém contexto de fonte',()=>{
+ const workbook=read('simuladores/uc05_comunicacao_no_fitness.html');
+ assert.ok(workbook.includes('Comprometo-me a acompanhar e rever contigo o plano.'));
+ assert.ok(!workbook.includes('Prometo que vais surpreender-te em 3 meses.'));
+ assert.ok(workbook.includes('Aula 3, pp. 6–9'));
+ assert.ok(workbook.includes('inspirar não justifica garantir resultados'));
+});
+
+test('Comunicação: gerador completo reutiliza o guia sem alterar o banco do checkout',()=>{
+ const temp=fs.mkdtempSync(path.join(os.tmpdir(),'academy-comunicacao-build-'));
+ const bankBefore=read(file);
+ try{
+  const files=['scripts/build-comunicacao.cjs','scripts/render-comunicacao-summary.cjs','scripts/comunicacao-source.cjs','scripts/fixtures/comunicacao-content.cjs','scripts/fixtures/comunicacao-learning.cjs','scripts/fixtures/comunicacao-lista-map.cjs','scripts/fixtures/comunicacao-lista-extraida.txt','centro_estudo/psiex_resumo.html','centro_estudo/psiex_treino.html','centro_estudo/psiex_simulador.html'];
+  for(const f of files){const dest=path.join(temp,f);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(path.join(root,f),dest);}
+  fs.mkdirSync(path.join(temp,'docs'));
+  execFileSync(process.execPath,[path.join(temp,'scripts/build-comunicacao.cjs')]);
+  const generated=fs.readFileSync(path.join(temp,'centro_estudo/comunicacao-no-fitness_resumo.html'),'utf8');
+  assert.equal(generated.match(/<main[\s\S]*?<\/main>/)[0],summary.match(/<main[\s\S]*?<\/main>/)[0]);
+  assert.equal(read(file),bankBefore);
+ }finally{fs.rmSync(temp,{recursive:true,force:true});}
 });

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cet-tef-v30';
+const CACHE_NAME = 'cet-tef-v31';
 
 const CORE_URLS = [
   './',
@@ -8,6 +8,12 @@ const CORE_URLS = [
 ];
 
 const OPTIONAL_URLS = [
+  './assets/comunicacao/dimensoes.webp',
+  './assets/comunicacao/etica.webp',
+  './assets/comunicacao/arco.webp',
+  './assets/comunicacao/identidade.webp',
+  './assets/comunicacao/estilos.webp',
+  './assets/comunicacao/presenca.webp',
   './plano_mj.html',
   './plano.html',
 

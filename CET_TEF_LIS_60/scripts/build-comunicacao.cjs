@@ -44,21 +44,21 @@ for(const kind of ['treino','simulador']){
 let summary=read('centro_estudo/psiex_resumo.html').replaceAll('Psicologia do Exercício','Comunicação no Fitness').replaceAll('psiex_','comunicacao-no-fitness_');
 const navClass='study-nav rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 whitespace-nowrap shrink-0';
 summary=summary.replace(/><a href="#s1"[\s\S]*?<\/div>/, '>'+topics.map((t,i)=>`<a href="#s${i+1}" data-section="s${i+1}" title="${esc(t.title)}" class="${navClass}">${i+1}. ${esc(t.title)}</a>`).join('')+'</div>');
-const sections=topics.map((t,i)=>{
- const blocks=t.blocks.map((b,j)=>`<div class="study-subcard"><h3 id="com-detail-${String(i*5+j+1).padStart(3,'0')}">${esc(b[0])}</h3><p>${esc(b[1])}</p><p class="study-source">Fonte: ${esc(t.pages)}${i===15&&j===3?'; Aula 1, p. 3':''}.</p></div>`).join('\n');
- const recall=t.blocks[0];
- return `<section id="s${i+1}" class="study-card study-section"><span class="pill">Tema ${i+1} · Módulo ${t.module}</span><h2>${i+1}. ${esc(t.title)}</h2><div class="study-focus"><span class="study-label">Ideia principal</span><p>${esc(t.focus)}</p></div>\n${blocks}\n<aside class="study-recap"><h3>O que recordar</h3><ul>${t.blocks.slice(0,4).map(b=>`<li>${esc(b[1].split('. ')[0])}.</li>`).join('')}</ul></aside><div class="study-retrieval"><h3>Consegues explicar?</h3><p>${esc(recall[2])}</p><details><summary>Ver resposta de referência</summary><p>${esc(recall[3][0])}. ${esc(recall[4])}</p></details></div></section>`;
-}).join('\n');
-const main=`<main class="max-w-2xl mx-auto px-4 pt-3 pb-safe">
-<section class="study-card mb-5"><span class="pill">Preparação para exame</span><h2>Comunicação no Fitness</h2><p>Resumo dos quatro módulos da Lista de Saberes, organizado em 16 temas com 80 conceitos de estudo. Baseado nas quatro aulas de Catarina Olim, com data impressa de 12/03/2026. Inclui 80 perguntas de consolidação e dois exames de 40 perguntas, com 60 minutos e classificação de 0 a 20.</p><div class="study-grid"><div class="study-subcard"><strong>16</strong><p>Temas</p></div><div class="study-subcard"><strong>80</strong><p>Perguntas</p></div><div class="study-subcard"><strong>40</strong><p>Questões por exame</p></div></div><p class="study-source">Fontes fornecidas: Aula 1.pdf (34 páginas), Aula 2.pdf (36), Aula 3.pdf (24), Aula 4.pdf (23) e Lista de saberes.pdf (6). Referências à página do PDF, que pode conter mais de um diapositivo. Material de preparação; não é um exame oficial.</p></section>
-<section class="study-card mb-5"><h2>Pontos-chave que tens mesmo de saber</h2><ul><li>Comunicar para compreender, sentir, agir e pertencer.</li><li>Distinguir intenção, conteúdo e efeito; escolher atos de fala e funções da linguagem.</li><li>Estruturar contexto, conflito, transformação e mensagem final; usar ABT quando o tempo é curto.</li><li>Adaptar ao público e respeitar verdade, consentimento, autonomia e impacto social.</li><li>Construir identidade com origem, propósito, valores, impacto e visão.</li><li>Combinar voz, corpo, presença e estilo assertivo.</li></ul><div class="study-caution"><span class="study-label">Atenção às formulações das fontes</span><p>Os números 22×, 65% e 5% são identificados nos slides como divulgação popular. A Lista refere mais de 50% de impacto não verbal e os primeiros 30 segundos para criar o clima; estes valores são apresentados como indicações da UC, com o seu limite de suporte nos slides. O Módulo 3 resume cinco funções da linguagem, mas o Módulo 2 e a Aula 2 incluem também a fática: estudar as seis.</p></div></section>
-<div class="space-y-6">${sections}</div>
-</main>`;
-summary=summary.replace(/<main[\s\S]*?<\/main>/,main);
+summary=require('./render-comunicacao-summary.cjs').renderSummary(summary);
 write('centro_estudo/comunicacao-no-fitness_resumo.html',summary);
 write('docs/COMUNICACAO_COVERAGE.md',`# Comunicação no Fitness — cobertura das fontes
 
-Revisão de 04/11/2026. Fontes fornecidas no ZIP drive-download-20261104T160715Z-1-001.zip: Aula 1 (34 páginas), Aula 2 (36), Aula 3 (24), Aula 4 (23) e Lista de saberes (6). As aulas têm data impressa de 12/03/2026. Referências à página do PDF, não ao número de diapositivo. Originais consultados localmente; PDFs não redistribuídos neste checkout.
+Revisão de 06/12/2026. Fontes fornecidas em Comunicacao.zip: Aula 1 (34 páginas), Aula 2 (36), Aula 3 (24), Aula 4 (23) e Lista de saberes (6). As aulas têm data impressa de 12/03/2026. Referências à página do PDF, não ao número de diapositivo.
+
+## Guia detalhado e recursos
+
+As 80 explicações independentes das perguntas estão em scripts/fixtures/comunicacao-learning.cjs. Cada conceito tem definição, desenvolvimento, reconhecimento, aplicação criada e referência à página do PDF. Inclui vocabulário inicial, comparações, arco/ABT e narrativa de cinco pétalas comentados, 16 perguntas com resposta recolhida e matriz navegável dos 108 marcadores. Ana e Rita são personagens fictícias; os exemplos não são testemunhos nem material atribuído à formadora.
+
+node scripts/render-comunicacao-summary.cjs atualiza só o resumo; o gerador completo reutiliza a mesma renderização e continua a baralhar perguntas quando invocado explicitamente. A aplicação funciona sem geração obrigatória.
+
+Seis páginas foram inspecionadas visualmente e exportadas para WebP em assets/comunicacao/: dimensoes (Aula 1, p. 12), etica (Aula 1, p. 32), arco (excerto superior da Aula 2, p. 20), identidade (Aula 3, p. 20), estilos (Aula 4, p. 10) e presenca (excerto superior da Aula 4, p. 22). Legenda, alternativa textual e explicação adjacente mantêm o significado acessível; ligação permite abrir a imagem exportada no tamanho original. Comparações e esquemas HTML são aplicações pedagógicas dos modelos. Recursos locais incluídos no precache; não se altera localStorage. Ferramentas de extração/renderização ficam fora da aplicação.
+
+Auditoria às quatro aulas e Lista: não foram encontradas divergências que exijam alterar o banco Fácil. O exercício final do simulador Workbook foi alinhado com um compromisso de acompanhamento cumprível e referenciado às aulas; a promessa de resultado em prazo fixo do exercício original é contextualizada pela ética da Aula 1. Os outros bancos e UCs ficam preservados.
 
 ## Âmbito e contagem
 
@@ -90,6 +90,10 @@ ${lista.map(e=>`| ${e.id} | ${e.module} / ${e.list_page} | ${e.text.replaceAll('
 
 ## Validação
 
-Executar node scripts/validate.cjs e node --test scripts/*.test.cjs. O teste comunicacao-content.test.cjs compara a extração original com a matriz, valida referências e verifica distinções críticas. O teste estrutural não comprova por si só a qualidade pedagógica das chaves e dos distratores.
+Executar node scripts/validate.cjs e node --test scripts/*.test.cjs. O teste comunicacao-content.test.cjs compara a extração original com a matriz, valida referências, recursos e distinções críticas e verifica que o modo isolado preserva bancos e exames. O gerador completo é executado numa pasta temporária e o seu guia comparado com a renderização isolada.
+
+Conferência pedagógica manual em 06/12/2026: os 108 marcadores, incluindo repetições, foram lidos contra as cinco fontes e os conceitos ligados na matriz. Os limites de DMN, ABT, atos de fala, escuta e aplicações profissionais são identificados; os exemplos adicionais são aplicações criadas. Testes estruturais não substituem esta conferência nem constituem certificação da formadora.
+
+Verificação browser/PWA local: 320/390/768/1280 px em claro e escuro, navegação dos temas e âncoras, respostas por teclado, seis imagens com legenda/alternativa e carregamento, sem overflow horizontal nem erros JavaScript. Ativação de v31 após cache anterior, preservação de cache alheia e acesso ao resumo e às seis imagens offline após limpar cache HTTP. O shell existente não tem campo de pesquisa; não foi acrescentado nem testado um fluxo de pesquisa. Dependências externas de ícones/fontes do shell podem apresentar o comportamento offline já existente.
 `);
 console.log('Comunicação: resumo, treino, simulador e 80 perguntas gerados.');

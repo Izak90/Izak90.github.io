@@ -1,6 +1,16 @@
 # Comunicação no Fitness — cobertura das fontes
 
-Revisão de 04/11/2026. Fontes fornecidas no ZIP drive-download-20261104T160715Z-1-001.zip: Aula 1 (34 páginas), Aula 2 (36), Aula 3 (24), Aula 4 (23) e Lista de saberes (6). As aulas têm data impressa de 12/03/2026. Referências à página do PDF, não ao número de diapositivo. Originais consultados localmente; PDFs não redistribuídos neste checkout.
+Revisão de 06/12/2026. Fontes fornecidas em Comunicacao.zip: Aula 1 (34 páginas), Aula 2 (36), Aula 3 (24), Aula 4 (23) e Lista de saberes (6). As aulas têm data impressa de 12/03/2026. Referências à página do PDF, não ao número de diapositivo.
+
+## Guia detalhado e recursos
+
+As 80 explicações independentes das perguntas estão em scripts/fixtures/comunicacao-learning.cjs. Cada conceito tem definição, desenvolvimento, reconhecimento, aplicação criada e referência à página do PDF. Inclui vocabulário inicial, comparações, arco/ABT e narrativa de cinco pétalas comentados, 16 perguntas com resposta recolhida e matriz navegável dos 108 marcadores. Ana e Rita são personagens fictícias; os exemplos não são testemunhos nem material atribuído à formadora.
+
+node scripts/render-comunicacao-summary.cjs atualiza só o resumo; o gerador completo reutiliza a mesma renderização e continua a baralhar perguntas quando invocado explicitamente. A aplicação funciona sem geração obrigatória.
+
+Seis páginas foram inspecionadas visualmente e exportadas para WebP em assets/comunicacao/: dimensoes (Aula 1, p. 12), etica (Aula 1, p. 32), arco (excerto superior da Aula 2, p. 20), identidade (Aula 3, p. 20), estilos (Aula 4, p. 10) e presenca (excerto superior da Aula 4, p. 22). Legenda, alternativa textual e explicação adjacente mantêm o significado acessível; ligação permite abrir a imagem exportada no tamanho original. Comparações e esquemas HTML são aplicações pedagógicas dos modelos. Recursos locais incluídos no precache; não se altera localStorage. Ferramentas de extração/renderização ficam fora da aplicação.
+
+Auditoria às quatro aulas e Lista: não foram encontradas divergências que exijam alterar o banco Fácil. O exercício final do simulador Workbook foi alinhado com um compromisso de acompanhamento cumprível e referenciado às aulas; a promessa de resultado em prazo fixo do exercício original é contextualizada pela ética da Aula 1. Os outros bancos e UCs ficam preservados.
 
 ## Âmbito e contagem
 
@@ -139,4 +149,8 @@ As explicações de neurociência seguem o âmbito didático da UC, com ressalva
 
 ## Validação
 
-Executar node scripts/validate.cjs e node --test scripts/*.test.cjs. O teste comunicacao-content.test.cjs compara a extração original com a matriz, valida referências e verifica distinções críticas. O teste estrutural não comprova por si só a qualidade pedagógica das chaves e dos distratores.
+Executar node scripts/validate.cjs e node --test scripts/*.test.cjs. O teste comunicacao-content.test.cjs compara a extração original com a matriz, valida referências, recursos e distinções críticas e verifica que o modo isolado preserva bancos e exames. O gerador completo é executado numa pasta temporária e o seu guia comparado com a renderização isolada.
+
+Conferência pedagógica manual em 06/12/2026: os 108 marcadores, incluindo repetições, foram lidos contra as cinco fontes e os conceitos ligados na matriz. Os limites de DMN, ABT, atos de fala, escuta e aplicações profissionais são identificados; os exemplos adicionais são aplicações criadas. Testes estruturais não substituem esta conferência nem constituem certificação da formadora.
+
+Verificação browser/PWA local: 320/390/768/1280 px em claro e escuro, navegação dos temas e âncoras, respostas por teclado, seis imagens com legenda/alternativa e carregamento, sem overflow horizontal nem erros JavaScript. Ativação de v31 após cache anterior, preservação de cache alheia e acesso ao resumo e às seis imagens offline após limpar cache HTTP. O shell existente não tem campo de pesquisa; não foi acrescentado nem testado um fluxo de pesquisa. Dependências externas de ícones/fontes do shell podem apresentar o comportamento offline já existente.
