@@ -28,19 +28,20 @@
 
   function setDarkMode() {
     document.documentElement.classList.add('dark');
-    localStorage.setItem('cet_theme', 'dark');
+    try { localStorage.setItem('cet_theme', 'dark'); } catch {}
     updateThemeIcon();
   }
 
   function setLightMode() {
     document.documentElement.classList.remove('dark');
-    localStorage.setItem('cet_theme', 'light');
+    try { localStorage.setItem('cet_theme', 'light'); } catch {}
     updateThemeIcon();
   }
 
   function initTheme() {
-    if (localStorage.getItem('cet_theme') === 'light') setLightMode();
-    else setDarkMode();
+    let theme;
+    try { theme = localStorage.getItem('cet_theme'); } catch {}
+    if (theme === 'light') setLightMode(); else setDarkMode();
   }
 
   function toggleTheme() {
@@ -293,9 +294,64 @@
     });
   }
 
+  function initProgress() {
+    const progress = window.StudyProgress;
+    if (!progress) return;
+    const uc = progress.identity(location.pathname);
+    const sections = [...document.querySelectorAll('.study-section[id]')];
+    if (!sections.length) return;
+    progress.catalog(uc, 'summary', null, sections.map(section => section.id));
+    const panel = document.createElement('div');
+    panel.className = 'study-progress-panel';
+    panel.innerHTML = '<p data-summary-count aria-live="polite"></p><a data-study-continue>Continuar no primeiro tema por estudar</a><p class="study-progress-note" role="status"></p>';
+    sections[0]?.before(panel);
+    sections.forEach(section => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'study-progress-toggle';
+      button.dataset.progressSection = section.id;
+      button.addEventListener('click', () => {
+        const done = progress.stats(uc, 'summary').done.includes(section.id);
+        progress.mark(uc, 'summary', null, section.id, !done);
+      });
+      section.prepend(button);
+    });
+    function refresh() {
+      const state = progress.stats(uc, 'summary');
+      panel.querySelector('[data-summary-count]').textContent = `Resumo: ${state.count}/${state.total} temas estudados · ${state.pending.length} por estudar`;
+      const link = panel.querySelector('[data-study-continue]');
+      link.hidden = !state.pending.length;
+      link.href = '#' + (state.pending[0] || '');
+      link.onclick = event => {
+        event.preventDefault();
+        clearSummarySearch();
+        setActiveStudyNav(state.pending[0]);
+        history.replaceState(null, '', '#' + state.pending[0]);
+        scrollToStudySection(state.pending[0]);
+      };
+      sections.forEach(section => {
+        const done = state.done.includes(section.id);
+        const button = section.querySelector('.study-progress-toggle');
+        button.setAttribute('aria-pressed', String(done));
+        button.textContent = done ? 'Tema estudado · Desmarcar' : 'Marcar tema como estudado';
+        const title = section.querySelector('h2, h3')?.textContent.trim() || section.id;
+        button.setAttribute('aria-label', `${button.textContent}: ${title}`);
+        studyNavLinks.filter(link => link.dataset.section === section.id).forEach(link => {
+          link.classList.toggle('study-topic-done', done);
+          if (!link.dataset.progressLabel) link.dataset.progressLabel = link.textContent.trim();
+          link.setAttribute('aria-label', link.dataset.progressLabel + (done ? ' — estudado' : ' — por estudar'));
+        });
+      });
+      progress.notice(panel.querySelector('.study-progress-note'));
+    }
+    progress.subscribe(refresh);
+    refresh();
+  }
+
   function init() {
     initTheme();
     initTopicNavigation();
+    initProgress();
 
     if ('ResizeObserver' in window) {
       const shellObserver = new ResizeObserver(updateStickyPositions);

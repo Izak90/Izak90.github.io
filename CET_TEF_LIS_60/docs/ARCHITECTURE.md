@@ -54,6 +54,14 @@ Example:
 
 localStorage keys must be namespaced by UC and difficulty.
 
+## Persistent study progress
+
+`assets/study-progress.js` is loaded before the summary/training engines and by the study centre. Version 1 records use `cet_study_progress_v1:<native-page-prefix>`; identity comes from the existing summary/training URL, including `psiex`, `fe` and `ag`, rather than the registry slug or the legacy result storage prefix.
+
+Each record separates summary topic IDs from training question IDs by difficulty. Catalogues are registered when content loads; counts intersect saved actions with the current catalogue. Unvisited content has unknown totals and appears as «por iniciar». Summary actions are manual and reversible; training records each confirmed question, including incorrect answers, once per level, before a session finishes. These counts do not measure mastery, calendar completion, exam results or the error queue, and old results do not backfill progress. Clearing errors/results keeps its existing meaning.
+
+Storage is local to this browser, without account or device synchronisation. Invalid records recover to an empty state and display a warning; a failed write retains the stored state and displays a warning. A shared subscription refreshes views after actions, `storage`, `pageshow` and focus, including history/bfcache returns. Native page generators retain the helper through their existing page templates. SW v33 precaches the helper with the existing network-first policy so the same actions work offline after installation.
+
 PWA: preserve network-first unless explicitly changed. Verify precache paths exist before shipping. SW v26 also precaches the explicitly listed CDN dependencies and caches requested Inter/Font Awesome fonts. Other external services are not intercepted. Cache cleanup is restricted to cet-tef caches.
 
 Agenda: daily class notifications are opt-in and use the browser Notification API at/after 07:00 Europe/Lisbon while the app is open, or when it is opened later that day. They summarize that day's scheduled events (excluding `furo`) once per Lisbon date. This is best-effort only: without a push backend, the app cannot wake while closed, and browsers may throttle background pages. The service worker displays the notification and opens `#agenda` when it is clicked.

@@ -7,6 +7,8 @@
   const BANK_FILE_HARD = body.dataset.bankFileHard || null;
   const STORAGE_PREFIX = body.dataset.storagePrefix;
 
+  const progress = window.StudyProgress;
+  const progressUC = progress?.identity(location.pathname);
   const BANKS = {};
   let activeDifficulty = 'easy';
   let BANK = [];
@@ -40,12 +42,12 @@
   }
 
   function getErrorIds() {
-    try { return JSON.parse(localStorage.getItem(errorKey()) || '[]'); }
+    try { const ids = JSON.parse(localStorage.getItem(errorKey()) || '[]'); return Array.isArray(ids) ? ids : []; }
     catch { return []; }
   }
 
   function setErrorIds(ids) {
-    localStorage.setItem(errorKey(), JSON.stringify([...new Set(ids)]));
+    try { localStorage.setItem(errorKey(), JSON.stringify([...new Set(ids)])); } catch {}
   }
 
   function addError(id) {
@@ -73,6 +75,7 @@
     const data = await res.json();
     if (!(data.questions || []).length) throw new Error(`${difficulty}: banco vazio`);
     BANKS[difficulty] = data.questions;
+    progress?.catalog(progressUC, 'training', difficulty, data.questions.map(q => q.id));
   }
 
   async function initTraining() {
@@ -82,6 +85,13 @@
       if (BANK_FILE_MEDIUM) jobs.push(loadBank(BANK_FILE_MEDIUM, 'medium'));
       if (BANK_FILE_HARD) jobs.push(loadBank(BANK_FILE_HARD, 'hard'));
       await Promise.all(jobs);
+      if (progress) {
+        const panel = document.createElement('div');
+        panel.className = 'study-progress-panel';
+        panel.innerHTML = '<p id="training-progress" aria-live="polite"></p><p class="study-progress-note" role="status"></p><p>Praticadas = respostas confirmadas, certas ou erradas. Os resultados anteriores não identificam perguntas praticadas.</p>';
+        document.getElementById('setup').before(panel);
+        progress.subscribe(() => { refreshStats(); renderTopics(); });
+      }
       setTrainingDifficulty('easy', false);
       document.getElementById('loading').classList.add('hidden');
       document.getElementById('setup').classList.remove('hidden');
@@ -137,15 +147,26 @@
     const box = document.getElementById('topicList');
     if (!box) return;
     box.innerHTML = TOPICS.map((topic, idx) => {
-      const count = BANK.filter(q => q.topic === topic).length;
+      const questions = BANK.filter(q => q.topic === topic);
+      const count = questions.length;
+      const practiced = progress?.stats(progressUC, 'training', activeDifficulty, questions.map(q => q.id)).count || 0;
       return `<button class="topic-chip touch-active" onclick="startTopic(${idx})">
         <div>${escapeHtml(topic)}</div>
-        <div class="text-[9px] opacity-70 mt-1">${count} perguntas · ${diffName()}</div>
+        <div class="text-[9px] opacity-70 mt-1">${practiced}/${count} praticadas · ${diffName()}</div>
       </button>`;
     }).join('');
   }
 
   function refreshStats() {
+    const label = document.getElementById('training-progress');
+    if (progress && label) {
+      label.textContent = Object.keys(BANKS).map(difficulty => {
+        const state = progress.stats(progressUC, 'training', difficulty);
+        const name = {easy: 'Fácil', medium: 'Médio', hard: 'Difícil'}[difficulty];
+        return `${name}: ${state.count}/${state.total} praticadas · ${state.total - state.count} por praticar`;
+      }).join(' | ');
+      progress.notice(document.querySelector('.study-progress-note'));
+    }
     const errors = getErrorIds();
     document.getElementById('errorCount').textContent = errors.length;
     document.getElementById('reviewErrorsBtn').disabled = errors.length === 0;
@@ -234,6 +255,7 @@
     answered = true;
 
     const q = sessionQuestions[currentIndex];
+    progress?.mark(progressUC, 'training', activeDifficulty, q.id);
     const ok = selectedIndex === q.answer;
     if (ok) {
       correctCount++;
@@ -279,7 +301,7 @@
   function finishSession() {
     const total = sessionQuestions.length;
     const rate = Math.round(correctCount / total * 100);
-    localStorage.setItem(lastKey(), JSON.stringify({rate,total,correct:correctCount,date:Date.now(),difficulty:activeDifficulty}));
+    try { localStorage.setItem(lastKey(), JSON.stringify({rate,total,correct:correctCount,date:Date.now(),difficulty:activeDifficulty})); } catch {}
 
     document.getElementById('session').classList.add('hidden');
     document.getElementById('result').classList.remove('hidden');
@@ -293,6 +315,7 @@
     document.getElementById('resultWrong').textContent = wrongCount;
     document.getElementById('resultReview').textContent = getErrorIds().length;
     refreshStats();
+    renderTopics();
     window.scrollTo({top:0, behavior:'smooth'});
   }
 
@@ -305,13 +328,13 @@
     document.getElementById('result').classList.add('hidden');
     document.getElementById('setup').classList.remove('hidden');
     refreshStats();
+    renderTopics();
     window.scrollTo({top:0, behavior:'smooth'});
   }
 
   function resetProgress() {
     if (!confirm(`Limpar erros e último resultado do banco ${diffName().toLowerCase()}?`)) return;
-    localStorage.removeItem(errorKey());
-    localStorage.removeItem(lastKey());
+    try { localStorage.removeItem(errorKey()); localStorage.removeItem(lastKey()); } catch {}
     refreshStats();
   }
 

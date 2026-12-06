@@ -672,6 +672,7 @@
     </div>
 
     <script src="./assets/uc-registry.js"></script>
+    <script src="./assets/study-progress.js"></script>
     <script>
         // Adaptadores derivados exclusivamente de data/ucs.json.
         const all27UC = [];
@@ -1235,6 +1236,28 @@
             renderStudyCenter();
         }
 
+        StudyProgress.subscribe(() => renderStudyCenter());
+
+        function studyProgressCard(item) {
+            const uc = StudyProgress.identity(item.summary || item.training);
+            const summary = StudyProgress.stats(uc, 'summary');
+            const lines = [];
+            if (item.summary) lines.push(summary.total
+                ? `Resumo: ${summary.count}/${summary.total} temas estudados · ${summary.pending.length} por estudar`
+                : 'Resumo: por iniciar');
+            if (item.training) {
+                const levels = StudyProgress.read(uc).training;
+                const labels = {easy: 'Fácil', medium: 'Médio', hard: 'Difícil'};
+                const counts = Object.keys(levels).map(level => {
+                    const state = StudyProgress.stats(uc, 'training', level);
+                    return `${labels[level]} ${state.count}/${state.total} praticadas · ${state.pending.length} por praticar`;
+                });
+                lines.push('Treino: ' + (counts.join('; ') || 'por iniciar'));
+            }
+            if (!lines.length) return '';
+            return `<div class="study-card-progress text-xs mt-2">${lines.map(line => `<p>${line}</p>`).join('')}<p class="study-progress-note">${StudyProgress.message()}</p></div>`;
+        }
+
         function renderStudyCenter() {
             const listEl = document.getElementById('study-uc-list');
             if (!listEl) return;
@@ -1323,11 +1346,12 @@
                                 </h3>
                                 <div class="mt-1">${assessmentBadge(item.name)}</div>
                                 <p class="text-[10px] text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
-                                    ${item.ready ? 'Resumo, treino ativo e simulações disponíveis para esta UC.' : 'Conteúdos de estudo ainda por adicionar.'}
+                                    ${item.ready ? 'Conteúdos de estudo disponíveis para esta UC.' : 'Conteúdos de estudo ainda por adicionar.'}
                                 </p>
                             </div>
                             ${badge}
                         </div>
+                        ${studyProgressCard(item)}
                         ${actions}
                     </article>
                 `;

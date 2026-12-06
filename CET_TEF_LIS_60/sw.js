@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cet-tef-v32';
+const CACHE_NAME = 'cet-tef-v33';
 
 const CORE_URLS = [
   './',
@@ -27,6 +27,7 @@ const OPTIONAL_URLS = [
   './assets/app.css',
   './assets/study.css',
   './assets/study.js',
+  './assets/study-progress.js',
   './assets/training.css',
   './assets/training.js',
   './assets/simulator.css',

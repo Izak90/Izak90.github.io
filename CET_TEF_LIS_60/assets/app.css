@@ -68,3 +68,10 @@ a:focus-visible {
 .app-bottom-nav {
   height: calc(56px + env(safe-area-inset-bottom));
 }
+
+.study-progress-panel { margin: 1rem 0; padding: 1rem; border: 1px solid #64748b; border-radius: 1rem; font-size: .85rem; line-height: 1.7; overflow-wrap: anywhere; }
+.study-progress-panel a { color: #2563eb; text-decoration: underline; }
+.dark .study-progress-panel a { color: #93c5fd; }
+.study-progress-note { font-size: .75rem; }
+.progress-warning { color: #9a3412; font-weight: 700; }
+.dark .progress-warning { color: #fdba74; }
