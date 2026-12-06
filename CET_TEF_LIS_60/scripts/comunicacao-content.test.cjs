@@ -14,6 +14,8 @@ const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const json=f=>JSON.parse(read(f));
 const file='centro_estudo/comunicacao-no-fitness_banco_80_perguntas.json';
 const bank=json(file),source=json('scripts/fixtures/comunicacao-saberes.json');
+const levels=[['easy',''],['medium','_medio'],['hard','_dificil']];
+const banks=Object.fromEntries(levels.map(([level,suffix])=>[level,json(file.replace('.json',suffix+'.json'))]));
 const summary=read('centro_estudo/comunicacao-no-fitness_resumo.html');
 const byId=new Map(bank.questions.map(q=>[q.id,q]));
 const answer=id=>{const q=byId.get(id);return q.options[q.answer];};
@@ -23,13 +25,30 @@ test('Comunicação: 80 perguntas, quatro opções e exames 40/40 com os 16 tema
  assert.equal(source.themes.length,16);
  assert.deepEqual(validateBank(bank,file,source.themes).errors,[]);
  assert.deepEqual(json('scripts/validation-topics.json')['comunicacao-no-fitness'],source.themes);
+ const statements=new Set();
+ for(const [level,suffix] of levels){
+  const b=banks[level];
+  assert.equal(b.difficulty,level);
+  assert.deepEqual(validateBank(b,file.replace('.json',suffix+'.json'),source.themes).errors,[]);
+  assert.equal(new Set(b.questions.map(q=>q.id)).size,80);
+  assert.equal(b.coverage_audit.items.length,80);
+  for(const q of b.questions){
+   assert.ok(!statements.has(q.question),q.id);statements.add(q.question);
+   assert.ok(q.saberes.length,q.id);
+   for(const id of q.saberes)assert.ok(b.coverage_audit.items.some(item=>item.id===id&&item.question_ids.includes(q.id)),`${level}: ${q.id}/${id}`);
+  }
+  for(const topic of source.themes)assert.equal(b.questions.filter(q=>q.topic===topic).length,5);
+  if(level==='easy')continue;
+  const fixture=require(`./fixtures/comunicacao-${level}.cjs`);
+  b.questions.forEach((q,i)=>{assert.equal(q.options[q.answer],fixture[i].options[0],q.id);assert.deepEqual([...q.options].sort(),[...fixture[i].options].sort());assert.equal(q.explanation,fixture[i].explanation);assert.match(q.source,/Aula [1-4], pp?\./);});
+ }
 });
 
 test('Comunicação: todos os 108 marcadores da Lista conservados e ligados a conteúdo explícito',()=>{
  const original=extractEntries(read('scripts/fixtures/comunicacao-lista-extraida.txt'));
  assert.equal(original.length,108);
  assert.deepEqual(source.items.map(({id,module,list_page,level,text})=>({id,module,list_page,level,text})),original);
- assert.deepEqual(bank.coverage_audit.lista_items,source.items);
+ assert.deepEqual(bank.coverage_audit.lista_items,source.items.map(({question_ids_by_difficulty,...item})=>item));
  assert.equal(bank.coverage_audit.items.length,80);
  for(const item of source.items){
   assert.equal(item.status,'explicit_in_summary');
@@ -37,6 +56,13 @@ test('Comunicação: todos os 108 marcadores da Lista conservados e ligados a co
   assert.ok(item.summary_anchors.length,item.text);
   for(const anchor of item.summary_anchors)assert.ok(summary.includes(`id="${anchor}"`),`${item.id}: ${anchor}`);
   for(const id of item.question_ids)assert.ok(byId.has(id),`${item.id}: ${id}`);
+  for(const [level] of levels){
+   const ids=item.question_ids_by_difficulty[level];
+   assert.ok(ids.length,item.id);
+   for(const id of ids)assert.ok(banks[level].questions.some(q=>q.id===id),`${item.id}: ${id}`);
+   const audited=banks[level].coverage_audit.lista_items.find(e=>e.id===item.id);
+   assert.deepEqual(audited.question_ids,ids);
+  }
  }
  for(const q of bank.questions){
   assert.match(q.source,/Aula [1-4], pp\./);
@@ -68,12 +94,17 @@ test('Comunicação: distinções e ressalvas críticas não são substituídas 
 test('Comunicação: registo, motores partilhados, fila própria, Workbook e precache',()=>{
  const uc=json('data/ucs.json').ucs.find(u=>u.slug==='comunicacao-no-fitness');
  assert.equal(uc.sourceStatus.coverage,'source_reviewed');
- assert.equal(uc.difficulties.length,1);
+ assert.equal(uc.difficulties.length,3);
  assert.equal(uc.difficulties[0].label,'Fácil');
  assert.equal(uc.difficulties[0].bank,'./'+file);
  assert.equal(uc.workbook,'./simuladores/uc05_comunicacao_no_fitness.html');
  const sw=read('sw.js');
  assert.ok(sw.includes("'./"+file+"'"));
+ for(const [level,suffix] of levels){
+  const f=file.replace('.json',suffix+'.json');
+  assert.equal(uc.difficulties.find(d=>d.id===level).bank,'./'+f);
+  assert.ok(sw.includes("'./"+f+"'"));
+ }
  for(const [field,suffix] of [['summary','resumo'],['training','treino'],['simulator','simulador']]){
   const f=`centro_estudo/comunicacao-no-fitness_${suffix}.html`;
   assert.equal(uc[field],'./'+f);
@@ -81,14 +112,18 @@ test('Comunicação: registo, motores partilhados, fila própria, Workbook e pre
   const html=read(f);
   assert.ok(!html.includes('Psicologia do Exercício'));
   if(suffix!=='resumo')assert.ok(html.includes('data-bank-file="./comunicacao-no-fitness_banco_80_perguntas.json"'));
+  if(suffix!=='resumo')for(const level of ['medium','hard'])assert.ok(html.includes(`data-bank-file-${level}="./comunicacao-no-fitness_banco_80_perguntas_${level==='medium'?'medio':'dificil'}.json"`));
  }
  assert.ok(read('centro_estudo/comunicacao-no-fitness_treino.html').includes('data-storage-prefix="comunicacao-no-fitness"'));
  const sim=read('centro_estudo/comunicacao-no-fitness_simulador.html');
  assert.ok(sim.includes('../simuladores/uc05_comunicacao_no_fitness.html'));
  assert.ok(sim.includes('Simulação UC — Workbook'));
+ for(const [level] of levels)for(const exam of ['exam1','exam2'])assert.ok(sim.includes(`startExam('${level}','${exam}')`));
 });
 
 test('Comunicação: guia independente com 80 percursos de aprendizagem e 16 respostas recolhidas',()=>{
+ assert.ok(summary.includes('240 perguntas em três níveis'));
+ assert.ok(summary.includes('seis exames de 40 questões, dois por nível'));
  assert.equal(concepts.length,80);
  for(const [i,c] of concepts.entries()){
   assert.equal(c.id,`com-detail-${String(i+1).padStart(3,'0')}`);
@@ -129,7 +164,7 @@ test('Comunicação: seis figuras locais explicadas, ligadas e disponíveis no p
 });
 
 test('Comunicação: modo isolado determinista preserva bancos, exames e outras páginas',()=>{
- const preserved=[file,'centro_estudo/comunicacao-no-fitness_treino.html','centro_estudo/comunicacao-no-fitness_simulador.html','scripts/fixtures/comunicacao-saberes.json','docs/COMUNICACAO_COVERAGE.md','simuladores/uc05_comunicacao_no_fitness.html','sw.js'];
+ const preserved=[...levels.map(([,suffix])=>file.replace('.json',suffix+'.json')),'centro_estudo/comunicacao-no-fitness_treino.html','centro_estudo/comunicacao-no-fitness_simulador.html','scripts/fixtures/comunicacao-saberes.json','docs/COMUNICACAO_COVERAGE.md','simuladores/uc05_comunicacao_no_fitness.html','sw.js'];
  const before=preserved.map(read);
  execFileSync(process.execPath,[path.join(__dirname,'render-comunicacao-summary.cjs')]);
  assert.deepEqual(preserved.map(read),before);
@@ -150,12 +185,14 @@ test('Comunicação: gerador completo reutiliza o guia sem alterar o banco do ch
  const temp=fs.mkdtempSync(path.join(os.tmpdir(),'academy-comunicacao-build-'));
  const bankBefore=read(file);
  try{
-  const files=['scripts/build-comunicacao.cjs','scripts/render-comunicacao-summary.cjs','scripts/comunicacao-source.cjs','scripts/fixtures/comunicacao-content.cjs','scripts/fixtures/comunicacao-learning.cjs','scripts/fixtures/comunicacao-lista-map.cjs','scripts/fixtures/comunicacao-lista-extraida.txt','centro_estudo/psiex_resumo.html','centro_estudo/psiex_treino.html','centro_estudo/psiex_simulador.html'];
+  const files=[file,'scripts/build-comunicacao.cjs','scripts/render-comunicacao-summary.cjs','scripts/comunicacao-source.cjs','scripts/fixtures/comunicacao-content.cjs','scripts/fixtures/comunicacao-medium.cjs','scripts/fixtures/comunicacao-hard.cjs','scripts/fixtures/comunicacao-learning.cjs','scripts/fixtures/comunicacao-lista-map.cjs','scripts/fixtures/comunicacao-lista-extraida.txt','centro_estudo/psiex_resumo.html','centro_estudo/cf_treino.html','centro_estudo/cf_simulador.html'];
   for(const f of files){const dest=path.join(temp,f);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(path.join(root,f),dest);}
   fs.mkdirSync(path.join(temp,'docs'));
   execFileSync(process.execPath,[path.join(temp,'scripts/build-comunicacao.cjs')]);
   const generated=fs.readFileSync(path.join(temp,'centro_estudo/comunicacao-no-fitness_resumo.html'),'utf8');
   assert.equal(generated.match(/<main[\s\S]*?<\/main>/)[0],summary.match(/<main[\s\S]*?<\/main>/)[0]);
   assert.equal(read(file),bankBefore);
+  assert.equal(fs.readFileSync(path.join(temp,file),'utf8'),bankBefore);
+  for(const [level,suffix] of levels)assert.deepEqual(validateBank(JSON.parse(fs.readFileSync(path.join(temp,file.replace('.json',suffix+'.json')),'utf8')),file,source.themes).errors,[]);
  }finally{fs.rmSync(temp,{recursive:true,force:true});}
 });

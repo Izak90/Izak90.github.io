@@ -41,6 +41,29 @@
         "COM004",
         "COM005"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM001",
+          "COM002",
+          "COM003",
+          "COM004",
+          "COM005"
+        ],
+        "medium": [
+          "COMM001",
+          "COMM002",
+          "COMM003",
+          "COMM004",
+          "COMM005"
+        ],
+        "hard": [
+          "COMD001",
+          "COMD002",
+          "COMD003",
+          "COMD004",
+          "COMD005"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -56,6 +79,17 @@
       "question_ids": [
         "COM001"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM001"
+        ],
+        "medium": [
+          "COMM001"
+        ],
+        "hard": [
+          "COMD001"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -71,6 +105,17 @@
       "question_ids": [
         "COM002"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM002"
+        ],
+        "medium": [
+          "COMM002"
+        ],
+        "hard": [
+          "COMD002"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -86,6 +131,17 @@
       "question_ids": [
         "COM003"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM003"
+        ],
+        "medium": [
+          "COMM003"
+        ],
+        "hard": [
+          "COMD003"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -101,6 +157,17 @@
       "question_ids": [
         "COM004"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM004"
+        ],
+        "medium": [
+          "COMM004"
+        ],
+        "hard": [
+          "COMD004"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -116,6 +183,17 @@
       "question_ids": [
         "COM005"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM005"
+        ],
+        "medium": [
+          "COMM005"
+        ],
+        "hard": [
+          "COMD005"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -131,6 +209,17 @@
       "question_ids": [
         "COM005"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM005"
+        ],
+        "medium": [
+          "COMM005"
+        ],
+        "hard": [
+          "COMD005"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -146,6 +235,17 @@
       "question_ids": [
         "COM006"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM006"
+        ],
+        "medium": [
+          "COMM006"
+        ],
+        "hard": [
+          "COMD006"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -161,6 +261,17 @@
       "question_ids": [
         "COM006"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM006"
+        ],
+        "medium": [
+          "COMM006"
+        ],
+        "hard": [
+          "COMD006"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -182,6 +293,26 @@
         "COM009",
         "COM010"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM007",
+          "COM008",
+          "COM009",
+          "COM010"
+        ],
+        "medium": [
+          "COMM007",
+          "COMM008",
+          "COMM009",
+          "COMM010"
+        ],
+        "hard": [
+          "COMD007",
+          "COMD008",
+          "COMD009",
+          "COMD010"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -197,6 +328,17 @@
       "question_ids": [
         "COM007"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM007"
+        ],
+        "medium": [
+          "COMM007"
+        ],
+        "hard": [
+          "COMD007"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -212,6 +354,17 @@
       "question_ids": [
         "COM008"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM008"
+        ],
+        "medium": [
+          "COMM008"
+        ],
+        "hard": [
+          "COMD008"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -227,6 +380,17 @@
       "question_ids": [
         "COM009"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM009"
+        ],
+        "medium": [
+          "COMM009"
+        ],
+        "hard": [
+          "COMD009"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -242,6 +406,17 @@
       "question_ids": [
         "COM010"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM010"
+        ],
+        "medium": [
+          "COMM010"
+        ],
+        "hard": [
+          "COMD010"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -257,6 +432,17 @@
       "question_ids": [
         "COM018"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM018"
+        ],
+        "medium": [
+          "COMM018"
+        ],
+        "hard": [
+          "COMD018"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -272,6 +458,17 @@
       "question_ids": [
         "COM011"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM011"
+        ],
+        "medium": [
+          "COMM011"
+        ],
+        "hard": [
+          "COMD011"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -287,6 +484,17 @@
       "question_ids": [
         "COM012"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM012"
+        ],
+        "medium": [
+          "COMM012"
+        ],
+        "hard": [
+          "COMD012"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -302,6 +510,17 @@
       "question_ids": [
         "COM013"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM013"
+        ],
+        "medium": [
+          "COMM013"
+        ],
+        "hard": [
+          "COMD013"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -317,6 +536,17 @@
       "question_ids": [
         "COM014"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM014"
+        ],
+        "medium": [
+          "COMM014"
+        ],
+        "hard": [
+          "COMD014"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -332,6 +562,17 @@
       "question_ids": [
         "COM016"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM016"
+        ],
+        "medium": [
+          "COMM016"
+        ],
+        "hard": [
+          "COMD016"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -347,6 +588,17 @@
       "question_ids": [
         "COM017"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM017"
+        ],
+        "medium": [
+          "COMM017"
+        ],
+        "hard": [
+          "COMD017"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -364,6 +616,20 @@
         "COM008",
         "COM018"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM008",
+          "COM018"
+        ],
+        "medium": [
+          "COMM008",
+          "COMM018"
+        ],
+        "hard": [
+          "COMD008",
+          "COMD018"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -379,6 +645,17 @@
       "question_ids": [
         "COM019"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM019"
+        ],
+        "medium": [
+          "COMM019"
+        ],
+        "hard": [
+          "COMD019"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -400,6 +677,26 @@
         "COM023",
         "COM024"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM021",
+          "COM022",
+          "COM023",
+          "COM024"
+        ],
+        "medium": [
+          "COMM021",
+          "COMM022",
+          "COMM023",
+          "COMM024"
+        ],
+        "hard": [
+          "COMD021",
+          "COMD022",
+          "COMD023",
+          "COMD024"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -415,6 +712,17 @@
       "question_ids": [
         "COM021"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM021"
+        ],
+        "medium": [
+          "COMM021"
+        ],
+        "hard": [
+          "COMD021"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -430,6 +738,17 @@
       "question_ids": [
         "COM022"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM022"
+        ],
+        "medium": [
+          "COMM022"
+        ],
+        "hard": [
+          "COMD022"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -445,6 +764,17 @@
       "question_ids": [
         "COM023"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM023"
+        ],
+        "medium": [
+          "COMM023"
+        ],
+        "hard": [
+          "COMD023"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -460,6 +790,17 @@
       "question_ids": [
         "COM024"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM024"
+        ],
+        "medium": [
+          "COMM024"
+        ],
+        "hard": [
+          "COMD024"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -475,6 +816,17 @@
       "question_ids": [
         "COM025"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM025"
+        ],
+        "medium": [
+          "COMM025"
+        ],
+        "hard": [
+          "COMD025"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -490,6 +842,17 @@
       "question_ids": [
         "COM005"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM005"
+        ],
+        "medium": [
+          "COMM005"
+        ],
+        "hard": [
+          "COMD005"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -507,6 +870,20 @@
         "COM006",
         "COM051"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM006",
+          "COM051"
+        ],
+        "medium": [
+          "COMM006",
+          "COMM051"
+        ],
+        "hard": [
+          "COMD006",
+          "COMD051"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -522,6 +899,17 @@
       "question_ids": [
         "COM025"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM025"
+        ],
+        "medium": [
+          "COMM025"
+        ],
+        "hard": [
+          "COMD025"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -537,6 +925,17 @@
       "question_ids": [
         "COM014"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM014"
+        ],
+        "medium": [
+          "COMM014"
+        ],
+        "hard": [
+          "COMD014"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -554,6 +953,20 @@
         "COM001",
         "COM048"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM001",
+          "COM048"
+        ],
+        "medium": [
+          "COMM001",
+          "COMM048"
+        ],
+        "hard": [
+          "COMD001",
+          "COMD048"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -569,6 +982,17 @@
       "question_ids": [
         "COM026"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM026"
+        ],
+        "medium": [
+          "COMM026"
+        ],
+        "hard": [
+          "COMD026"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -586,6 +1010,20 @@
         "COM026",
         "COM030"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM026",
+          "COM030"
+        ],
+        "medium": [
+          "COMM026",
+          "COMM030"
+        ],
+        "hard": [
+          "COMD026",
+          "COMD030"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -601,6 +1039,17 @@
       "question_ids": [
         "COM027"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM027"
+        ],
+        "medium": [
+          "COMM027"
+        ],
+        "hard": [
+          "COMD027"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -616,6 +1065,17 @@
       "question_ids": [
         "COM028"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM028"
+        ],
+        "medium": [
+          "COMM028"
+        ],
+        "hard": [
+          "COMD028"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -631,6 +1091,17 @@
       "question_ids": [
         "COM028"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM028"
+        ],
+        "medium": [
+          "COMM028"
+        ],
+        "hard": [
+          "COMD028"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -646,6 +1117,17 @@
       "question_ids": [
         "COM028"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM028"
+        ],
+        "medium": [
+          "COMM028"
+        ],
+        "hard": [
+          "COMD028"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -661,6 +1143,17 @@
       "question_ids": [
         "COM028"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM028"
+        ],
+        "medium": [
+          "COMM028"
+        ],
+        "hard": [
+          "COMD028"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -678,6 +1171,20 @@
         "COM029",
         "COM030"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM029",
+          "COM030"
+        ],
+        "medium": [
+          "COMM029",
+          "COMM030"
+        ],
+        "hard": [
+          "COMD029",
+          "COMD030"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -693,6 +1200,17 @@
       "question_ids": [
         "COM029"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM029"
+        ],
+        "medium": [
+          "COMM029"
+        ],
+        "hard": [
+          "COMD029"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -708,6 +1226,17 @@
       "question_ids": [
         "COM029"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM029"
+        ],
+        "medium": [
+          "COMM029"
+        ],
+        "hard": [
+          "COMD029"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -723,6 +1252,17 @@
       "question_ids": [
         "COM030"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM030"
+        ],
+        "medium": [
+          "COMM030"
+        ],
+        "hard": [
+          "COMD030"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -746,6 +1286,29 @@
         "COM034",
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM031",
+          "COM032",
+          "COM033",
+          "COM034",
+          "COM035"
+        ],
+        "medium": [
+          "COMM031",
+          "COMM032",
+          "COMM033",
+          "COMM034",
+          "COMM035"
+        ],
+        "hard": [
+          "COMD031",
+          "COMD032",
+          "COMD033",
+          "COMD034",
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -761,6 +1324,17 @@
       "question_ids": [
         "COM031"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM031"
+        ],
+        "medium": [
+          "COMM031"
+        ],
+        "hard": [
+          "COMD031"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -776,6 +1350,17 @@
       "question_ids": [
         "COM032"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM032"
+        ],
+        "medium": [
+          "COMM032"
+        ],
+        "hard": [
+          "COMD032"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -791,6 +1376,17 @@
       "question_ids": [
         "COM033"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM033"
+        ],
+        "medium": [
+          "COMM033"
+        ],
+        "hard": [
+          "COMD033"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -806,6 +1402,17 @@
       "question_ids": [
         "COM034"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM034"
+        ],
+        "medium": [
+          "COMM034"
+        ],
+        "hard": [
+          "COMD034"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -821,6 +1428,17 @@
       "question_ids": [
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM035"
+        ],
+        "medium": [
+          "COMM035"
+        ],
+        "hard": [
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -836,6 +1454,17 @@
       "question_ids": [
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM035"
+        ],
+        "medium": [
+          "COMM035"
+        ],
+        "hard": [
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -853,6 +1482,20 @@
         "COM034",
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM034",
+          "COM035"
+        ],
+        "medium": [
+          "COMM034",
+          "COMM035"
+        ],
+        "hard": [
+          "COMD034",
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -870,6 +1513,20 @@
         "COM032",
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM032",
+          "COM035"
+        ],
+        "medium": [
+          "COMM032",
+          "COMM035"
+        ],
+        "hard": [
+          "COMD032",
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -885,6 +1542,17 @@
       "question_ids": [
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM035"
+        ],
+        "medium": [
+          "COMM035"
+        ],
+        "hard": [
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -900,6 +1568,17 @@
       "question_ids": [
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM035"
+        ],
+        "medium": [
+          "COMM035"
+        ],
+        "hard": [
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -921,6 +1600,26 @@
         "COM038",
         "COM039"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM036",
+          "COM037",
+          "COM038",
+          "COM039"
+        ],
+        "medium": [
+          "COMM036",
+          "COMM037",
+          "COMM038",
+          "COMM039"
+        ],
+        "hard": [
+          "COMD036",
+          "COMD037",
+          "COMD038",
+          "COMD039"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -936,6 +1635,17 @@
       "question_ids": [
         "COM036"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM036"
+        ],
+        "medium": [
+          "COMM036"
+        ],
+        "hard": [
+          "COMD036"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -951,6 +1661,17 @@
       "question_ids": [
         "COM037"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM037"
+        ],
+        "medium": [
+          "COMM037"
+        ],
+        "hard": [
+          "COMD037"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -966,6 +1687,17 @@
       "question_ids": [
         "COM038"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM038"
+        ],
+        "medium": [
+          "COMM038"
+        ],
+        "hard": [
+          "COMD038"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -981,6 +1713,17 @@
       "question_ids": [
         "COM039"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM039"
+        ],
+        "medium": [
+          "COMM039"
+        ],
+        "hard": [
+          "COMD039"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -996,6 +1739,17 @@
       "question_ids": [
         "COM039"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM039"
+        ],
+        "medium": [
+          "COMM039"
+        ],
+        "hard": [
+          "COMD039"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1011,6 +1765,17 @@
       "question_ids": [
         "COM040"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM040"
+        ],
+        "medium": [
+          "COMM040"
+        ],
+        "hard": [
+          "COMD040"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1034,6 +1799,29 @@
         "COM044",
         "COM045"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM041",
+          "COM042",
+          "COM043",
+          "COM044",
+          "COM045"
+        ],
+        "medium": [
+          "COMM041",
+          "COMM042",
+          "COMM043",
+          "COMM044",
+          "COMM045"
+        ],
+        "hard": [
+          "COMD041",
+          "COMD042",
+          "COMD043",
+          "COMD044",
+          "COMD045"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1049,6 +1837,17 @@
       "question_ids": [
         "COM041"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM041"
+        ],
+        "medium": [
+          "COMM041"
+        ],
+        "hard": [
+          "COMD041"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1064,6 +1863,17 @@
       "question_ids": [
         "COM042"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM042"
+        ],
+        "medium": [
+          "COMM042"
+        ],
+        "hard": [
+          "COMD042"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1079,6 +1889,17 @@
       "question_ids": [
         "COM043"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM043"
+        ],
+        "medium": [
+          "COMM043"
+        ],
+        "hard": [
+          "COMD043"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1094,6 +1915,17 @@
       "question_ids": [
         "COM044"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM044"
+        ],
+        "medium": [
+          "COMM044"
+        ],
+        "hard": [
+          "COMD044"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1109,6 +1941,17 @@
       "question_ids": [
         "COM041"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM041"
+        ],
+        "medium": [
+          "COMM041"
+        ],
+        "hard": [
+          "COMD041"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1124,6 +1967,17 @@
       "question_ids": [
         "COM045"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM045"
+        ],
+        "medium": [
+          "COMM045"
+        ],
+        "hard": [
+          "COMD045"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1139,6 +1993,17 @@
       "question_ids": [
         "COM045"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM045"
+        ],
+        "medium": [
+          "COMM045"
+        ],
+        "hard": [
+          "COMD045"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1154,6 +2019,17 @@
       "question_ids": [
         "COM045"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM045"
+        ],
+        "medium": [
+          "COMM045"
+        ],
+        "hard": [
+          "COMD045"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1171,6 +2047,20 @@
         "COM041",
         "COM045"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM041",
+          "COM045"
+        ],
+        "medium": [
+          "COMM041",
+          "COMM045"
+        ],
+        "hard": [
+          "COMD041",
+          "COMD045"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1186,6 +2076,17 @@
       "question_ids": [
         "COM042"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM042"
+        ],
+        "medium": [
+          "COMM042"
+        ],
+        "hard": [
+          "COMD042"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1201,6 +2102,17 @@
       "question_ids": [
         "COM044"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM044"
+        ],
+        "medium": [
+          "COMM044"
+        ],
+        "hard": [
+          "COMD044"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1224,6 +2136,29 @@
         "COM049",
         "COM050"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM046",
+          "COM047",
+          "COM048",
+          "COM049",
+          "COM050"
+        ],
+        "medium": [
+          "COMM046",
+          "COMM047",
+          "COMM048",
+          "COMM049",
+          "COMM050"
+        ],
+        "hard": [
+          "COMD046",
+          "COMD047",
+          "COMD048",
+          "COMD049",
+          "COMD050"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1247,6 +2182,29 @@
         "COM049",
         "COM050"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM046",
+          "COM047",
+          "COM048",
+          "COM049",
+          "COM050"
+        ],
+        "medium": [
+          "COMM046",
+          "COMM047",
+          "COMM048",
+          "COMM049",
+          "COMM050"
+        ],
+        "hard": [
+          "COMD046",
+          "COMD047",
+          "COMD048",
+          "COMD049",
+          "COMD050"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1262,6 +2220,17 @@
       "question_ids": [
         "COM046"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM046"
+        ],
+        "medium": [
+          "COMM046"
+        ],
+        "hard": [
+          "COMD046"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1277,6 +2246,17 @@
       "question_ids": [
         "COM046"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM046"
+        ],
+        "medium": [
+          "COMM046"
+        ],
+        "hard": [
+          "COMD046"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1292,6 +2272,17 @@
       "question_ids": [
         "COM047"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM047"
+        ],
+        "medium": [
+          "COMM047"
+        ],
+        "hard": [
+          "COMD047"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1307,6 +2298,17 @@
       "question_ids": [
         "COM047"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM047"
+        ],
+        "medium": [
+          "COMM047"
+        ],
+        "hard": [
+          "COMD047"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1322,6 +2324,17 @@
       "question_ids": [
         "COM048"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM048"
+        ],
+        "medium": [
+          "COMM048"
+        ],
+        "hard": [
+          "COMD048"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1337,6 +2350,17 @@
       "question_ids": [
         "COM048"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM048"
+        ],
+        "medium": [
+          "COMM048"
+        ],
+        "hard": [
+          "COMD048"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1352,6 +2376,17 @@
       "question_ids": [
         "COM049"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM049"
+        ],
+        "medium": [
+          "COMM049"
+        ],
+        "hard": [
+          "COMD049"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1367,6 +2402,17 @@
       "question_ids": [
         "COM049"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM049"
+        ],
+        "medium": [
+          "COMM049"
+        ],
+        "hard": [
+          "COMD049"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1382,6 +2428,17 @@
       "question_ids": [
         "COM050"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM050"
+        ],
+        "medium": [
+          "COMM050"
+        ],
+        "hard": [
+          "COMD050"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1397,6 +2454,17 @@
       "question_ids": [
         "COM050"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM050"
+        ],
+        "medium": [
+          "COMM050"
+        ],
+        "hard": [
+          "COMD050"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1412,6 +2480,17 @@
       "question_ids": [
         "COM050"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM050"
+        ],
+        "medium": [
+          "COMM050"
+        ],
+        "hard": [
+          "COMD050"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1427,6 +2506,17 @@
       "question_ids": [
         "COM026"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM026"
+        ],
+        "medium": [
+          "COMM026"
+        ],
+        "hard": [
+          "COMD026"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1450,6 +2540,29 @@
         "COM034",
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM031",
+          "COM032",
+          "COM033",
+          "COM034",
+          "COM035"
+        ],
+        "medium": [
+          "COMM031",
+          "COMM032",
+          "COMM033",
+          "COMM034",
+          "COMM035"
+        ],
+        "hard": [
+          "COMD031",
+          "COMD032",
+          "COMD033",
+          "COMD034",
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1467,6 +2580,20 @@
         "COM039",
         "COM040"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM039",
+          "COM040"
+        ],
+        "medium": [
+          "COMM039",
+          "COMM040"
+        ],
+        "hard": [
+          "COMD039",
+          "COMD040"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1482,6 +2609,17 @@
       "question_ids": [
         "COM045"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM045"
+        ],
+        "medium": [
+          "COMM045"
+        ],
+        "hard": [
+          "COMD045"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1505,6 +2643,29 @@
         "COM049",
         "COM050"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM046",
+          "COM047",
+          "COM048",
+          "COM049",
+          "COM050"
+        ],
+        "medium": [
+          "COMM046",
+          "COMM047",
+          "COMM048",
+          "COMM049",
+          "COMM050"
+        ],
+        "hard": [
+          "COMD046",
+          "COMD047",
+          "COMD048",
+          "COMD049",
+          "COMD050"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1520,6 +2681,17 @@
       "question_ids": [
         "COM006"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM006"
+        ],
+        "medium": [
+          "COMM006"
+        ],
+        "hard": [
+          "COMD006"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1549,6 +2721,38 @@
         "COM059",
         "COM060"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM051",
+          "COM052",
+          "COM053",
+          "COM056",
+          "COM057",
+          "COM058",
+          "COM059",
+          "COM060"
+        ],
+        "medium": [
+          "COMM051",
+          "COMM052",
+          "COMM053",
+          "COMM056",
+          "COMM057",
+          "COMM058",
+          "COMM059",
+          "COMM060"
+        ],
+        "hard": [
+          "COMD051",
+          "COMD052",
+          "COMD053",
+          "COMD056",
+          "COMD057",
+          "COMD058",
+          "COMD059",
+          "COMD060"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1572,6 +2776,29 @@
         "COM059",
         "COM060"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM056",
+          "COM057",
+          "COM058",
+          "COM059",
+          "COM060"
+        ],
+        "medium": [
+          "COMM056",
+          "COMM057",
+          "COMM058",
+          "COMM059",
+          "COMM060"
+        ],
+        "hard": [
+          "COMD056",
+          "COMD057",
+          "COMD058",
+          "COMD059",
+          "COMD060"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1587,6 +2814,17 @@
       "question_ids": [
         "COM039"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM039"
+        ],
+        "medium": [
+          "COMM039"
+        ],
+        "hard": [
+          "COMD039"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1610,6 +2848,29 @@
         "COM044",
         "COM045"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM041",
+          "COM042",
+          "COM043",
+          "COM044",
+          "COM045"
+        ],
+        "medium": [
+          "COMM041",
+          "COMM042",
+          "COMM043",
+          "COMM044",
+          "COMM045"
+        ],
+        "hard": [
+          "COMD041",
+          "COMD042",
+          "COMD043",
+          "COMD044",
+          "COMD045"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1633,6 +2894,29 @@
         "COM034",
         "COM035"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM031",
+          "COM032",
+          "COM033",
+          "COM034",
+          "COM035"
+        ],
+        "medium": [
+          "COMM031",
+          "COMM032",
+          "COMM033",
+          "COMM034",
+          "COMM035"
+        ],
+        "hard": [
+          "COMD031",
+          "COMD032",
+          "COMD033",
+          "COMD034",
+          "COMD035"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1650,6 +2934,20 @@
         "COM062",
         "COM063"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM062",
+          "COM063"
+        ],
+        "medium": [
+          "COMM062",
+          "COMM063"
+        ],
+        "hard": [
+          "COMD062",
+          "COMD063"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1665,6 +2963,17 @@
       "question_ids": [
         "COM064"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM064"
+        ],
+        "medium": [
+          "COMM064"
+        ],
+        "hard": [
+          "COMD064"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1680,6 +2989,17 @@
       "question_ids": [
         "COM065"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM065"
+        ],
+        "medium": [
+          "COMM065"
+        ],
+        "hard": [
+          "COMD065"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1695,6 +3015,17 @@
       "question_ids": [
         "COM066"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM066"
+        ],
+        "medium": [
+          "COMM066"
+        ],
+        "hard": [
+          "COMD066"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1716,6 +3047,26 @@
         "COM069",
         "COM070"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM067",
+          "COM068",
+          "COM069",
+          "COM070"
+        ],
+        "medium": [
+          "COMM067",
+          "COMM068",
+          "COMM069",
+          "COMM070"
+        ],
+        "hard": [
+          "COMD067",
+          "COMD068",
+          "COMD069",
+          "COMD070"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1735,6 +3086,23 @@
         "COM072",
         "COM073"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM071",
+          "COM072",
+          "COM073"
+        ],
+        "medium": [
+          "COMM071",
+          "COMM072",
+          "COMM073"
+        ],
+        "hard": [
+          "COMD071",
+          "COMD072",
+          "COMD073"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1752,6 +3120,20 @@
         "COM074",
         "COM075"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM074",
+          "COM075"
+        ],
+        "medium": [
+          "COMM074",
+          "COMM075"
+        ],
+        "hard": [
+          "COMD074",
+          "COMD075"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1775,6 +3157,29 @@
         "COM079",
         "COM080"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM076",
+          "COM077",
+          "COM078",
+          "COM079",
+          "COM080"
+        ],
+        "medium": [
+          "COMM076",
+          "COMM077",
+          "COMM078",
+          "COMM079",
+          "COMM080"
+        ],
+        "hard": [
+          "COMD076",
+          "COMD077",
+          "COMD078",
+          "COMD079",
+          "COMD080"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     },
     {
@@ -1790,6 +3195,17 @@
       "question_ids": [
         "COM080"
       ],
+      "question_ids_by_difficulty": {
+        "easy": [
+          "COM080"
+        ],
+        "medium": [
+          "COMM080"
+        ],
+        "hard": [
+          "COMD080"
+        ]
+      },
       "question_coverage": "thematic_reference_not_each_component"
     }
   ]

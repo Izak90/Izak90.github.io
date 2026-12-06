@@ -1,0 +1,5622 @@
+{
+  "uc": "Comunicação no Fitness",
+  "version": "2026-12-06",
+  "difficulty": "hard",
+  "questions": [
+    {
+      "id": "COMD001",
+      "topic": "1. Fundamentos e dimensões da comunicação",
+      "type": "multiple_choice",
+      "question": "Uma cliente sabe executar a tarefa, mas diz «não percebo para que serve». O TEF propõe primeiro uma celebração de grupo. Que revisão responde melhor à lacuna indicada?",
+      "options": [
+        "Reconhecer a dúvida e reforçar o vínculo antes de terminar a sessão",
+        "Acordar a próxima sessão e observar se a compreensão surge na prática",
+        "Reforçar a pertença com uma experiência partilhada bem-sucedida",
+        "Explicar a finalidade e verificar a compreensão por reformulação"
+      ],
+      "answer": 3,
+      "explanation": "A lacuna declarada é o significado da tarefa. Apoio e pertença podem facilitar a conversa, mas falta ligar finalidade e execução e verificar entendimento; repetir a prática não demonstra essa ligação.",
+      "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+      "saberes": [
+        "COM-C001"
+      ]
+    },
+    {
+      "id": "COMD002",
+      "topic": "1. Fundamentos e dimensões da comunicação",
+      "type": "multiple_choice",
+      "question": "Um principiante compreende o plano e marcou a próxima sessão, mas sente vergonha de fazer perguntas. Qual intervenção responde mais diretamente ao problema ainda aberto?",
+      "options": [
+        "Rever os termos técnicos do plano e pedir que os repita ao grupo",
+        "Acolher a vergonha e abrir espaço para perguntar sem se sentir julgada",
+        "Integrar a cliente numa tarefa coletiva e avaliar apenas a participação",
+        "Acordar uma ação pequena e verificar o cumprimento na sessão seguinte"
+      ],
+      "answer": 1,
+      "explanation": "Já compreende o plano e tem ação marcada. O obstáculo é poder expor dúvidas com segurança. Participação coletiva pode apoiar pertença, mas não demonstra segurança para perguntar.",
+      "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+      "saberes": [
+        "COM-C002"
+      ]
+    },
+    {
+      "id": "COMD003",
+      "topic": "1. Fundamentos e dimensões da comunicação",
+      "type": "multiple_choice",
+      "question": "Depois de uma conversa acolhedora e clara, o cliente diz «faz sentido», mas não sabe como começar. Qual fecho completa melhor a dimensão em falta?",
+      "options": [
+        "Pedir que explique o plano por palavras próprias e terminar com incentivo",
+        "Acordar um passo viável que ligue a compreensão à ação concreta",
+        "Partilhar uma narrativa de início gradual e deixar o próximo passo em aberto",
+        "Reforçar o vínculo reconhecendo a dificuldade de começar"
+      ],
+      "answer": 1,
+      "explanation": "Compreensão e acolhimento já ocorreram. Uma história de pequenos passos é pertinente, mas, se o início permanece indefinido, falta converter o sentido em ação concreta.",
+      "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+      "saberes": [
+        "COM-C003"
+      ]
+    },
+    {
+      "id": "COMD004",
+      "topic": "1. Fundamentos e dimensões da comunicação",
+      "type": "multiple_choice",
+      "question": "Uma aluna sente-se apoiada pelo TEF e cumpre o plano, mas diz «aqui sou sempre uma visitante». Qual prioridade decorre das quatro dimensões?",
+      "options": [
+        "Reforçar a relação com o TEF através de conversas individuais regulares",
+        "Facilitar participação reconhecida no grupo",
+        "Reconhecer publicamente a assiduidade sem criar oportunidade de participação",
+        "Rever metas individuais para tornar mais visível o progresso pessoal"
+      ],
+      "answer": 1,
+      "explanation": "A cliente identifica falta de pertença. Reconhecimento público pode ajudar, mas isolado não cria participação e identidade partilhada; vínculo individual e progresso não substituem a dimensão social.",
+      "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+      "saberes": [
+        "COM-C004"
+      ]
+    },
+    {
+      "id": "COMD005",
+      "topic": "1. Fundamentos e dimensões da comunicação",
+      "type": "multiple_choice",
+      "question": "Um clube avalia a comunicação apenas pelo número de inscrições imediatas. Qual revisão respeita melhor o modelo das quatro dimensões?",
+      "options": [
+        "Medir intenção de regressar e confiança no TEF como síntese das quatro dimensões",
+        "Combinar inscrições com satisfação e usar estes dois dados como prova integral",
+        "Verificar compreensão, apoio, ação e pertença sem os deduzir das inscrições",
+        "Avaliar aprendizagem e frequência, presumindo pertença a partir da presença"
+      ],
+      "answer": 2,
+      "explanation": "São quatro dimensões distintas. Aprendizagem e frequência informam compreensão e ação; presença física não demonstra pertença, tal como satisfação não demonstra entendimento.",
+      "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+      "saberes": [
+        "COM-C005"
+      ]
+    },
+    {
+      "id": "COMD006",
+      "topic": "2. Storytelling e mecanismos narrativos",
+      "type": "multiple_choice",
+      "question": "Um TEF conta a sua vitória desportiva com muitos detalhes, mas o cliente não percebe a ligação ao seu próprio treino. Que revisão melhora mais o storytelling profissional?",
+      "options": [
+        "Tornar o conflito mais nítido mantendo o sucesso pessoal do TEF como conclusão",
+        "Conservar a história e pedir ao cliente que encontre sozinho a aplicação",
+        "Ligar a mudança narrada à realidade do cliente e ao seu propósito de treino",
+        "Acrescentar dados técnicos corretos sem mudar o protagonista ou o fecho"
+      ],
+      "answer": 2,
+      "explanation": "Estrutura e factos podem melhorar uma história sem resolver a irrelevância para o cliente. A revisão superior torna explícita a ligação ao propósito e à mudança de quem a ouve.",
+      "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C006"
+      ]
+    },
+    {
+      "id": "COMD007",
+      "topic": "2. Storytelling e mecanismos narrativos",
+      "type": "multiple_choice",
+      "question": "Numa apresentação, «ativação neural completa» é explicada como atividade uniforme de todo o cérebro em qualquer história. Que correção preserva melhor a formulação da UC?",
+      "options": [
+        "Descrever a mobilização conjunta como igual em intensidade para todos os ouvintes",
+        "Articular linguagem, emoção e ação, distinguindo múltiplos sistemas de atividade cerebral uniforme",
+        "Relacionar a história com sistemas sensoriais e motores, assumindo resposta idêntica",
+        "Definir o mecanismo apenas pela emoção, por ser ela que torna a mensagem memorável"
+      ],
+      "answer": 1,
+      "explanation": "A formulação didática articula linguagem, emoção e ação. A menção a vários sistemas não significa intensidade igual ou resposta idêntica; reduzir à emoção perde elementos da Lista.",
+      "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C007"
+      ]
+    },
+    {
+      "id": "COMD008",
+      "topic": "2. Storytelling e mecanismos narrativos",
+      "type": "multiple_choice",
+      "question": "Uma cliente ficou tão imersa numa história que aceitou uma promessa sem a questionar. Qual conclusão profissional é mais adequada?",
+      "options": [
+        "Confirmar apenas que a cliente compreendeu a promessa antes de a repetir",
+        "Considerar a aceitação um efeito desejado e adiar a avaliação da promessa",
+        "Usar o envolvimento como indicador suficiente de influência profissional responsável",
+        "Imersão pede maior cuidado factual"
+      ],
+      "answer": 3,
+      "explanation": "Compreender a promessa não prova a sua verdade. O transporte pode reduzir distância crítica; a responsabilidade exige avaliar o conteúdo, mesmo quando envolvimento e aceitação são elevados.",
+      "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C008"
+      ]
+    },
+    {
+      "id": "COMD009",
+      "topic": "2. Storytelling e mecanismos narrativos",
+      "type": "multiple_choice",
+      "question": "Uma narrativa tem muitas emoções e episódios, mas a audiência não distingue o desafio da resolução. Qual alteração atua mais diretamente no mecanismo em falta?",
+      "options": [
+        "Organizar os episódios por intensidade emocional sem distinguir o desafio",
+        "Repetir os acontecimentos mais importantes mantendo implícita a relação temporal",
+        "Organizar início, conflito e resolução, explicitando a relação entre os eventos",
+        "Clarificar a mensagem final e conservar a mesma sequência dispersa de episódios"
+      ],
+      "answer": 2,
+      "explanation": "Uma moral clara ou picos emocionais podem ajudar atenção. A lacuna é a segmentação dos acontecimentos: o ouvinte precisa de reconhecer situação, desafio e evolução, não apenas os episódios mais intensos.",
+      "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C009"
+      ]
+    },
+    {
+      "id": "COMD010",
+      "topic": "2. Storytelling e mecanismos narrativos",
+      "type": "multiple_choice",
+      "question": "O TEF usa uma analogia com condução e descobre que o cliente nunca conduziu. Qual decisão serve melhor os esquemas mentais?",
+      "options": [
+        "Preferir a analogia mais corrente no grupo, mesmo sem experiência individual correspondente",
+        "Manter a analogia e verificar apenas se o cliente consegue reproduzir a comparação",
+        "Explicar a condução até o cliente dominar os termos usados na analogia",
+        "Escolher uma referência conhecida do cliente e verificar a ligação à nova ideia"
+      ],
+      "answer": 3,
+      "explanation": "Conhecer os termos ou repetir a comparação não equivale a ligar a uma experiência familiar. A familiaridade do grupo ou do TEF não demonstra a do cliente.",
+      "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C010"
+      ]
+    },
+    {
+      "id": "COMD011",
+      "topic": "3. Emoção, cérebro e tomada de decisão",
+      "type": "multiple_choice",
+      "question": "Após ter sido ridicularizado noutro clube, um cliente evita experimentar um exercício que entende tecnicamente. Qual leitura orienta melhor a resposta do TEF?",
+      "options": [
+        "Usar um relato de sucesso semelhante e presumir que substituiu a associação negativa",
+        "Explorar o significado da experiência anterior e criar segurança para experimentar",
+        "Propor um desafio pequeno sem explorar o significado da experiência anterior",
+        "Rever os argumentos técnicos antes de voltar à experiência que desencadeia vergonha"
+      ],
+      "answer": 1,
+      "explanation": "Um passo pequeno pode ser útil, mas ignorar a associação emocional mantém por esclarecer o obstáculo declarado. O marcador somático ajuda a compreender o significado passado, sem diagnosticar nem prometer apagá-lo.",
+      "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C011"
+      ]
+    },
+    {
+      "id": "COMD012",
+      "topic": "3. Emoção, cérebro e tomada de decisão",
+      "type": "multiple_choice",
+      "question": "Um colega usa a distinção límbico/pré-frontal para dizer «quem está emocionado não pensa». Qual reformulação é mais fiel às aulas?",
+      "options": [
+        "A emoção antecede a deliberação e determina necessariamente a conclusão racional",
+        "A distinção separa decisões emocionais de decisões racionais sem influência mútua",
+        "O processamento deliberado substitui a emoção logo que recebe informação correta",
+        "A emoção rápida pode anteceder a deliberação"
+      ],
+      "answer": 3,
+      "explanation": "A aula descreve antecedência possível e processos funcionais, não determinação inevitável. Informar pode apoiar a deliberação, mas não demonstra que a emoção deixou de influenciar.",
+      "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C012"
+      ]
+    },
+    {
+      "id": "COMD013",
+      "topic": "3. Emoção, cérebro e tomada de decisão",
+      "type": "multiple_choice",
+      "question": "Uma cliente recusa um plano enquanto recorda uma experiência humilhante. O TEF pretende usar a ideia «emoção precede razão». Qual ação é superior?",
+      "options": [
+        "Acolher a experiência e tomar a decisão pela cliente para reduzir incerteza",
+        "Acolher a experiência e discutir o plano com informação e escolha da cliente",
+        "Usar a emoção como primeiro recurso e dispensar depois a discussão de alternativas",
+        "Dar informação técnica completa e avaliar apenas se consegue repeti-la"
+      ],
+      "answer": 1,
+      "explanation": "Acolher cria condições para ponderar argumentos e escolhas. O distrator próximo reconhece a emoção, mas decidir pela cliente confunde segurança com retirar participação.",
+      "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C013"
+      ]
+    },
+    {
+      "id": "COMD014",
+      "topic": "3. Emoção, cérebro e tomada de decisão",
+      "type": "multiple_choice",
+      "question": "Para preparar uma explicação técnica, um TEF propõe provocar vergonha e depois aliviar a tensão com a sua solução. Que revisão é mais adequada?",
+      "options": [
+        "Usar um episódio desconfortável verdadeiro para intensificar a emoção antes da solução",
+        "Construir apoio e segurança, observando a reação em vez de fabricar vergonha para captar atenção",
+        "Concentrar-se no alívio final, tratando o desconforto inicial como custo da aprendizagem",
+        "Obter concordância prévia para uma abordagem intensa e dispensar avaliação da reação"
+      ],
+      "answer": 1,
+      "explanation": "Intensidade emocional não basta para justificar o método. Nem uma concordância genérica elimina a responsabilidade de observar o efeito; fabricar vulnerabilidade para vender alívio contraria a influência ética.",
+      "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C014"
+      ]
+    },
+    {
+      "id": "COMD015",
+      "topic": "3. Emoção, cérebro e tomada de decisão",
+      "type": "multiple_choice",
+      "question": "Uma campanha anuncia «cada história liberta oxitocina e garante confiança em qualquer pessoa». Qual versão respeita melhor as fontes?",
+      "options": [
+        "Relacionar oxitocina com ligação social, preservando a ressalva de variação com pessoa e contexto",
+        "Relacionar oxitocina com confiança e garantir o efeito quando a narrativa é autêntica",
+        "Conservar a associação como tendência e usá-la para prever a confiança individual",
+        "Relacionar oxitocina com ligação e aplicar o mesmo efeito a públicos da mesma idade"
+      ],
+      "answer": 0,
+      "explanation": "A p. 21 ressalva que os efeitos variam. Autenticidade, idade ou associação geral não permitem garantir nem prever a confiança de uma pessoa apenas a partir de uma narrativa.",
+      "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+      "saberes": [
+        "COM-C015"
+      ]
+    },
+    {
+      "id": "COMD016",
+      "topic": "4. Memória narrativa e rigor da comunicação",
+      "type": "multiple_choice",
+      "question": "Um formando pretende explicar detalhadamente a DMN usando apenas estas aulas. Qual resposta editorial é mais rigorosa?",
+      "options": [
+        "Conservar a DMN e apresentar como seu mecanismo específico o que se explica do hipocampo",
+        "Referir a DMN como explicação suficiente de toda a memória narrativa por constar na Lista",
+        "Distinguir menção da Lista e detalhe das aulas",
+        "Descrever em detalhe redes narrativas sem assinalar quais relações não são desenvolvidas"
+      ],
+      "answer": 2,
+      "explanation": "É correto manter a DMN nos objetivos, mas não atribuir-lhe automaticamente o detalhe dado ao hipocampo. A revisão deve distinguir o que está mencionado do que está desenvolvido nestas fontes.",
+      "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C016"
+      ]
+    },
+    {
+      "id": "COMD017",
+      "topic": "4. Memória narrativa e rigor da comunicação",
+      "type": "multiple_choice",
+      "question": "Uma história emocional é muito recordada, mas contém uma recomendação incorreta. Qual avaliação é mais completa?",
+      "options": [
+        "Corrigir a recomendação e presumir que a nova versão substituiu imediatamente a memória",
+        "Usar a recordação como sinal de qualidade global e corrigir apenas se houver reclamação",
+        "Valorizar o envolvimento e reservar a revisão factual para narrativas menos memoráveis",
+        "Avaliar retenção e correção separadamente: uma recomendação errada também pode ser muito recordada"
+      ],
+      "answer": 3,
+      "explanation": "Memorabilidade não certifica conteúdo. É necessário corrigir o erro sem presumir que uma única correção apagou o que ficou retido; a atenção ganha não dispensa rigor.",
+      "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C017"
+      ]
+    },
+    {
+      "id": "COMD018",
+      "topic": "4. Memória narrativa e rigor da comunicação",
+      "type": "multiple_choice",
+      "question": "Um TEF quer tornar números do plano mais memoráveis. Qual solução melhor articula histórias e dados?",
+      "options": [
+        "Escolher os números de maior impacto, conservando a sequência narrativa mais persuasiva",
+        "Integrar os dados corretos numa sequência relevante para o cliente, ligando factos e significado",
+        "Envolver os números numa história conhecida sem verificar se a relação foi compreendida",
+        "Manter só os dados indispensáveis e substituir os restantes por uma moral motivacional"
+      ],
+      "answer": 1,
+      "explanation": "A narrativa pode tornar os dados acessíveis, mas deve conservar informação necessária e significado correto. Familiaridade da história não substitui verificar a ligação entre dados e mensagem.",
+      "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C018"
+      ]
+    },
+    {
+      "id": "COMD019",
+      "topic": "4. Memória narrativa e rigor da comunicação",
+      "type": "multiple_choice",
+      "question": "Um diapositivo comercial apresenta 22×, 65% e 5% como previsões de retenção deste grupo. Qual correção é mais defensável?",
+      "options": [
+        "Conservar os números e acrescentar que o resultado pode variar, mantendo a previsão do grupo",
+        "Identificar o estatuto de divulgação popular, sem usar os valores como previsão desta turma",
+        "Apresentar as medidas como médias orientadoras para prever cada turma",
+        "Usar os valores apenas em histórias emocionais, por ser esse o contexto em que foram divulgados"
+      ],
+      "answer": 1,
+      "explanation": "Um aviso de variabilidade não fundamenta uma previsão que a fonte não sustenta. Os números são identificados como divulgação popular; não são taxas universais nem estimativas validadas para esta turma.",
+      "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C019"
+      ]
+    },
+    {
+      "id": "COMD020",
+      "topic": "4. Memória narrativa e rigor da comunicação",
+      "type": "multiple_choice",
+      "question": "Uma frase motivacional incorreta tornou-se familiar após várias sessões. Qual decisão aplica melhor a Aula 1?",
+      "options": [
+        "Reduzir a frequência da frase sem esclarecer a informação incorreta que transmite",
+        "Substituir a frase por outra mais precisa e presumir correção imediata da crença",
+        "Acrescentar uma explicação correta, conservando a frase familiar como mote",
+        "Corrigir e repetir a versão validada"
+      ],
+      "answer": 3,
+      "explanation": "A familiaridade pode enviesar a verdade percebida. Corrigir explicitamente e reforçar a versão validada é superior a conservar o mote ou presumir que a troca eliminou a crença anterior.",
+      "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C020"
+      ]
+    },
+    {
+      "id": "COMD021",
+      "topic": "5. Ética e responsabilidade comunicacional",
+      "type": "multiple_choice",
+      "question": "Um testemunho verdadeiro descreve um progresso modesto. A equipa quer acrescentar um resultado que «provavelmente virá». Qual edição é superior?",
+      "options": [
+        "Conservar o testemunho verdadeiro e ampliar apenas os detalhes que criam maior esperança",
+        "Pedir autorização para o resultado futuro e apresentá-lo junto dos factos sem distinção",
+        "Partilhar o resultado previsto como possibilidade, mas ilustrá-lo como conquista já alcançada",
+        "Conservar o progresso observado e distinguir expectativas de conquistas efetivamente alcançadas"
+      ],
+      "answer": 3,
+      "explanation": "Esperança, autorização e emoção não convertem expectativa em facto. O limite preciso é distinguir o que ocorreu do que se espera, sem ampliar detalhes para criar impacto artificial.",
+      "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C021"
+      ]
+    },
+    {
+      "id": "COMD022",
+      "topic": "5. Ética e responsabilidade comunicacional",
+      "type": "multiple_choice",
+      "question": "Uma cliente aceita partilhar a melhoria de assiduidade; o TEF acrescenta detalhes íntimos sobre autoestima. Qual avaliação é mais adequada?",
+      "options": [
+        "Manter os detalhes por serem verdadeiros e úteis à compreensão da transformação",
+        "Pedir autorização genérica para divulgar a história, sem identificar os detalhes acrescentados",
+        "Confirmar autorização para os detalhes íntimos e rever o que é adequado expor",
+        "Retirar o nome e dispensar nova conversa sobre o conteúdo íntimo reconhecível"
+      ],
+      "answer": 2,
+      "explanation": "Consentimento deve ser explícito sobre a partilha e acompanhado de sensibilidade. Anonimizar só o nome ou obter uma autorização genérica não resolve exposição reconhecível de conteúdo não acordado.",
+      "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C022"
+      ]
+    },
+    {
+      "id": "COMD023",
+      "topic": "5. Ética e responsabilidade comunicacional",
+      "type": "multiple_choice",
+      "question": "Uma narrativa termina com «se respeitasses a tua família, compravas já este plano». Qual revisão preserva influência consciente?",
+      "options": [
+        "Ligar a compra à saúde familiar, mantendo a ideia de que recusar revela falta de cuidado",
+        "Usar a história para ativar valores familiares e omitir que a pessoa pode não comprar",
+        "Manter a ligação emocional e só reduzir a urgência temporal da decisão",
+        "Oferecer possibilidades relevantes, respeitando a decisão sem a condicionar à culpa"
+      ],
+      "answer": 3,
+      "explanation": "Relacionar valores pode ser pertinente, mas fazer da compra prova de cuidado mantém culpa. Reduzir urgência não resolve a condição moral imposta à escolha.",
+      "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C023"
+      ]
+    },
+    {
+      "id": "COMD024",
+      "topic": "5. Ética e responsabilidade comunicacional",
+      "type": "multiple_choice",
+      "question": "Um anúncio usa resultados reais e consentidos, mas ridiculariza corpos que não mudaram. Que princípio exige revisão adicional?",
+      "options": [
+        "Evitar nomes identificáveis e avaliar a campanha apenas pela resposta dos participantes",
+        "Rever o impacto social da comparação",
+        "Contextualizar os resultados, mas conservar a ridicularização como recurso humorístico",
+        "Confirmar novamente o consentimento e manter a comparação entre corpos"
+      ],
+      "answer": 1,
+      "explanation": "Factos e consentimento não esgotam a ética. A comparação ridicularizante pode reforçar normas e estereótipos além das pessoas envolvidas, mesmo se apresentada como humor.",
+      "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C024"
+      ]
+    },
+    {
+      "id": "COMD025",
+      "topic": "5. Ética e responsabilidade comunicacional",
+      "type": "multiple_choice",
+      "question": "Uma história é real, autorizada e envolvente, mas o fecho garante a todos o mesmo resultado. Qual decisão integrada é mais correta?",
+      "options": [
+        "Obter consentimento específico para a promessa e reforçar a autenticidade do testemunho",
+        "Retirar a garantia e rever também pressão, dignidade e efeitos coletivos, apesar da autorização",
+        "Acrescentar que há diferenças individuais, mas manter o mesmo resultado como promessa central",
+        "Conservar o resultado universal, limitando a divulgação a pessoas com objetivos semelhantes"
+      ],
+      "answer": 1,
+      "explanation": "Uma ressalva periférica não corrige uma promessa central universal. Consentimento ou semelhança de objetivos também não sustentam resultados garantidos; a decisão deve integrar os quatro princípios.",
+      "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+      "saberes": [
+        "COM-C025"
+      ]
+    },
+    {
+      "id": "COMD026",
+      "topic": "6. Intenção comunicativa e pragmática",
+      "type": "multiple_choice",
+      "question": "Um TEF escolhe primeiro uma história favorita e só depois procura o que quer provocar. Qual sequência melhora mais a intervenção?",
+      "options": [
+        "Manter a história e mudar apenas o canal para a aproximar do público",
+        "Definir o propósito e o público antes de selecionar uma história pertinente",
+        "Fixar a intenção depois de observar se a audiência ficou emocionalmente envolvida",
+        "Escolher uma estrutura forte e definir a intenção a partir da reação final"
+      ],
+      "answer": 1,
+      "explanation": "Reação informa avaliação, mas não substitui propósito prévio. Uma estrutura forte pode amplificar um efeito inadequado se a intenção e o público não orientarem a escolha.",
+      "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+      "saberes": [
+        "COM-C026"
+      ]
+    },
+    {
+      "id": "COMD027",
+      "topic": "6. Intenção comunicativa e pragmática",
+      "type": "multiple_choice",
+      "question": "«Já mantiveste duas sessões esta semana» informa um facto e procura reforçar confiança. Qual análise é mais completa?",
+      "options": [
+        "Reconhecer motivação e concluir que a frase deixou de ter função informativa",
+        "Reconhecer o facto e a ação de encorajar, sem presumir o efeito produzido",
+        "Classificar a frase pela informação e avaliar a intenção apenas pela sua forma gramatical",
+        "Identificar reforço de confiança e considerar a resposta motivacional assegurada"
+      ],
+      "answer": 1,
+      "explanation": "Uma afirmação factual pode encorajar. O efeito de confiança deve ser observado: intenção e forma da frase não o garantem, nem eliminam a componente informativa.",
+      "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+      "saberes": [
+        "COM-C027"
+      ]
+    },
+    {
+      "id": "COMD028",
+      "topic": "6. Intenção comunicativa e pragmática",
+      "type": "multiple_choice",
+      "question": "O TEF diz «podes experimentar», querendo inspirar, mas a cliente sente pressão. Que análise distingue corretamente os níveis?",
+      "options": [
+        "Frase: locução; pressão: intenção; inspirar: efeito previsto e confirmado",
+        "Frase: locução; inspirar: intenção; desconsiderar pressão por ser subjetiva",
+        "Frase: locução; inspirar: intenção; pressão: efeito",
+        "Frase: locução; pressão: efeito; inferir daí que o TEF quis necessariamente pressionar"
+      ],
+      "answer": 2,
+      "explanation": "O relato de pressão é um efeito distinto da intenção declarada. Deve ser considerado e explorado, sem o apagar nem deduzir automaticamente uma intenção intimidatória.",
+      "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+      "saberes": [
+        "COM-C028"
+      ]
+    },
+    {
+      "id": "COMD029",
+      "topic": "6. Intenção comunicativa e pragmática",
+      "type": "multiple_choice",
+      "question": "Uma pessoa chega frustrada e pede que a ouçam; o TEF começa por «o que te impede de avançar?». Qual revisão é mais adequada ao pedido inicial?",
+      "options": [
+        "Aguardar o fim do relato apenas para voltar ao desafio já planeado",
+        "Escutar e validar a frustração antes de avaliar a oportunidade de desafiar",
+        "Validar numa frase e insistir na pergunta mesmo sem disponibilidade da pessoa",
+        "Fazer a pergunta num tom suave e presumir que a suavidade cumpre o pedido de escuta"
+      ],
+      "answer": 1,
+      "explanation": "Tom e validação breve podem ajudar, mas não asseguram correspondência ao pedido. Escutar implica ajustar o momento do desafio à reação e disponibilidade da pessoa.",
+      "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+      "saberes": [
+        "COM-C029"
+      ]
+    },
+    {
+      "id": "COMD030",
+      "topic": "6. Intenção comunicativa e pragmática",
+      "type": "multiple_choice",
+      "question": "O objetivo é mobilizar para uma próxima ação viável. O cliente ficou inspirado, mas sai sem decisão. Qual alteração completa melhor a intenção?",
+      "options": [
+        "Confirmar que o cliente se sente inspirado e considerar a mobilização concluída",
+        "Fechar com uma imagem de futuro mais clara sem definir qualquer ação",
+        "Propor unilateralmente uma ação e tomar o silêncio como concordância",
+        "Acordar uma ação concreta, adequada à situação e compreendida pelo cliente"
+      ],
+      "answer": 3,
+      "explanation": "Inspiração pode apoiar a ação, mas não demonstra que ela foi escolhida. Uma proposta só completa a mobilização se se verificar que faz sentido, em vez de presumir acordo no silêncio.",
+      "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+      "saberes": [
+        "COM-C030"
+      ]
+    },
+    {
+      "id": "COMD031",
+      "topic": "7. Atos de fala e intenções pedagógicas",
+      "type": "multiple_choice",
+      "question": "Ao dizer «o teu registo mostra três presenças», o TEF faz uma afirmação verificável. Uma colega chama-lhe «estilo assertivo». Qual correção é superior?",
+      "options": [
+        "Ato diretivo se o cliente aumentar a assiduidade depois de ouvir a frase",
+        "Ato assertivo e, só por isso, evidência suficiente de escuta e respeito",
+        "Função referencial e, por isso, impossibilidade de servir intenção motivacional",
+        "Distinguir a afirmação factual do estilo, que exige avaliar clareza e respeito"
+      ],
+      "answer": 3,
+      "explanation": "A afirmação verificável é assertiva. Nem conteúdo factual prova estilo relacional respeitoso, nem um efeito comportamental posterior transforma a ação linguística numa ordem ou pedido.",
+      "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+      "saberes": [
+        "COM-C031"
+      ]
+    },
+    {
+      "id": "COMD032",
+      "topic": "7. Atos de fala e intenções pedagógicas",
+      "type": "multiple_choice",
+      "question": "«Que primeiro passo estás disposto a experimentar?» procura provocar reflexão e orientar uma escolha. Qual classificação é mais adequada?",
+      "options": [
+        "Diretivo interrogativo ao serviço do desafio",
+        "Expressivo ao serviço do acolhimento, porque dá espaço à disponibilidade do cliente",
+        "Compromissivo, porque a pergunta já vincula o TEF ao passo que vier a ser escolhido",
+        "Assertivo, porque pressupõe que existe algum passo possível para experimentar"
+      ],
+      "answer": 0,
+      "explanation": "Dar espaço é compatível com respeito, mas a ação predominante é solicitar resposta e reflexão. Pressupor uma possibilidade não transforma a pergunta numa afirmação nem numa promessa.",
+      "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+      "saberes": [
+        "COM-C032"
+      ]
+    },
+    {
+      "id": "COMD033",
+      "topic": "7. Atos de fala e intenções pedagógicas",
+      "type": "multiple_choice",
+      "question": "O TEF quer inspirar usando um compromissivo sem garantir uma transformação corporal. Qual opção cumpre melhor ambos os objetivos?",
+      "options": [
+        "Comprometo-me a garantir motivação contínua se cumprires o plano combinado",
+        "Comprometo-me a que este método produza em ti o resultado do testemunho",
+        "Comprometo-me a acompanhar o processo e a rever o plano contigo na próxima sessão",
+        "Comprometo-me com o acompanhamento e, por isso, o teu resultado fica assegurado"
+      ],
+      "answer": 2,
+      "explanation": "O TEF pode comprometer uma ação sua, como rever o plano. A condição de cumprimento ou a existência de acompanhamento não dá controlo sobre resultado e motivação futuros do cliente.",
+      "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+      "saberes": [
+        "COM-C033"
+      ]
+    },
+    {
+      "id": "COMD034",
+      "topic": "7. Atos de fala e intenções pedagógicas",
+      "type": "multiple_choice",
+      "question": "«Fico contente por partilhares essa conquista» é usado para acolher. Qual análise é mais precisa?",
+      "options": [
+        "Declarativo situacional, pois a frase reconhece a conquista e lhe dá importância",
+        "Assertivo, pois a conquista é um facto verificável mencionado pelo TEF",
+        "Expressão da satisfação do falante que pode servir a intenção de acolher",
+        "Compromissivo, pois partilhar alegria implica continuar a apoiar nas próximas sessões"
+      ],
+      "answer": 2,
+      "explanation": "A conquista pode ser factual, mas o enunciado em foco exprime contentamento. Reconhecê-la emocionalmente não constitui automaticamente promessa de apoio nem declaração de novo estatuto.",
+      "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+      "saberes": [
+        "COM-C034"
+      ]
+    },
+    {
+      "id": "COMD035",
+      "topic": "7. Atos de fala e intenções pedagógicas",
+      "type": "multiple_choice",
+      "question": "Num exercício pedagógico, «a partir de hoje, consideramos este o teu ponto de viragem» redefine a situação; o TEF acrescenta uma pergunta e um compromisso de revisão. Qual análise é superior?",
+      "options": [
+        "Declarativo que comprova a mudança, seguido de diretivo e compromissivo",
+        "Declarativo situacional, pedido e compromisso podem servir a mesma intenção",
+        "Assertivo sobre um progresso observado, seguido de pergunta e promessa",
+        "Um único declarativo, porque a intenção comum inspira a mesma mudança"
+      ],
+      "answer": 1,
+      "explanation": "O primeiro redefine situacionalmente o ponto de partida, não comprova progresso observado. A intenção comum não apaga as ações distintas de perguntar e assumir revisão futura.",
+      "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+      "saberes": [
+        "COM-C035"
+      ]
+    },
+    {
+      "id": "COMD036",
+      "topic": "8. Arco narrativo e modelo ABT",
+      "type": "multiple_choice",
+      "question": "Uma narrativa começa logo por «consegues mudar» sem situar a realidade do aluno. Qual revisão melhora a ancoragem?",
+      "options": [
+        "Acrescentar uma pergunta sobre a realidade, mas prosseguir sem ouvir a resposta",
+        "Descrever o resultado final em detalhe para criar ancoragem antes de conhecer a realidade",
+        "Começar pelo obstáculo mais frequente no grupo e presumir que representa o aluno",
+        "Situar realidade e sentir do aluno"
+      ],
+      "answer": 3,
+      "explanation": "Contexto é ancoragem na situação concreta. Uma pergunta sem escuta ou um obstáculo típico não demonstra que a narrativa situa este aluno e o que sente.",
+      "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+      "saberes": [
+        "COM-C036"
+      ]
+    },
+    {
+      "id": "COMD037",
+      "topic": "8. Arco narrativo e modelo ABT",
+      "type": "multiple_choice",
+      "question": "Uma cliente tem medo de falhar e horários de trabalho variáveis. Como representar melhor o conflito?",
+      "options": [
+        "Dois obstáculos reais, mas escolher só um para manter a estrutura narrativa válida",
+        "Representar medo interno e horários externos como obstáculos que podem coexistir",
+        "Medo interno; horários irrelevantes se a motivação para resolver o conflito for elevada",
+        "Horários externos; medo apenas como efeito final a rever depois da transformação"
+      ],
+      "answer": 1,
+      "explanation": "O arco admite articulação de conflito interno e externo. Simplificar não exige apagar uma condição relevante, e motivação alta não remove automaticamente o obstáculo dos horários.",
+      "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+      "saberes": [
+        "COM-C037"
+      ]
+    },
+    {
+      "id": "COMD038",
+      "topic": "8. Arco narrativo e modelo ABT",
+      "type": "multiple_choice",
+      "question": "Depois do desafio, a história diz «a pessoa passou a poder treinar em sessões curtas». Que análise é mais adequada?",
+      "options": [
+        "Contexto novo que dispensa identificar a ligação com o desafio anteriormente descrito",
+        "Transformação que, por ter ocorrido no relato, constitui previsão para o próximo cliente",
+        "Identificar a mudança possível e verificar se responde ao desafio anteriormente colocado",
+        "Mensagem final suficiente, porque qualquer resultado já explicita a ação desejada"
+      ],
+      "answer": 2,
+      "explanation": "A frase apresenta mudança, mas é preciso preservar ligação ao conflito e distinguir exemplo de previsão universal. Uma mudança narrada não explicita por si a ação do destinatário.",
+      "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+      "saberes": [
+        "COM-C038"
+      ]
+    },
+    {
+      "id": "COMD039",
+      "topic": "8. Arco narrativo e modelo ABT",
+      "type": "multiple_choice",
+      "question": "Um arco tem contexto, desafio e mudança, mas termina «e foi assim». Qual revisão melhora mais a função do fecho?",
+      "options": [
+        "Repetir a mudança possível e deixar ao aluno toda a identificação da mensagem",
+        "Explicitar a ideia decorrente da mudança e relacioná-la com a ação desejada",
+        "Concluir com um desafio novo para manter tensão, sem indicar o que reter",
+        "Escolher um lema memorável sem o relacionar com a decisão pretendida"
+      ],
+      "answer": 1,
+      "explanation": "Um lema pode ser memorável, mas falta pertinência para a ação. O fecho deve tornar clara a ideia que o destinatário leva, em vez de apenas prolongar tensão ou repetir episódios.",
+      "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+      "saberes": [
+        "COM-C039"
+      ]
+    },
+    {
+      "id": "COMD040",
+      "topic": "8. Arco narrativo e modelo ABT",
+      "type": "multiple_choice",
+      "question": "O cliente só dispõe de meio minuto. Qual microestrutura aplica melhor ABT sem perder causalidade?",
+      "options": [
+        "Queres manter a rotina e já começaste; mas os turnos mudam; por isso vamos combinar um passo ajustável",
+        "Queres manter a rotina e os turnos mudam; mas já começaste; por isso mantém o mesmo plano",
+        "Já começaste e queres continuar; por isso os turnos mudam; mas vamos combinar um passo ajustável",
+        "Os turnos mudam e queres continuar; mas vamos combinar um passo; por isso já começaste"
+      ],
+      "answer": 0,
+      "explanation": "ABT organiza situação, contraste e resposta consequente. Nomear os três conectores não basta: a resposta deve enfrentar o obstáculo, e não tomar o começo como consequência de uma decisão futura.",
+      "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+      "saberes": [
+        "COM-C040"
+      ]
+    },
+    {
+      "id": "COMD041",
+      "topic": "9. Funções da linguagem na narrativa",
+      "type": "multiple_choice",
+      "question": "Ao rever a síntese do Módulo 3, um formando decide que só existem cinco funções e elimina os contactos de abertura. Qual correção é melhor?",
+      "options": [
+        "Usar a síntese de cinco como revisão do conjunto anterior, sem assinalar a omissão",
+        "Incluir a abertura na emotiva sempre que também houver proximidade emocional",
+        "Usar as seis apenas no Módulo 2 e cinco quando a narrativa é profissional",
+        "Manter seis funções, incluindo a fática, assinalando a omissão na síntese"
+      ],
+      "answer": 3,
+      "explanation": "A síntese do Módulo 3 omite a fática, mas não a elimina. Abrir ou manter canal pode apoiar emoção sem ser equivalente a expressar sentimentos.",
+      "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+      "saberes": [
+        "COM-C041"
+      ]
+    },
+    {
+      "id": "COMD042",
+      "topic": "9. Funções da linguagem na narrativa",
+      "type": "multiple_choice",
+      "question": "Uma mensagem explica muito bem o benefício, mas pretende que o cliente escolha o próximo passo. Qual adição atua mais diretamente na função conativa?",
+      "options": [
+        "Perguntar se a explicação foi ouvida e considerar essa resposta a escolha do próximo passo",
+        "Explicar melhor o benefício e presumir que a ação se tornou evidente",
+        "Convidar a escolher uma ação viável, tornando explícita a direção para o recetor",
+        "Acrescentar uma imagem de futuro e deixar a decisão concreta inteiramente implícita"
+      ],
+      "answer": 2,
+      "explanation": "Compreensão, atenção e visão podem favorecer ação, mas não a dirigem necessariamente. O pedido de escolha atua diretamente na função conativa pretendida.",
+      "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+      "saberes": [
+        "COM-C042"
+      ]
+    },
+    {
+      "id": "COMD043",
+      "topic": "9. Funções da linguagem na narrativa",
+      "type": "multiple_choice",
+      "question": "«Hoje registaste duas sessões; chama-se frequência ao número de sessões por semana.» Qual leitura distingue melhor os segmentos?",
+      "options": [
+        "Referencial nos dois segmentos, porque explicar termos também transmite informação",
+        "Metalinguístico nos dois segmentos, por surgirem numa conversa sobre treino",
+        "Conativo no primeiro e referencial no segundo, pela intenção de aumentar presenças",
+        "Distinguir o facto referencial da explicação metalinguística do termo frequência"
+      ],
+      "answer": 3,
+      "explanation": "A distinção é o foco: facto observado versus explicação do código. Explicar um termo também informa, mas a função específica do segundo segmento é construir significado comum.",
+      "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+      "saberes": [
+        "COM-C043"
+      ]
+    },
+    {
+      "id": "COMD044",
+      "topic": "9. Funções da linguagem na narrativa",
+      "type": "multiple_choice",
+      "question": "O TEF diz «cada treino é uma semente», mas o cliente entende uma promessa literal de resultado. Qual revisão preserva melhor a função poética?",
+      "options": [
+        "Clarificar a metáfora e o seu limite",
+        "Explicar o significado figurado e conservar a promessa factual de que todo o treino dá igual resultado",
+        "Conservar a frase por ser figurada e atribuir ao cliente a interpretação literal",
+        "Acrescentar ritmo e repetir a mesma imagem até que o efeito memorável seja claro"
+      ],
+      "answer": 0,
+      "explanation": "A poética não dispensa clareza nem rigor. Explicar a figura e manter a garantia continuaria a confundir mensagem memorável com prova de resultado universal.",
+      "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+      "saberes": [
+        "COM-C044"
+      ]
+    },
+    {
+      "id": "COMD045",
+      "topic": "9. Funções da linguagem na narrativa",
+      "type": "multiple_choice",
+      "question": "Uma explicação é tecnicamente correta, mas o cliente não entende os termos e deixou de acompanhar. Qual combinação serve melhor a situação?",
+      "options": [
+        "Reduzir a extensão da explicação sem esclarecer as palavras que criaram a dificuldade",
+        "Retomar o contacto, esclarecer os termos e verificar significado partilhado, para além de um aceno",
+        "Perguntar se está a acompanhar e prosseguir com os mesmos termos depois de um aceno",
+        "Substituir todos os termos por uma metáfora e presumir entendimento pela familiaridade"
+      ],
+      "answer": 1,
+      "explanation": "O aceno pode informar contacto, mas não comprova significado partilhado. A situação exige articular canal e metalinguística, verificando o que foi compreendido.",
+      "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+      "saberes": [
+        "COM-C045"
+      ]
+    },
+    {
+      "id": "COMD046",
+      "topic": "10. Adaptação ao público e ao contexto",
+      "type": "multiple_choice",
+      "question": "Um adulto sénior pede um desafio energético, contrariando a preferência que o TEF esperava pela idade. Qual decisão é superior?",
+      "options": [
+        "Seguir o perfil etário do slide e tratar o pedido como exceção a não considerar",
+        "Confirmar a preferência uma vez e usá-la sem revisão em todas as sessões futuras",
+        "Adotar a mensagem energética por ser pedida e deixar de verificar objetivo e reação",
+        "Confirmar objetivos e preferência manifestada, adaptando a abordagem e observando a reação individual"
+      ],
+      "answer": 3,
+      "explanation": "A preferência expressa deve contar, mas não substitui objetivos e contexto. Evitar estereótipo etário também não significa fixar para sempre uma preferência manifestada hoje.",
+      "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+      "saberes": [
+        "COM-C046"
+      ]
+    },
+    {
+      "id": "COMD047",
+      "topic": "10. Adaptação ao público e ao contexto",
+      "type": "multiple_choice",
+      "question": "Um cliente muito motivado tem histórico de desistências e hoje mostra receio. Que adaptação é mais completa?",
+      "options": [
+        "Oferecer apenas proteção e adiar indefinidamente qualquer desafio que ele deseje",
+        "Articular desafio viável e segurança, considerando o histórico e o receio manifestado",
+        "Usar um desafio bem-sucedido de outro cliente com histórico semelhante sem verificar a reação",
+        "Explorar o histórico e manter a exigência máxima, por a motivação atual ser elevada"
+      ],
+      "answer": 1,
+      "explanation": "Os fatores combinam-se. Ter motivação alta não remove o receio; um caso semelhante também não permite presumir a mesma resposta individual.",
+      "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+      "saberes": [
+        "COM-C047"
+      ]
+    },
+    {
+      "id": "COMD048",
+      "topic": "10. Adaptação ao público e ao contexto",
+      "type": "multiple_choice",
+      "question": "Uma cliente com pouca literacia técnica pede razões claras para o plano. Qual resposta melhor concilia acessibilidade e respeito?",
+      "options": [
+        "Usar uma analogia e considerar a explicação suficiente se a cliente disser que gostou",
+        "Manter a precisão dos termos e avaliar a compreensão pela ausência de perguntas",
+        "Explicar com exemplos e verificar entendimento",
+        "Simplificar palavras e retirar as razões para não sobrecarregar quem tem baixa literacia"
+      ],
+      "answer": 2,
+      "explanation": "Baixa literacia pede acessibilidade, não retirada de razões. Gostar ou não perguntar não demonstra compreensão; exemplos e clarificação devem preservar sentido e participação.",
+      "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+      "saberes": [
+        "COM-C048"
+      ]
+    },
+    {
+      "id": "COMD049",
+      "topic": "10. Adaptação ao público e ao contexto",
+      "type": "multiple_choice",
+      "question": "Um TEF escolhe uma narrativa coletiva pela nacionalidade do cliente, que prefere decisões autónomas. Qual revisão é mais adequada?",
+      "options": [
+        "Manter a narrativa coletiva, mas apresentar a escolha como sinal de respeito cultural",
+        "Combinar duas narrativas nacionais e escolher a que tiver maior efeito persuasivo imediato",
+        "Mudar para narrativa autónoma e usar essa preferência como perfil estável da pessoa",
+        "Perguntar pelos valores do cliente e adaptar a mensagem, sem transformar nacionalidade em perfil"
+      ],
+      "answer": 3,
+      "explanation": "A preferência individual deve orientar o ajuste, sem novo rótulo fixo. Nacionalidade não demonstra valores e uma reação persuasiva imediata não valida a generalização cultural.",
+      "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+      "saberes": [
+        "COM-C049"
+      ]
+    },
+    {
+      "id": "COMD050",
+      "topic": "10. Adaptação ao público e ao contexto",
+      "type": "multiple_choice",
+      "question": "Uma aluna nova prefere áudio, dispõe de pouco tempo e ainda não confia no TEF. Qual opção articula melhor os fatores?",
+      "options": [
+        "Mensagem curta no canal preferido, omitindo contexto e clareza para maximizar rapidez",
+        "Áudio breve e muito desafiante, porque a preferência de canal já garante adequação",
+        "Narrativa completa em áudio para criar confiança, mesmo ultrapassando o tempo disponível",
+        "Escolher áudio breve e claro, com enquadramento seguro para a relação ainda nova"
+      ],
+      "answer": 3,
+      "explanation": "Canal e brevidade não bastam. A relação nova pede segurança e clareza; reduzir ao ponto de omitir sentido ou usar ousadia prematura conserva fatores de desadaptação.",
+      "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+      "saberes": [
+        "COM-C050"
+      ]
+    },
+    {
+      "id": "COMD051",
+      "topic": "11. Storytelling no treino, adesão e liderança",
+      "type": "multiple_choice",
+      "question": "Para motivar uma iniciante, o TEF conta um percurso de pequenas conquistas e termina com uma comparação humilhante com atletas. Qual revisão é prioritária?",
+      "options": [
+        "Retirar palavras humilhantes, mas manter o valor pessoal condicionado a atingir o padrão",
+        "Retirar a comparação humilhante e ligar conquistas possíveis ao objetivo e ao percurso da iniciante",
+        "Conservar a comparação e explicá-la como um objetivo futuro, não como crítica presente",
+        "Trocar atletas por colegas com mais experiência, mantendo a inferiorização da iniciante"
+      ],
+      "answer": 1,
+      "explanation": "Mudar o grupo comparado ou a formulação não resolve inferiorização. A narrativa deve apoiar conquistas possíveis sem tornar valor pessoal dependente de igualar um modelo.",
+      "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6; Aula 1, pp. 30–32.",
+      "saberes": [
+        "COM-C051"
+      ]
+    },
+    {
+      "id": "COMD052",
+      "topic": "11. Storytelling no treino, adesão e liderança",
+      "type": "multiple_choice",
+      "question": "Após uma história inspiradora, o cliente comparece uma vez e volta a faltar. Como avaliar melhor a adesão?",
+      "options": [
+        "Aumentar a inspiração sem rever se o passo acordado cabe na rotina do cliente",
+        "Celebrar a presença e usar essa resposta como prova suficiente de adesão continuada",
+        "Rever o objetivo com base apenas na intenção declarada, sem observar a continuidade",
+        "Explorar obstáculos e acompanhar continuidade"
+      ],
+      "answer": 3,
+      "explanation": "Uma presença é progresso, mas adesão pede continuidade. Intenção e inspiração não demonstram que obstáculos práticos e emocionais foram compreendidos.",
+      "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6; Aula 1, pp. 30–32.",
+      "saberes": [
+        "COM-C052"
+      ]
+    },
+    {
+      "id": "COMD053",
+      "topic": "11. Storytelling no treino, adesão e liderança",
+      "type": "multiple_choice",
+      "question": "Um líder conta histórias sobre escuta, mas interrompe sempre a equipa. Que mudança sustenta melhor a liderança comunicacional?",
+      "options": [
+        "Explicar que interrompe por falta de tempo e conservar a narrativa sem alterar a prática",
+        "Perguntar se a equipa valoriza escuta e usar a concordância para validar a liderança",
+        "Escolher histórias mais autênticas sobre dificuldades pessoais de escuta, mantendo as interrupções",
+        "Fazer a escuta acontecer na relação com a equipa, tornando a atuação coerente com a narrativa"
+      ],
+      "answer": 3,
+      "explanation": "Reconhecer dificuldades pode ser autêntico, mas não resolve incoerência se o comportamento permanece. A confiança exige que a prática dê suporte à narrativa de liderança.",
+      "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6; Aula 1, pp. 30–32.",
+      "saberes": [
+        "COM-C053"
+      ]
+    },
+    {
+      "id": "COMD054",
+      "topic": "11. Storytelling no treino, adesão e liderança",
+      "type": "multiple_choice",
+      "question": "Um programa elogia resultados, mas decide tudo pelo cliente e isola-o do grupo. Qual revisão contempla melhor as necessidades da Aula 3?",
+      "options": [
+        "Reforçar elogios e assumir que sentir competência cria também autonomia e relacionamento",
+        "Permitir escolhas individuais e manter o isolamento para evitar pressão do grupo",
+        "Criar ligação ao grupo e manter todas as decisões no profissional para dar segurança",
+        "Associar escolhas viáveis, reconhecimento da capacidade e ligação ao grupo, trabalhando as três necessidades"
+      ],
+      "answer": 3,
+      "explanation": "As três necessidades não se substituem. Escolha sem relação ou pertença sem autonomia continua a deixar uma lacuna, ainda que a intenção seja evitar pressão ou criar segurança.",
+      "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6; Aula 1, pp. 30–32.",
+      "saberes": [
+        "COM-C054"
+      ]
+    },
+    {
+      "id": "COMD055",
+      "topic": "11. Storytelling no treino, adesão e liderança",
+      "type": "multiple_choice",
+      "question": "O TEF queria inspirar; o cliente sorri, mas depois diz que se sentiu pressionado. Que critério orienta melhor a autoavaliação?",
+      "options": [
+        "Explorar o desconforto relatado e ajustar após verificar como a mensagem foi recebida",
+        "Dar prioridade ao relato e concluir sem perguntar que toda a história foi prejudicial",
+        "Registar o desconforto e conservar a narrativa porque o sorriso inicial confirma a intenção",
+        "Explicar o propósito inspirador e esperar que isso elimine o efeito de pressão"
+      ],
+      "answer": 0,
+      "explanation": "O relato merece atenção sem inferir efeitos totais não observados. Explicar intenção pode esclarecer, mas não desfaz automaticamente pressão; importa verificar entendimento e ajustar.",
+      "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6; Aula 1, pp. 30–32.",
+      "saberes": [
+        "COM-C055"
+      ]
+    },
+    {
+      "id": "COMD056",
+      "topic": "12. Identidade profissional: modelo das cinco pétalas",
+      "type": "multiple_choice",
+      "question": "Uma narrativa de origem enumera certificados, mas não explica o que moldou o modo de trabalhar. Qual revisão serve melhor esta pétala?",
+      "options": [
+        "Organizar datas numa sequência emotiva sem explicar as escolhas que ligam o percurso",
+        "Descrever o futuro desejado como se fosse a experiência que já moldou o profissional",
+        "Selecionar os certificados mais relevantes e deixar implícito como moldaram a prática",
+        "Relacionar experiências reais com a visão"
+      ],
+      "answer": 3,
+      "explanation": "Origem pede significado da experiência, não apenas sequência ou seleção curricular. Relevância dos dados ajuda, mas a relação com a visão deve tornar-se explícita.",
+      "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+      "saberes": [
+        "COM-C056"
+      ]
+    },
+    {
+      "id": "COMD057",
+      "topic": "12. Identidade profissional: modelo das cinco pétalas",
+      "type": "multiple_choice",
+      "question": "«Quero que as pessoas recuperem confiança; por isso escolhi esta profissão.» Uma colega classifica a frase como prova de impacto. Qual leitura é mais rigorosa?",
+      "options": [
+        "Impacto pretendido, tomado como transformação já demonstrada na vida das pessoas",
+        "Origem, porque qualquer motivo de escolha substitui a explicação do percurso",
+        "Identificar o motivo da escolha profissional como propósito, sem o tomar por mudança já produzida",
+        "Visão exclusivamente, mesmo quando o enunciado explica porque escolheu a área"
+      ],
+      "answer": 2,
+      "explanation": "A frase justifica a escolha, logo exprime propósito. Pode desejar impacto, mas a vontade declarada não demonstra mudança efetivamente gerada.",
+      "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+      "saberes": [
+        "COM-C057"
+      ]
+    },
+    {
+      "id": "COMD058",
+      "topic": "12. Identidade profissional: modelo das cinco pétalas",
+      "type": "multiple_choice",
+      "question": "Um TEF declara inclusão como valor, mas exclui iniciantes para manter uma imagem de elite. Qual ação torna a pétala credível?",
+      "options": [
+        "Contar um caso real de inclusão e conservar a exclusão como regra geral",
+        "Reforçar a declaração pública e avaliar coerência apenas pela reação dos seguidores",
+        "Explicar que a inclusão é um ideal futuro sem rever como é apresentada como valor atual",
+        "Rever as decisões de exclusão para que a inclusão declarada apareça na prática"
+      ],
+      "answer": 3,
+      "explanation": "Um episódio positivo ou aprovação nas redes não resolve a regra contrária. Valores são o que orienta decisões e relações, não apenas uma intenção comunicada.",
+      "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+      "saberes": [
+        "COM-C058"
+      ]
+    },
+    {
+      "id": "COMD059",
+      "topic": "12. Identidade profissional: modelo das cinco pétalas",
+      "type": "multiple_choice",
+      "question": "Uma narrativa de impacto atribui ao TEF todo o mérito por uma mudança de hábitos do cliente. Qual revisão é mais adequada?",
+      "options": [
+        "Descrever apenas a transformação técnica, tomando-a como prova de todos os efeitos pessoais",
+        "Mencionar o esforço do cliente e continuar a atribuir ao método todo o resultado",
+        "Manter só a parte do resultado que destaca o TEF, mesmo que o relato perca contexto",
+        "Descrever a mudança com contexto e protagonismo do cliente, sem causalidade exclusiva"
+      ],
+      "answer": 3,
+      "explanation": "Reconhecer esforço de passagem não corrige atribuição causal total. O impacto deve ser real e contextualizado e pode incluir confiança, motivação e hábitos, além do técnico.",
+      "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+      "saberes": [
+        "COM-C059"
+      ]
+    },
+    {
+      "id": "COMD060",
+      "topic": "12. Identidade profissional: modelo das cinco pétalas",
+      "type": "multiple_choice",
+      "question": "O pitch inclui origem, propósito, valores e impacto, mas fecha apenas com um novo conflito. Qual adição completa as cinco pétalas?",
+      "options": [
+        "Acrescentar uma mensagem final que recapitule apenas os resultados já alcançados",
+        "Retomar o conflito de carreira e deixá-lo como prova suficiente de orientação futura",
+        "Indicar o futuro que quer construir",
+        "Introduzir uma promessa de resultado aos clientes para tornar memorável o fecho"
+      ],
+      "answer": 2,
+      "explanation": "Visão explicita futuro orientador. Um fecho ou conflito pode integrar a apresentação, mas não substitui essa pétala; prometer resultado não é necessário para exprimi-la.",
+      "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+      "saberes": [
+        "COM-C060"
+      ]
+    },
+    {
+      "id": "COMD061",
+      "topic": "13. Narrativa profissional e marca pessoal",
+      "type": "multiple_choice",
+      "question": "Um candidato transforma uma experiência breve num relato de liderança de anos para tornar o CV «uma história viva». Qual revisão é superior?",
+      "options": [
+        "Distinguir anos de estudo dos de prática, mas apresentá-los em conjunto como liderança",
+        "Preservar os factos do percurso e explicar o seu significado, sem ampliar anos ou responsabilidades",
+        "Conservar a duração real e ampliar a responsabilidade para corresponder ao cargo pretendido",
+        "Usar um relato composto de vários colegas como se descrevesse apenas a sua experiência"
+      ],
+      "answer": 1,
+      "explanation": "Preservar uma parte dos factos não torna fiel o resto. A história viva liga experiências verificáveis sem ampliar funções ou atribuir a si vivências de outras pessoas.",
+      "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C061"
+      ]
+    },
+    {
+      "id": "COMD062",
+      "topic": "13. Narrativa profissional e marca pessoal",
+      "type": "multiple_choice",
+      "question": "Nas redes, um TEF promove escuta; nas sessões ignora perguntas. Qual solução melhora mais a marca pessoal?",
+      "options": [
+        "Adaptar o discurso ao público das redes sem rever como trata os clientes presencialmente",
+        "Alinhar o comportamento nas sessões com a escuta defendida nas redes, sustentando a confiança",
+        "Mostrar vulnerabilidade numa publicação e considerar resolvida a falta de coerência prática",
+        "Publicar exemplos verdadeiros de escuta e manter o padrão de ignorar dúvidas nas sessões"
+      ],
+      "answer": 1,
+      "explanation": "Exemplos reais não anulam um padrão contraditório. Autenticidade pontual e adaptação de canal não substituem consistência entre discurso e atuação.",
+      "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C062"
+      ]
+    },
+    {
+      "id": "COMD063",
+      "topic": "13. Narrativa profissional e marca pessoal",
+      "type": "multiple_choice",
+      "question": "Para uma entrevista e um pitch, o TEF quer adaptar a narrativa. Qual mudança preserva melhor identidade?",
+      "options": [
+        "Manter os valores e substituir experiências por exemplos fictícios apresentados como reais",
+        "Ajustar extensão e exemplos ao contexto, mantendo verdadeiros o percurso e os valores apresentados",
+        "Manter os factos, mas apresentar como inegociáveis valores diferentes em cada oportunidade",
+        "Usar sempre a versão mais completa para garantir consistência, apesar do tempo do pitch"
+      ],
+      "answer": 1,
+      "explanation": "Adaptar extensão e exemplos preserva identidade. A repetição integral pode ser factual, mas ignora contexto; conservar só factos ou só valores não resolve a outra dimensão de fidelidade.",
+      "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C063"
+      ]
+    },
+    {
+      "id": "COMD064",
+      "topic": "13. Narrativa profissional e marca pessoal",
+      "type": "multiple_choice",
+      "question": "Uma equipa usa as percentagens de vendas da Aula 3 para prometer resultados fixos em qualquer clube. Qual decisão é mais rigorosa?",
+      "options": [
+        "Reservar os valores para clubes semelhantes e tratá-los como garantia individual de vendas",
+        "Acrescentar que são médias e manter a previsão fixa para a próxima campanha",
+        "Contextualizar e adaptar ao público",
+        "Usar o intervalo inferior para prometer resultados prudentes a qualquer clube urbano"
+      ],
+      "answer": 2,
+      "explanation": "O contexto delimita a observação, não cria garantia para casos semelhantes. Usar mínimo ou dizer média não fundamenta uma previsão fixa de resultado futuro.",
+      "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C064"
+      ]
+    },
+    {
+      "id": "COMD065",
+      "topic": "13. Narrativa profissional e marca pessoal",
+      "type": "multiple_choice",
+      "question": "Um TEF acredita que uma narrativa forte garante contratação. Qual avaliação é mais fiel aos benefícios apresentados?",
+      "options": [
+        "Usar visibilidade como prova de confiança, dispensando observar a atuação profissional",
+        "Apresentar contratação como efeito esperado suficiente para avaliar toda a narrativa",
+        "Concluir que diferenciação dispensa comparar experiência e adequação à oportunidade",
+        "Reconhecer os benefícios possíveis de confiança e diferenciação, sem garantir o desfecho contratual"
+      ],
+      "answer": 3,
+      "explanation": "Visibilidade e diferenciação podem abrir oportunidades, mas não demonstram confiança nem garantem o desfecho. A narrativa deve continuar fiel e sustentada pela atuação.",
+      "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C065"
+      ]
+    },
+    {
+      "id": "COMD066",
+      "topic": "14. Oralidade e estilos comunicacionais",
+      "type": "multiple_choice",
+      "question": "Uma apresentação tem hesitações naturais, mas foi bem preparada e ajusta-se às perguntas. Qual avaliação é mais adequada?",
+      "options": [
+        "Escrita oralizada, porque a preparação anterior determina o modo como se fala",
+        "Reconhecer fala preparada e adaptável, em que hesitações naturais não implicam leitura",
+        "Oralidade espontânea que só é bem-sucedida se não tiver qualquer hesitação audível",
+        "Improviso, porque as reformulações mostram afastamento das palavras inicialmente planeadas"
+      ],
+      "answer": 1,
+      "explanation": "A distinção é entre ler e comunicar de forma viva e adaptável, não entre preparar e improvisar. Reformulações e hesitações podem ser marcas naturais sem provarem falta de preparação.",
+      "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C066"
+      ]
+    },
+    {
+      "id": "COMD067",
+      "topic": "14. Oralidade e estilos comunicacionais",
+      "type": "multiple_choice",
+      "question": "Um cliente pede uma alteração inadequada e o TEF aceita para evitar desconforto. Qual revisão evita passividade sem impor?",
+      "options": [
+        "Acolher a preferência e aceitar a alteração para preservar a relação profissional",
+        "Ouvir a preferência, explicar a orientação e procurar uma alternativa com clareza e respeito",
+        "Explicar a orientação correta e impedir novas perguntas para fechar a discordância",
+        "Apresentar uma alternativa por indiretas para que o cliente pense que a decidiu sozinho"
+      ],
+      "answer": 1,
+      "explanation": "Escuta não obriga a abdicar de orientação. Explicar sem permitir participação mantém clareza, mas perde respeito e escuta; indiretas com esse propósito introduzem manipulação.",
+      "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C067"
+      ]
+    },
+    {
+      "id": "COMD068",
+      "topic": "14. Oralidade e estilos comunicacionais",
+      "type": "multiple_choice",
+      "question": "Uma instrução é clara, mas o TEF interrompe e ridiculariza qualquer dúvida. Qual análise é mais completa?",
+      "options": [
+        "Reconhecer agressividade apenas se a instrução técnica também estiver errada",
+        "Clareza não elimina agressividade",
+        "Considerar assertiva a orientação correta e tratar a intimidação como questão de volume",
+        "Aceitar interrupções como sinal de foco, desde que o TEF mantenha postura firme"
+      ],
+      "answer": 1,
+      "explanation": "Estilo depende de relação, não apenas de correção técnica. Intimidação e desvalorização não se tornam assertivas pela precisão, firmeza ou projeção vocal.",
+      "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C068"
+      ]
+    },
+    {
+      "id": "COMD069",
+      "topic": "14. Oralidade e estilos comunicacionais",
+      "type": "multiple_choice",
+      "question": "O TEF diz com ironia «claro, os comprometidos nunca precisam de faltar», procurando vender mais sessões. Qual interpretação é superior?",
+      "options": [
+        "Expressão pessoal de frustração, sem analisar o objetivo de levar à compra",
+        "Desafio assertivo, porque o objetivo de compromisso é profissionalmente desejável",
+        "Diretivo respeitoso, porque a frase evita pedir diretamente uma compra",
+        "Identificar pressão indireta para obter vantagem, distinta de um desafio respeitoso"
+      ],
+      "answer": 3,
+      "explanation": "A leitura deve articular forma indireta, ironia e busca de vantagem. Um objetivo apresentado como desejável ou a ausência de pedido explícito não retiram a pressão manipuladora.",
+      "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C069"
+      ]
+    },
+    {
+      "id": "COMD070",
+      "topic": "14. Oralidade e estilos comunicacionais",
+      "type": "multiple_choice",
+      "question": "Um TEF foi respeitoso numa discordância e agressivo noutra. Qual conclusão orienta melhor o desenvolvimento?",
+      "options": [
+        "Tomar o episódio respeitoso como prova de que a relação global já é assertiva",
+        "Atribuir a agressividade à dificuldade do cliente e avaliar apenas a intenção do TEF",
+        "Examinar os comportamentos nos dois contextos e trabalhar assertividade, sem fixar um rótulo global",
+        "Classificar o profissional pelo estilo que apareceu na maioria das duas situações"
+      ],
+      "answer": 2,
+      "explanation": "A aula ressalva que ninguém é sempre assertivo. Intenção e um episódio positivo não dispensam observar comportamentos concretos e contextos em que precisam de mudar.",
+      "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C070"
+      ]
+    },
+    {
+      "id": "COMD071",
+      "topic": "15. Voz e construção de climas emocionais",
+      "type": "multiple_choice",
+      "question": "Numa explicação difícil, o TEF acelera para transmitir energia e nota perda de acompanhamento. Qual ajuste é mais adequado?",
+      "options": [
+        "Abrandar uniformemente toda a sessão e deixar de variar mesmo nas transições de intenção",
+        "Manter a velocidade e acrescentar pausas apenas no fim, depois de toda a informação",
+        "Aumentar a projeção para sustentar energia sem rever a velocidade de apresentação",
+        "Adaptar a velocidade e variar o ritmo, abrandando nas ideias em que o público perde acompanhamento"
+      ],
+      "answer": 3,
+      "explanation": "Ajustar ritmo deve responder à assimilação no momento. Pausa final pode ajudar, mas não recupera necessariamente ligações que se perderam durante a explicação acelerada.",
+      "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C071"
+      ]
+    },
+    {
+      "id": "COMD072",
+      "topic": "15. Voz e construção de climas emocionais",
+      "type": "multiple_choice",
+      "question": "Em conversa sensível num espaço calmo, um TEF projeta muito a voz para parecer confiante. Qual revisão é superior?",
+      "options": [
+        "Baixar o volume durante toda a sessão independentemente da distância e audibilidade",
+        "Variar a intensidade só para marcar autoridade, sem atender ao tema sensível",
+        "Ajustar volume à proximidade e intenção",
+        "Conservar a projeção elevada e compensá-la com uma postura relaxada"
+      ],
+      "answer": 2,
+      "explanation": "Corpo e voz devem ser congruentes com contexto e intenção. Postura relaxada não compensa necessariamente um volume desajustado, e falar baixo também exige ser ouvido.",
+      "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C072"
+      ]
+    },
+    {
+      "id": "COMD073",
+      "topic": "15. Voz e construção de climas emocionais",
+      "type": "multiple_choice",
+      "question": "Depois de uma revelação difícil, o TEF prolonga um silêncio e percebe crescente desconforto. Qual decisão serve melhor a pausa?",
+      "options": [
+        "Prolongar mais um pouco para verificar se o desconforto se transforma por si em reflexão",
+        "Explicar que o silêncio é intencional e mantê-lo apesar do desconforto crescente",
+        "Retomar a interação com atenção e ajustar o silêncio à reação, preservando a possibilidade de refletir",
+        "Evitar novas pausas nesta relação, mesmo quando a pessoa pedir tempo para pensar"
+      ],
+      "answer": 2,
+      "explanation": "A intenção pode ser explicada, mas não determina o efeito. O silêncio deve servir a pessoa e a mensagem; desconforto crescente pede atenção, sem abolir pausas futuras.",
+      "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C073"
+      ]
+    },
+    {
+      "id": "COMD074",
+      "topic": "15. Voz e construção de climas emocionais",
+      "type": "multiple_choice",
+      "question": "Uma sessão passa de celebração coletiva para partilha de uma dificuldade pessoal. Qual transição vocal e corporal é mais adequada?",
+      "options": [
+        "Adotar seriedade apenas pelo tom grave, sem reduzir velocidade ou atender à reação",
+        "Usar pausas longas, conservando gestos expansivos e ritmo acelerado entre elas",
+        "Suavizar voz, reduzir energia e dar espaço à reflexão, adequando corpo e ritmo ao tema sensível",
+        "Manter a energia inicial para mostrar que a dificuldade não retira motivação ao grupo"
+      ],
+      "answer": 2,
+      "explanation": "A passagem ao tema sensível pede um conjunto coerente de recursos. Acrescentar uma pausa ou mudar só o tom pode não resolver a energia corporal e vocal desajustada.",
+      "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C074"
+      ]
+    },
+    {
+      "id": "COMD075",
+      "topic": "15. Voz e construção de climas emocionais",
+      "type": "multiple_choice",
+      "question": "Um colega afirma que aos 31 segundos já é impossível construir foco. Qual correção melhor preserva a Lista e as aulas?",
+      "options": [
+        "Conservar a orientação inicial dos 30 segundos, admitindo ajuste posterior do clima",
+        "Orientação da Lista que permite avaliar a eficácia apenas pela abertura da conversa",
+        "Referência aos 30 segundos que torna secundária a observação da reação posterior",
+        "Limite prático após o qual só se pode manter o clima, não ajustá-lo"
+      ],
+      "answer": 0,
+      "explanation": "Construir cedo o clima não significa impossibilidade de ajuste posterior. A abertura importa, mas não substitui observar efeitos e adequar recursos ao longo da comunicação.",
+      "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+      "saberes": [
+        "COM-C075"
+      ]
+    },
+    {
+      "id": "COMD076",
+      "topic": "16. Comunicação não verbal e presença",
+      "type": "multiple_choice",
+      "question": "Um aluno cruza os braços durante uma explicação. O TEF conclui imediatamente que ele rejeita a mensagem. Qual resposta é mais adequada?",
+      "options": [
+        "Interpretar a pista com contexto e escuta",
+        "Desconsiderar a pista até existir rejeição verbal explícita da mensagem",
+        "Usar o gesto como sinal provável e mudar imediatamente a orientação sem perguntar",
+        "Confirmar a hipótese apenas pela postura, porque braços cruzados já indicam defensividade"
+      ],
+      "answer": 0,
+      "explanation": "Contextualizar evita concluir estado interno a partir de um gesto. Também não é necessário ignorar a pista: ela pode motivar escuta, sem decidir sozinha a interpretação.",
+      "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6; Aula 1, p. 3.",
+      "saberes": [
+        "COM-C076"
+      ]
+    },
+    {
+      "id": "COMD077",
+      "topic": "16. Comunicação não verbal e presença",
+      "type": "multiple_choice",
+      "question": "As mãos do TEF estão abertas, mas ele faz movimentos repetitivos que desviam atenção da instrução. Qual revisão é superior?",
+      "options": [
+        "Controlar todos os gestos de forma rígida para evitar qualquer leitura desfavorável",
+        "Manter mãos abertas e reduzir apenas a velocidade dos mesmos movimentos distrativos",
+        "Usar gestos ligados ao significado e reduzir repetição distrativa, mantendo expressão natural",
+        "Conservar a repetição, desde que coincida com palavras importantes em cada frase"
+      ],
+      "answer": 2,
+      "explanation": "Mãos abertas não garantem eficácia. O problema é a competição com a instrução; desacelerar ou sincronizar um padrão ainda distrativo pode não resolver a necessidade de naturalidade e pertinência.",
+      "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6; Aula 1, p. 3.",
+      "saberes": [
+        "COM-C077"
+      ]
+    },
+    {
+      "id": "COMD078",
+      "topic": "16. Comunicação não verbal e presença",
+      "type": "multiple_choice",
+      "question": "O TEF olha sempre para a mesma pessoa durante a aula e diz cumprir os 2–3 segundos da fonte. Qual correção é mais completa?",
+      "options": [
+        "Manter contacto mais longo com quem precisa de atenção, mesmo que se torne fixo e intimidatório",
+        "Cumprir dois segundos em cada contacto, regressando sempre à pessoa mais participativa",
+        "Distribuir o olhar por todos, combinando contactos breves adaptados com ausência de fixação",
+        "Rodar o olhar pela sala sem estabelecer qualquer ligação individual com os presentes"
+      ],
+      "answer": 2,
+      "explanation": "A indicação combina distribuição com conexão individual e ausência de fixação. Contar segundos não corrige concentrar a atenção na mesma pessoa; varrer a sala sem ligação também perde a finalidade.",
+      "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6; Aula 1, p. 3.",
+      "saberes": [
+        "COM-C078"
+      ]
+    },
+    {
+      "id": "COMD079",
+      "topic": "16. Comunicação não verbal e presença",
+      "type": "multiple_choice",
+      "question": "Para criar conexão, um TEF aproxima-se e o cliente recua. Qual decisão integra melhor proxémica e presença?",
+      "options": [
+        "Recuar uma vez e fixar essa distância para todas as interações futuras",
+        "Usar contacto visual mais intenso para compensar a distância solicitada pelo cliente",
+        "Manter a aproximação e explicar que ela pretende criar conexão para neutralizar o desconforto",
+        "Respeitar a distância confortável e verificar a reação na interação presente"
+      ],
+      "answer": 3,
+      "explanation": "Explicar a intenção não retira o desconforto observado. Ajustar proxémica exige respeitar a pessoa e o momento, sem converter uma reação numa distância fixa universal.",
+      "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6; Aula 1, p. 3.",
+      "saberes": [
+        "COM-C079"
+      ]
+    },
+    {
+      "id": "COMD080",
+      "topic": "16. Comunicação não verbal e presença",
+      "type": "multiple_choice",
+      "question": "Um formador conclui que basta aperfeiçoar o corpo porque «mais de 50%» torna as palavras secundárias. Qual revisão é mais adequada?",
+      "options": [
+        "Integrar palavras e corpo com congruência",
+        "Treinar postura e voz e usar a reação positiva como prova de entendimento do conteúdo",
+        "Preservar as palavras, mas tomar o valor da Lista como medida universal da sua menor importância",
+        "Contextualizar o valor e concluir que a precisão verbal pode ser dispensada se o corpo for coerente"
+      ],
+      "answer": 0,
+      "explanation": "A Lista dá a formulação percentual; os slides sublinham influência robusta sem quantificar universalmente. Reação positiva não demonstra compreensão e congruência corporal não dispensa rigor das palavras.",
+      "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6; Aula 1, p. 3.",
+      "saberes": [
+        "COM-C080"
+      ]
+    }
+  ],
+  "exams": {
+    "exam1": [
+      "COMD039",
+      "COMD060",
+      "COMD066",
+      "COMD073",
+      "COMD061",
+      "COMD040",
+      "COMD042",
+      "COMD004",
+      "COMD022",
+      "COMD075",
+      "COMD005",
+      "COMD076",
+      "COMD065",
+      "COMD015",
+      "COMD003",
+      "COMD006",
+      "COMD049",
+      "COMD034",
+      "COMD017",
+      "COMD008",
+      "COMD012",
+      "COMD021",
+      "COMD052",
+      "COMD045",
+      "COMD054",
+      "COMD053",
+      "COMD041",
+      "COMD078",
+      "COMD018",
+      "COMD074",
+      "COMD013",
+      "COMD067",
+      "COMD030",
+      "COMD029",
+      "COMD059",
+      "COMD025",
+      "COMD064",
+      "COMD032",
+      "COMD033",
+      "COMD046"
+    ],
+    "exam2": [
+      "COMD043",
+      "COMD070",
+      "COMD027",
+      "COMD031",
+      "COMD077",
+      "COMD026",
+      "COMD079",
+      "COMD007",
+      "COMD010",
+      "COMD072",
+      "COMD037",
+      "COMD035",
+      "COMD063",
+      "COMD048",
+      "COMD055",
+      "COMD068",
+      "COMD014",
+      "COMD050",
+      "COMD080",
+      "COMD044",
+      "COMD069",
+      "COMD023",
+      "COMD002",
+      "COMD016",
+      "COMD051",
+      "COMD062",
+      "COMD009",
+      "COMD058",
+      "COMD020",
+      "COMD036",
+      "COMD019",
+      "COMD024",
+      "COMD011",
+      "COMD038",
+      "COMD071",
+      "COMD047",
+      "COMD028",
+      "COMD057",
+      "COMD056",
+      "COMD001"
+    ]
+  },
+  "coverage_audit": {
+    "status": "source_reviewed",
+    "date": "2026-12-06",
+    "sources": [
+      "Aula 1.pdf (34 páginas)",
+      "Aula 2.pdf (36 páginas)",
+      "Aula 3.pdf (24 páginas)",
+      "Aula 4.pdf (23 páginas)",
+      "Lista de saberes.pdf (6 páginas)"
+    ],
+    "summary": "80 conceitos editoriais em 16 temas. A matriz da Lista distingue cobertura explícita no resumo de associação temática às perguntas.",
+    "limits": [
+      "80 conceitos não equivalem ao número de itens da Lista original.",
+      "Os dois exames cobrem todos os temas; não avaliam isoladamente todos os componentes da Lista em cada exame.",
+      "Formulações e valores didáticos dos materiais são identificados como tal; não constituem verificação científica externa."
+    ],
+    "items": [
+      {
+        "id": "COM-C001",
+        "module": 1,
+        "concept": "Dimensão cognitiva",
+        "summary_anchor": "com-detail-001",
+        "question_ids": [
+          "COMD001"
+        ],
+        "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C002",
+        "module": 1,
+        "concept": "Dimensão afetiva",
+        "summary_anchor": "com-detail-002",
+        "question_ids": [
+          "COMD002"
+        ],
+        "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C003",
+        "module": 1,
+        "concept": "Dimensão comportamental",
+        "summary_anchor": "com-detail-003",
+        "question_ids": [
+          "COMD003"
+        ],
+        "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C004",
+        "module": 1,
+        "concept": "Dimensão social",
+        "summary_anchor": "com-detail-004",
+        "question_ids": [
+          "COMD004"
+        ],
+        "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C005",
+        "module": 1,
+        "concept": "Comunicação intencional e estratégica",
+        "summary_anchor": "com-detail-005",
+        "question_ids": [
+          "COMD005"
+        ],
+        "source": "Aula 1, pp. 9–13; Lista de Saberes, p. 1.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C006",
+        "module": 1,
+        "concept": "Conceito e narrativa de mudança",
+        "summary_anchor": "com-detail-006",
+        "question_ids": [
+          "COMD006"
+        ],
+        "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C007",
+        "module": 1,
+        "concept": "Ativação neural completa",
+        "summary_anchor": "com-detail-007",
+        "question_ids": [
+          "COMD007"
+        ],
+        "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C008",
+        "module": 1,
+        "concept": "Transporte narrativo",
+        "summary_anchor": "com-detail-008",
+        "question_ids": [
+          "COMD008"
+        ],
+        "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C009",
+        "module": 1,
+        "concept": "Segmentação de eventos",
+        "summary_anchor": "com-detail-009",
+        "question_ids": [
+          "COMD009"
+        ],
+        "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C010",
+        "module": 1,
+        "concept": "Esquemas mentais",
+        "summary_anchor": "com-detail-010",
+        "question_ids": [
+          "COMD010"
+        ],
+        "source": "Aula 1, pp. 14–16, 23–24; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C011",
+        "module": 1,
+        "concept": "Hipótese do Marcador Somático",
+        "summary_anchor": "com-detail-011",
+        "question_ids": [
+          "COMD011"
+        ],
+        "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C012",
+        "module": 1,
+        "concept": "Sistema límbico e córtex pré-frontal",
+        "summary_anchor": "com-detail-012",
+        "question_ids": [
+          "COMD012"
+        ],
+        "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C013",
+        "module": 1,
+        "concept": "Emoção precede razão",
+        "summary_anchor": "com-detail-013",
+        "question_ids": [
+          "COMD013"
+        ],
+        "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C014",
+        "module": 1,
+        "concept": "Experiência emocional positiva antes da argumentação",
+        "summary_anchor": "com-detail-014",
+        "question_ids": [
+          "COMD014"
+        ],
+        "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C015",
+        "module": 1,
+        "concept": "Química social e limites das generalizações",
+        "summary_anchor": "com-detail-015",
+        "question_ids": [
+          "COMD015"
+        ],
+        "source": "Aula 1, pp. 17–22; Lista de Saberes, pp. 1–2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C016",
+        "module": 1,
+        "concept": "Redes neurais, hipocampo e DMN",
+        "summary_anchor": "com-detail-016",
+        "question_ids": [
+          "COMD016"
+        ],
+        "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C017",
+        "module": 1,
+        "concept": "Emoção e retenção",
+        "summary_anchor": "com-detail-017",
+        "question_ids": [
+          "COMD017"
+        ],
+        "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C018",
+        "module": 1,
+        "concept": "Histórias e dados isolados",
+        "summary_anchor": "com-detail-018",
+        "question_ids": [
+          "COMD018"
+        ],
+        "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C019",
+        "module": 1,
+        "concept": "Ciência rigorosa e divulgação popular",
+        "summary_anchor": "com-detail-019",
+        "question_ids": [
+          "COMD019"
+        ],
+        "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C020",
+        "module": 1,
+        "concept": "Repetição, contexto e validação",
+        "summary_anchor": "com-detail-020",
+        "question_ids": [
+          "COMD020"
+        ],
+        "source": "Aula 1, pp. 16, 19–28; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C021",
+        "module": 1,
+        "concept": "Verdade e autenticidade",
+        "summary_anchor": "com-detail-021",
+        "question_ids": [
+          "COMD021"
+        ],
+        "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C022",
+        "module": 1,
+        "concept": "Respeito e vulnerabilidade",
+        "summary_anchor": "com-detail-022",
+        "question_ids": [
+          "COMD022"
+        ],
+        "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C023",
+        "module": 1,
+        "concept": "Influência consciente",
+        "summary_anchor": "com-detail-023",
+        "question_ids": [
+          "COMD023"
+        ],
+        "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C024",
+        "module": 1,
+        "concept": "Impacto social",
+        "summary_anchor": "com-detail-024",
+        "question_ids": [
+          "COMD024"
+        ],
+        "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C025",
+        "module": 1,
+        "concept": "Decisão ética integrada",
+        "summary_anchor": "com-detail-025",
+        "question_ids": [
+          "COMD025"
+        ],
+        "source": "Aula 1, pp. 29–33; Lista de Saberes, p. 2.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C026",
+        "module": 2,
+        "concept": "Intenção narrativa",
+        "summary_anchor": "com-detail-026",
+        "question_ids": [
+          "COMD026"
+        ],
+        "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C027",
+        "module": 2,
+        "concept": "Falar é agir",
+        "summary_anchor": "com-detail-027",
+        "question_ids": [
+          "COMD027"
+        ],
+        "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C028",
+        "module": 2,
+        "concept": "Locução, ilocução e perlocução",
+        "summary_anchor": "com-detail-028",
+        "question_ids": [
+          "COMD028"
+        ],
+        "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C029",
+        "module": 2,
+        "concept": "Acolher e desafiar",
+        "summary_anchor": "com-detail-029",
+        "question_ids": [
+          "COMD029"
+        ],
+        "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C030",
+        "module": 2,
+        "concept": "Inspirar, informar e mobilizar",
+        "summary_anchor": "com-detail-030",
+        "question_ids": [
+          "COMD030"
+        ],
+        "source": "Aula 2, pp. 10–14, 35; Lista de Saberes, p. 3.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C031",
+        "module": 2,
+        "concept": "Assertivos",
+        "summary_anchor": "com-detail-031",
+        "question_ids": [
+          "COMD031"
+        ],
+        "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C032",
+        "module": 2,
+        "concept": "Diretivos",
+        "summary_anchor": "com-detail-032",
+        "question_ids": [
+          "COMD032"
+        ],
+        "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C033",
+        "module": 2,
+        "concept": "Compromissivos",
+        "summary_anchor": "com-detail-033",
+        "question_ids": [
+          "COMD033"
+        ],
+        "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C034",
+        "module": 2,
+        "concept": "Expressivos",
+        "summary_anchor": "com-detail-034",
+        "question_ids": [
+          "COMD034"
+        ],
+        "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C035",
+        "module": 2,
+        "concept": "Declarativos e combinação pedagógica",
+        "summary_anchor": "com-detail-035",
+        "question_ids": [
+          "COMD035"
+        ],
+        "source": "Aula 2, pp. 11–15; Aula 3, pp. 5, 8–9; Lista de Saberes, pp. 3–4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C036",
+        "module": 2,
+        "concept": "Contexto: staging",
+        "summary_anchor": "com-detail-036",
+        "question_ids": [
+          "COMD036"
+        ],
+        "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C037",
+        "module": 2,
+        "concept": "Conflito interno e externo",
+        "summary_anchor": "com-detail-037",
+        "question_ids": [
+          "COMD037"
+        ],
+        "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C038",
+        "module": 2,
+        "concept": "Transformação",
+        "summary_anchor": "com-detail-038",
+        "question_ids": [
+          "COMD038"
+        ],
+        "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C039",
+        "module": 2,
+        "concept": "Mensagem final e arco completo",
+        "summary_anchor": "com-detail-039",
+        "question_ids": [
+          "COMD039"
+        ],
+        "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C040",
+        "module": 2,
+        "concept": "ABT: And–But–Therefore",
+        "summary_anchor": "com-detail-040",
+        "question_ids": [
+          "COMD040"
+        ],
+        "source": "Aula 2, pp. 17–20, 32, 35; Lista de Saberes, p. 4.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C041",
+        "module": 2,
+        "concept": "Emotiva e fática",
+        "summary_anchor": "com-detail-041",
+        "question_ids": [
+          "COMD041"
+        ],
+        "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C042",
+        "module": 2,
+        "concept": "Conativa: direção para a ação",
+        "summary_anchor": "com-detail-042",
+        "question_ids": [
+          "COMD042"
+        ],
+        "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C043",
+        "module": 2,
+        "concept": "Referencial: informação objetiva",
+        "summary_anchor": "com-detail-043",
+        "question_ids": [
+          "COMD043"
+        ],
+        "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C044",
+        "module": 2,
+        "concept": "Poética: forma memorável",
+        "summary_anchor": "com-detail-044",
+        "question_ids": [
+          "COMD044"
+        ],
+        "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C045",
+        "module": 2,
+        "concept": "Metalinguística e combinação de funções",
+        "summary_anchor": "com-detail-045",
+        "question_ids": [
+          "COMD045"
+        ],
+        "source": "Aula 2, pp. 21–25; Aula 3, pp. 7–8; Lista de Saberes, pp. 4, 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C046",
+        "module": 2,
+        "concept": "Idade e objetivos",
+        "summary_anchor": "com-detail-046",
+        "question_ids": [
+          "COMD046"
+        ],
+        "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C047",
+        "module": 2,
+        "concept": "Motivação e histórico",
+        "summary_anchor": "com-detail-047",
+        "question_ids": [
+          "COMD047"
+        ],
+        "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C048",
+        "module": 2,
+        "concept": "Estilo cognitivo e literacia",
+        "summary_anchor": "com-detail-048",
+        "question_ids": [
+          "COMD048"
+        ],
+        "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C049",
+        "module": 2,
+        "concept": "Cultura, valores e estado emocional",
+        "summary_anchor": "com-detail-049",
+        "question_ids": [
+          "COMD049"
+        ],
+        "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C050",
+        "module": 2,
+        "concept": "Canal, formato, tempo e relação",
+        "summary_anchor": "com-detail-050",
+        "question_ids": [
+          "COMD050"
+        ],
+        "source": "Aula 2, pp. 26–35; Aula 3, pp. 5–6; Lista de Saberes, pp. 4–5.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C051",
+        "module": 3,
+        "concept": "Motivação no treino",
+        "summary_anchor": "com-detail-051",
+        "question_ids": [
+          "COMD051"
+        ],
+        "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C052",
+        "module": 3,
+        "concept": "Adesão à prática",
+        "summary_anchor": "com-detail-052",
+        "question_ids": [
+          "COMD052"
+        ],
+        "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C053",
+        "module": 3,
+        "concept": "Liderança comunicacional",
+        "summary_anchor": "com-detail-053",
+        "question_ids": [
+          "COMD053"
+        ],
+        "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C054",
+        "module": 3,
+        "concept": "Autonomia, competência e relacionamento",
+        "summary_anchor": "com-detail-054",
+        "question_ids": [
+          "COMD054"
+        ],
+        "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C055",
+        "module": 3,
+        "concept": "Avaliar impacto e ajustar",
+        "summary_anchor": "com-detail-055",
+        "question_ids": [
+          "COMD055"
+        ],
+        "source": "Aula 3, pp. 2–9, 17–19; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C056",
+        "module": 3,
+        "concept": "Origem",
+        "summary_anchor": "com-detail-056",
+        "question_ids": [
+          "COMD056"
+        ],
+        "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C057",
+        "module": 3,
+        "concept": "Propósito",
+        "summary_anchor": "com-detail-057",
+        "question_ids": [
+          "COMD057"
+        ],
+        "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C058",
+        "module": 3,
+        "concept": "Valores",
+        "summary_anchor": "com-detail-058",
+        "question_ids": [
+          "COMD058"
+        ],
+        "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C059",
+        "module": 3,
+        "concept": "Impacto",
+        "summary_anchor": "com-detail-059",
+        "question_ids": [
+          "COMD059"
+        ],
+        "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C060",
+        "module": 3,
+        "concept": "Visão e articulação das pétalas",
+        "summary_anchor": "com-detail-060",
+        "question_ids": [
+          "COMD060"
+        ],
+        "source": "Aula 3, pp. 17–23; Lista de Saberes, pp. 5–6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C061",
+        "module": 3,
+        "concept": "Currículo e história viva",
+        "summary_anchor": "com-detail-061",
+        "question_ids": [
+          "COMD061"
+        ],
+        "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C062",
+        "module": 3,
+        "concept": "Autenticidade e coerência",
+        "summary_anchor": "com-detail-062",
+        "question_ids": [
+          "COMD062"
+        ],
+        "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C063",
+        "module": 3,
+        "concept": "Adaptabilidade sem perda de identidade",
+        "summary_anchor": "com-detail-063",
+        "question_ids": [
+          "COMD063"
+        ],
+        "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C064",
+        "module": 3,
+        "concept": "CV, pitch, redes sociais e entrevistas",
+        "summary_anchor": "com-detail-064",
+        "question_ids": [
+          "COMD064"
+        ],
+        "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C065",
+        "module": 3,
+        "concept": "Confiança, diferenciação e oportunidades",
+        "summary_anchor": "com-detail-065",
+        "question_ids": [
+          "COMD065"
+        ],
+        "source": "Aula 3, pp. 10–20; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C066",
+        "module": 4,
+        "concept": "Oralidade espontânea e escrita oralizada",
+        "summary_anchor": "com-detail-066",
+        "question_ids": [
+          "COMD066"
+        ],
+        "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C067",
+        "module": 4,
+        "concept": "Estilo passivo",
+        "summary_anchor": "com-detail-067",
+        "question_ids": [
+          "COMD067"
+        ],
+        "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C068",
+        "module": 4,
+        "concept": "Estilo agressivo",
+        "summary_anchor": "com-detail-068",
+        "question_ids": [
+          "COMD068"
+        ],
+        "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C069",
+        "module": 4,
+        "concept": "Estilo manipulador",
+        "summary_anchor": "com-detail-069",
+        "question_ids": [
+          "COMD069"
+        ],
+        "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C070",
+        "module": 4,
+        "concept": "Estilo assertivo",
+        "summary_anchor": "com-detail-070",
+        "question_ids": [
+          "COMD070"
+        ],
+        "source": "Aula 4, pp. 4–10; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C071",
+        "module": 4,
+        "concept": "Ritmo",
+        "summary_anchor": "com-detail-071",
+        "question_ids": [
+          "COMD071"
+        ],
+        "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C072",
+        "module": 4,
+        "concept": "Intensidade",
+        "summary_anchor": "com-detail-072",
+        "question_ids": [
+          "COMD072"
+        ],
+        "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C073",
+        "module": 4,
+        "concept": "Pausa e silêncio",
+        "summary_anchor": "com-detail-073",
+        "question_ids": [
+          "COMD073"
+        ],
+        "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C074",
+        "module": 4,
+        "concept": "Calma e reflexão; energia e motivação",
+        "summary_anchor": "com-detail-074",
+        "question_ids": [
+          "COMD074"
+        ],
+        "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C075",
+        "module": 4,
+        "concept": "Seriedade e foco; primeiros 30 segundos",
+        "summary_anchor": "com-detail-075",
+        "question_ids": [
+          "COMD075"
+        ],
+        "source": "Aula 4, pp. 12–17; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C076",
+        "module": 4,
+        "concept": "Postura",
+        "summary_anchor": "com-detail-076",
+        "question_ids": [
+          "COMD076"
+        ],
+        "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C077",
+        "module": 4,
+        "concept": "Gestos",
+        "summary_anchor": "com-detail-077",
+        "question_ids": [
+          "COMD077"
+        ],
+        "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C078",
+        "module": 4,
+        "concept": "Olhar",
+        "summary_anchor": "com-detail-078",
+        "question_ids": [
+          "COMD078"
+        ],
+        "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C079",
+        "module": 4,
+        "concept": "Proximidade e espaço",
+        "summary_anchor": "com-detail-079",
+        "question_ids": [
+          "COMD079"
+        ],
+        "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6; Aula 1, p. 3.",
+        "status": "explicit"
+      },
+      {
+        "id": "COM-C080",
+        "module": 4,
+        "concept": "Presença autêntica e congruência",
+        "summary_anchor": "com-detail-080",
+        "question_ids": [
+          "COMD080"
+        ],
+        "source": "Aula 4, pp. 18–22; Lista de Saberes, p. 6.",
+        "status": "explicit"
+      }
+    ],
+    "lista_items": [
+      {
+        "id": "COM-L001",
+        "module": 1,
+        "list_page": 1,
+        "level": "item",
+        "text": "Compreender a comunicação como atividade social e suas quatro dimensões :",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-001",
+          "com-detail-002",
+          "com-detail-003",
+          "com-detail-004",
+          "com-detail-005"
+        ],
+        "question_ids": [
+          "COMD001",
+          "COMD002",
+          "COMD003",
+          "COMD004",
+          "COMD005"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM001",
+            "COM002",
+            "COM003",
+            "COM004",
+            "COM005"
+          ],
+          "medium": [
+            "COMM001",
+            "COMM002",
+            "COMM003",
+            "COMM004",
+            "COMM005"
+          ],
+          "hard": [
+            "COMD001",
+            "COMD002",
+            "COMD003",
+            "COMD004",
+            "COMD005"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L002",
+        "module": 1,
+        "list_page": 1,
+        "level": "subitem",
+        "text": "Cognitiva – Ensinar, transmitir conhecimento técnico.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-001"
+        ],
+        "question_ids": [
+          "COMD001"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM001"
+          ],
+          "medium": [
+            "COMM001"
+          ],
+          "hard": [
+            "COMD001"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L003",
+        "module": 1,
+        "list_page": 1,
+        "level": "subitem",
+        "text": "Afetiva – Criar vínculos emocionais, gerar empatia.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-002"
+        ],
+        "question_ids": [
+          "COMD002"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM002"
+          ],
+          "medium": [
+            "COMM002"
+          ],
+          "hard": [
+            "COMD002"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L004",
+        "module": 1,
+        "list_page": 1,
+        "level": "subitem",
+        "text": "Comportamental – Influenciar ações e hábitos.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-003"
+        ],
+        "question_ids": [
+          "COMD003"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM003"
+          ],
+          "medium": [
+            "COMM003"
+          ],
+          "hard": [
+            "COMD003"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L005",
+        "module": 1,
+        "list_page": 1,
+        "level": "subitem",
+        "text": "Social – Construir identidade e sentido de pertença.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-004"
+        ],
+        "question_ids": [
+          "COMD004"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM004"
+          ],
+          "medium": [
+            "COMM004"
+          ],
+          "hard": [
+            "COMD004"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L006",
+        "module": 1,
+        "list_page": 1,
+        "level": "item",
+        "text": "Reconhecer a importância da comunicação intencional no contexto profissional.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-005"
+        ],
+        "question_ids": [
+          "COMD005"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM005"
+          ],
+          "medium": [
+            "COMM005"
+          ],
+          "hard": [
+            "COMD005"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L007",
+        "module": 1,
+        "list_page": 1,
+        "level": "item",
+        "text": "Aplicar estratégias para compreender, sentir, agir e pertencer na interação com clientes.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-005"
+        ],
+        "question_ids": [
+          "COMD005"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM005"
+          ],
+          "medium": [
+            "COMM005"
+          ],
+          "hard": [
+            "COMD005"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L008",
+        "module": 1,
+        "list_page": 1,
+        "level": "item",
+        "text": "Definir storytelling como ferramenta estratégica de comunicação.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-006"
+        ],
+        "question_ids": [
+          "COMD006"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM006"
+          ],
+          "medium": [
+            "COMM006"
+          ],
+          "hard": [
+            "COMD006"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L009",
+        "module": 1,
+        "list_page": 1,
+        "level": "item",
+        "text": "Entender como histórias transformam instruções técnicas em narrativas de mudança .",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-006"
+        ],
+        "question_ids": [
+          "COMD006"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM006"
+          ],
+          "medium": [
+            "COMM006"
+          ],
+          "hard": [
+            "COMD006"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L010",
+        "module": 1,
+        "list_page": 1,
+        "level": "item",
+        "text": "Identificar os mecanismos que tornam histórias eficazes:",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-007",
+          "com-detail-008",
+          "com-detail-009",
+          "com-detail-010"
+        ],
+        "question_ids": [
+          "COMD007",
+          "COMD008",
+          "COMD009",
+          "COMD010"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM007",
+            "COM008",
+            "COM009",
+            "COM010"
+          ],
+          "medium": [
+            "COMM007",
+            "COMM008",
+            "COMM009",
+            "COMM010"
+          ],
+          "hard": [
+            "COMD007",
+            "COMD008",
+            "COMD009",
+            "COMD010"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L011",
+        "module": 1,
+        "list_page": 1,
+        "level": "subitem",
+        "text": "Ativação neural completa (linguagem + emoção + ação).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-007"
+        ],
+        "question_ids": [
+          "COMD007"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM007"
+          ],
+          "medium": [
+            "COMM007"
+          ],
+          "hard": [
+            "COMD007"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L012",
+        "module": 1,
+        "list_page": 1,
+        "level": "subitem",
+        "text": "Transporte narrativo (imersão na história).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-008"
+        ],
+        "question_ids": [
+          "COMD008"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM008"
+          ],
+          "medium": [
+            "COMM008"
+          ],
+          "hard": [
+            "COMD008"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L013",
+        "module": 1,
+        "list_page": 1,
+        "level": "subitem",
+        "text": "Segmentação de eventos (estrutura início → conflito → resolução).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-009"
+        ],
+        "question_ids": [
+          "COMD009"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM009"
+          ],
+          "medium": [
+            "COMM009"
+          ],
+          "hard": [
+            "COMD009"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L014",
+        "module": 1,
+        "list_page": 1,
+        "level": "subitem",
+        "text": "Esquemas mentais (conexão com experiências familiares).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-010"
+        ],
+        "question_ids": [
+          "COMD010"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM010"
+          ],
+          "medium": [
+            "COMM010"
+          ],
+          "hard": [
+            "COMD010"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L015",
+        "module": 1,
+        "list_page": 1,
+        "level": "item",
+        "text": "Reconhecer que histórias são mais memoráveis que dados isolados.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-018"
+        ],
+        "question_ids": [
+          "COMD018"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM018"
+          ],
+          "medium": [
+            "COMM018"
+          ],
+          "hard": [
+            "COMD018"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L016",
+        "module": 1,
+        "list_page": 1,
+        "level": "item",
+        "text": "Compreender a Hipótese do Marcador Somático (Damásio): emoções guiam decisões.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-011"
+        ],
+        "question_ids": [
+          "COMD011"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM011"
+          ],
+          "medium": [
+            "COMM011"
+          ],
+          "hard": [
+            "COMD011"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L017",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Diferenciar Sistema Límbico (rápido, emocional) vs. Córtex Pré-frontal (lento, racional).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-012"
+        ],
+        "question_ids": [
+          "COMD012"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM012"
+          ],
+          "medium": [
+            "COMM012"
+          ],
+          "hard": [
+            "COMD012"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L018",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Entender que emoção precede razão na tomada de decisão.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-013"
+        ],
+        "question_ids": [
+          "COMD013"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM013"
+          ],
+          "medium": [
+            "COMM013"
+          ],
+          "hard": [
+            "COMD013"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L019",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Aplicar estratégias para criar experiências emocionais positivas antes de argumentos racionais.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-014"
+        ],
+        "question_ids": [
+          "COMD014"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM014"
+          ],
+          "medium": [
+            "COMM014"
+          ],
+          "hard": [
+            "COMD014"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L020",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Explicar por que narrativas ativam redes neurais mais amplas (hipocampo, DMN).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-016"
+        ],
+        "question_ids": [
+          "COMD016"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM016"
+          ],
+          "medium": [
+            "COMM016"
+          ],
+          "hard": [
+            "COMD016"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L021",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Reconhecer o papel da emoção na memória (histórias emocionais são mais “pegajosas”).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-017"
+        ],
+        "question_ids": [
+          "COMD017"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM017"
+          ],
+          "medium": [
+            "COMM017"
+          ],
+          "hard": [
+            "COMD017"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L022",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Entender o conceito de transporte narrativo e sua relação com retenção.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-008",
+          "com-detail-018"
+        ],
+        "question_ids": [
+          "COMD008",
+          "COMD018"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM008",
+            "COM018"
+          ],
+          "medium": [
+            "COMM008",
+            "COMM018"
+          ],
+          "hard": [
+            "COMD008",
+            "COMD018"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L023",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Diferenciar ciência rigorosa vs. divulgação científica popular .",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-019"
+        ],
+        "question_ids": [
+          "COMD019"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM019"
+          ],
+          "medium": [
+            "COMM019"
+          ],
+          "hard": [
+            "COMD019"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L024",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Aplicar os quatro princípios éticos no uso de storytelling:",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-021",
+          "com-detail-022",
+          "com-detail-023",
+          "com-detail-024"
+        ],
+        "question_ids": [
+          "COMD021",
+          "COMD022",
+          "COMD023",
+          "COMD024"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM021",
+            "COM022",
+            "COM023",
+            "COM024"
+          ],
+          "medium": [
+            "COMM021",
+            "COMM022",
+            "COMM023",
+            "COMM024"
+          ],
+          "hard": [
+            "COMD021",
+            "COMD022",
+            "COMD023",
+            "COMD024"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L025",
+        "module": 1,
+        "list_page": 2,
+        "level": "subitem",
+        "text": "Verdade e autenticidade – evitar exageros e promessas falsas.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-021"
+        ],
+        "question_ids": [
+          "COMD021"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM021"
+          ],
+          "medium": [
+            "COMM021"
+          ],
+          "hard": [
+            "COMD021"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L026",
+        "module": 1,
+        "list_page": 2,
+        "level": "subitem",
+        "text": "Respeito e vulnerabilidade – proteger dignidade e intimidade.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-022"
+        ],
+        "question_ids": [
+          "COMD022"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM022"
+          ],
+          "medium": [
+            "COMM022"
+          ],
+          "hard": [
+            "COMD022"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L027",
+        "module": 1,
+        "list_page": 2,
+        "level": "subitem",
+        "text": "Influência consciente – usar emoção de forma ética, sem manipulação.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-023"
+        ],
+        "question_ids": [
+          "COMD023"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM023"
+          ],
+          "medium": [
+            "COMM023"
+          ],
+          "hard": [
+            "COMD023"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L028",
+        "module": 1,
+        "list_page": 2,
+        "level": "subitem",
+        "text": "Impacto social – evitar estereótipos, promover inclusão e bem-estar.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-024"
+        ],
+        "question_ids": [
+          "COMD024"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM024"
+          ],
+          "medium": [
+            "COMM024"
+          ],
+          "hard": [
+            "COMD024"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L029",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Reconhecer riscos éticos e boas práticas na comunicação profissional.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-025"
+        ],
+        "question_ids": [
+          "COMD025"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM025"
+          ],
+          "medium": [
+            "COMM025"
+          ],
+          "hard": [
+            "COMD025"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L030",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Comunicação intencional e estratégica.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-005"
+        ],
+        "question_ids": [
+          "COMD005"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM005"
+          ],
+          "medium": [
+            "COMM005"
+          ],
+          "hard": [
+            "COMD005"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L031",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Uso do storytelling para motivar, ensinar e inspirar.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-006",
+          "com-detail-051"
+        ],
+        "question_ids": [
+          "COMD006",
+          "COMD051"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM006",
+            "COM051"
+          ],
+          "medium": [
+            "COMM006",
+            "COMM051"
+          ],
+          "hard": [
+            "COMD006",
+            "COMD051"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L032",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Criação de narrativas éticas e responsáveis.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-025"
+        ],
+        "question_ids": [
+          "COMD025"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM025"
+          ],
+          "medium": [
+            "COMM025"
+          ],
+          "hard": [
+            "COMD025"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L033",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Aplicação da neurociência da emoção na persuasão positiva.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-014"
+        ],
+        "question_ids": [
+          "COMD014"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM014"
+          ],
+          "medium": [
+            "COMM014"
+          ],
+          "hard": [
+            "COMD014"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L034",
+        "module": 1,
+        "list_page": 2,
+        "level": "item",
+        "text": "Diferenciação entre linguagem técnica e linguagem acessível.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-001",
+          "com-detail-048"
+        ],
+        "question_ids": [
+          "COMD001",
+          "COMD048"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM001",
+            "COM048"
+          ],
+          "medium": [
+            "COMM001",
+            "COMM048"
+          ],
+          "hard": [
+            "COMD001",
+            "COMD048"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L035",
+        "module": 2,
+        "list_page": 3,
+        "level": "item",
+        "text": "Compreender a intenção narrativa como o propósito central da comunicação.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-026"
+        ],
+        "question_ids": [
+          "COMD026"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM026"
+          ],
+          "medium": [
+            "COMM026"
+          ],
+          "hard": [
+            "COMD026"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L036",
+        "module": 2,
+        "list_page": 3,
+        "level": "item",
+        "text": "Identificar o que quero provocar no outro : acolher, desafiar, inspirar, informar ou mobilizar.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-026",
+          "com-detail-030"
+        ],
+        "question_ids": [
+          "COMD026",
+          "COMD030"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM026",
+            "COM030"
+          ],
+          "medium": [
+            "COMM026",
+            "COMM030"
+          ],
+          "hard": [
+            "COMD026",
+            "COMD030"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L037",
+        "module": 2,
+        "list_page": 3,
+        "level": "item",
+        "text": "Entender a pragmática da comunicação : falar é agir (Austin, Searle).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-027"
+        ],
+        "question_ids": [
+          "COMD027"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM027"
+          ],
+          "medium": [
+            "COMM027"
+          ],
+          "hard": [
+            "COMD027"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L038",
+        "module": 2,
+        "list_page": 3,
+        "level": "item",
+        "text": "Diferenciar:",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-028"
+        ],
+        "question_ids": [
+          "COMD028"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM028"
+          ],
+          "medium": [
+            "COMM028"
+          ],
+          "hard": [
+            "COMD028"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L039",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Locução (conteúdo literal),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-028"
+        ],
+        "question_ids": [
+          "COMD028"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM028"
+          ],
+          "medium": [
+            "COMM028"
+          ],
+          "hard": [
+            "COMD028"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L040",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Ilocução (intenção do falante),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-028"
+        ],
+        "question_ids": [
+          "COMD028"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM028"
+          ],
+          "medium": [
+            "COMM028"
+          ],
+          "hard": [
+            "COMD028"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L041",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Perlocução (efeito no ouvinte).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-028"
+        ],
+        "question_ids": [
+          "COMD028"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM028"
+          ],
+          "medium": [
+            "COMM028"
+          ],
+          "hard": [
+            "COMD028"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L042",
+        "module": 2,
+        "list_page": 3,
+        "level": "item",
+        "text": "Reconhecer que cada intenção gera impactos distintos:",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-029",
+          "com-detail-030"
+        ],
+        "question_ids": [
+          "COMD029",
+          "COMD030"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM029",
+            "COM030"
+          ],
+          "medium": [
+            "COMM029",
+            "COMM030"
+          ],
+          "hard": [
+            "COMD029",
+            "COMD030"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L043",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Emocional (acolher),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-029"
+        ],
+        "question_ids": [
+          "COMD029"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM029"
+          ],
+          "medium": [
+            "COMM029"
+          ],
+          "hard": [
+            "COMD029"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L044",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Cognitivo (desafiar),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-029"
+        ],
+        "question_ids": [
+          "COMD029"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM029"
+          ],
+          "medium": [
+            "COMM029"
+          ],
+          "hard": [
+            "COMD029"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L045",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Motivacional (inspirar).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-030"
+        ],
+        "question_ids": [
+          "COMD030"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM030"
+          ],
+          "medium": [
+            "COMM030"
+          ],
+          "hard": [
+            "COMD030"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L046",
+        "module": 2,
+        "list_page": 3,
+        "level": "item",
+        "text": "Conhecer as cinco famílias de atos de fala :",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-031",
+          "com-detail-032",
+          "com-detail-033",
+          "com-detail-034",
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD031",
+          "COMD032",
+          "COMD033",
+          "COMD034",
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM031",
+            "COM032",
+            "COM033",
+            "COM034",
+            "COM035"
+          ],
+          "medium": [
+            "COMM031",
+            "COMM032",
+            "COMM033",
+            "COMM034",
+            "COMM035"
+          ],
+          "hard": [
+            "COMD031",
+            "COMD032",
+            "COMD033",
+            "COMD034",
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L047",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Assertivos (afirmar),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-031"
+        ],
+        "question_ids": [
+          "COMD031"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM031"
+          ],
+          "medium": [
+            "COMM031"
+          ],
+          "hard": [
+            "COMD031"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L048",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Diretivos (pedir, sugerir),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-032"
+        ],
+        "question_ids": [
+          "COMD032"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM032"
+          ],
+          "medium": [
+            "COMM032"
+          ],
+          "hard": [
+            "COMD032"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L049",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Compromissivos (prometer),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-033"
+        ],
+        "question_ids": [
+          "COMD033"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM033"
+          ],
+          "medium": [
+            "COMM033"
+          ],
+          "hard": [
+            "COMD033"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L050",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Expressivos (partilhar emoções),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-034"
+        ],
+        "question_ids": [
+          "COMD034"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM034"
+          ],
+          "medium": [
+            "COMM034"
+          ],
+          "hard": [
+            "COMD034"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L051",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Declarativos (criar realidade).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM035"
+          ],
+          "medium": [
+            "COMM035"
+          ],
+          "hard": [
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L052",
+        "module": 2,
+        "list_page": 3,
+        "level": "item",
+        "text": "Relacionar atos de fala com intenções pedagógicas:",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM035"
+          ],
+          "medium": [
+            "COMM035"
+          ],
+          "hard": [
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L053",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Acolher → expressivos, assertivos suaves.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-034",
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD034",
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM034",
+            "COM035"
+          ],
+          "medium": [
+            "COMM034",
+            "COMM035"
+          ],
+          "hard": [
+            "COMD034",
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L054",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Desafiar → diretivos interrogativos, declarativos situacionais.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-032",
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD032",
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM032",
+            "COM035"
+          ],
+          "medium": [
+            "COMM032",
+            "COMM035"
+          ],
+          "hard": [
+            "COMD032",
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L055",
+        "module": 2,
+        "list_page": 3,
+        "level": "subitem",
+        "text": "Inspirar → assertivos positivos, compromissivos, declarativos capacitadores.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM035"
+          ],
+          "medium": [
+            "COMM035"
+          ],
+          "hard": [
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L056",
+        "module": 2,
+        "list_page": 4,
+        "level": "item",
+        "text": "Entender que atos de fala são ferramentas práticas da intenção .",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM035"
+          ],
+          "medium": [
+            "COMM035"
+          ],
+          "hard": [
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L057",
+        "module": 2,
+        "list_page": 4,
+        "level": "item",
+        "text": "Dominar o arco narrativo universal :",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-036",
+          "com-detail-037",
+          "com-detail-038",
+          "com-detail-039"
+        ],
+        "question_ids": [
+          "COMD036",
+          "COMD037",
+          "COMD038",
+          "COMD039"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM036",
+            "COM037",
+            "COM038",
+            "COM039"
+          ],
+          "medium": [
+            "COMM036",
+            "COMM037",
+            "COMM038",
+            "COMM039"
+          ],
+          "hard": [
+            "COMD036",
+            "COMD037",
+            "COMD038",
+            "COMD039"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L058",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Contexto (staging) – criar ancoragem emocional.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-036"
+        ],
+        "question_ids": [
+          "COMD036"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM036"
+          ],
+          "medium": [
+            "COMM036"
+          ],
+          "hard": [
+            "COMD036"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L059",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Conflito – apresentar desafio interno ou externo.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-037"
+        ],
+        "question_ids": [
+          "COMD037"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM037"
+          ],
+          "medium": [
+            "COMM037"
+          ],
+          "hard": [
+            "COMD037"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L060",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Transformação – mostrar mudança possível.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-038"
+        ],
+        "question_ids": [
+          "COMD038"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM038"
+          ],
+          "medium": [
+            "COMM038"
+          ],
+          "hard": [
+            "COMD038"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L061",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Mensagem final – clara, memorável, conectada à ação desejada.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-039"
+        ],
+        "question_ids": [
+          "COMD039"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM039"
+          ],
+          "medium": [
+            "COMM039"
+          ],
+          "hard": [
+            "COMD039"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L062",
+        "module": 2,
+        "list_page": 4,
+        "level": "item",
+        "text": "Compreender por que o arco narrativo aumenta retenção, persuasão e tomada de decisão.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-039"
+        ],
+        "question_ids": [
+          "COMD039"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM039"
+          ],
+          "medium": [
+            "COMM039"
+          ],
+          "hard": [
+            "COMD039"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L063",
+        "module": 2,
+        "list_page": 4,
+        "level": "item",
+        "text": "Aplicar o modelo ABT (And–But–Therefore) para narrativas curtas e eficazes.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-040"
+        ],
+        "question_ids": [
+          "COMD040"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM040"
+          ],
+          "medium": [
+            "COMM040"
+          ],
+          "hard": [
+            "COMD040"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L064",
+        "module": 2,
+        "list_page": 4,
+        "level": "item",
+        "text": "Conhecer as seis funções da linguagem (Jakobson):",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-041",
+          "com-detail-042",
+          "com-detail-043",
+          "com-detail-044",
+          "com-detail-045"
+        ],
+        "question_ids": [
+          "COMD041",
+          "COMD042",
+          "COMD043",
+          "COMD044",
+          "COMD045"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM041",
+            "COM042",
+            "COM043",
+            "COM044",
+            "COM045"
+          ],
+          "medium": [
+            "COMM041",
+            "COMM042",
+            "COMM043",
+            "COMM044",
+            "COMM045"
+          ],
+          "hard": [
+            "COMD041",
+            "COMD042",
+            "COMD043",
+            "COMD044",
+            "COMD045"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L065",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Emotiva – expressar sentimentos, criar empatia.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-041"
+        ],
+        "question_ids": [
+          "COMD041"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM041"
+          ],
+          "medium": [
+            "COMM041"
+          ],
+          "hard": [
+            "COMD041"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L066",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Conativa – direcionar ação (call to action).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-042"
+        ],
+        "question_ids": [
+          "COMD042"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM042"
+          ],
+          "medium": [
+            "COMM042"
+          ],
+          "hard": [
+            "COMD042"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L067",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Referencial – transmitir informação objetiva.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-043"
+        ],
+        "question_ids": [
+          "COMD043"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM043"
+          ],
+          "medium": [
+            "COMM043"
+          ],
+          "hard": [
+            "COMD043"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L068",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Poética – tornar a mensagem memorável (metáforas, ritmo).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-044"
+        ],
+        "question_ids": [
+          "COMD044"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM044"
+          ],
+          "medium": [
+            "COMM044"
+          ],
+          "hard": [
+            "COMD044"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L069",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Fática – manter o canal de comunicação.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-041"
+        ],
+        "question_ids": [
+          "COMD041"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM041"
+          ],
+          "medium": [
+            "COMM041"
+          ],
+          "hard": [
+            "COMD041"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L070",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Metalinguística – explicar termos e garantir entendimento.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-045"
+        ],
+        "question_ids": [
+          "COMD045"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM045"
+          ],
+          "medium": [
+            "COMM045"
+          ],
+          "hard": [
+            "COMD045"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L071",
+        "module": 2,
+        "list_page": 4,
+        "level": "item",
+        "text": "Saber combinar funções conforme objetivo e perfil do público:",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-045"
+        ],
+        "question_ids": [
+          "COMD045"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM045"
+          ],
+          "medium": [
+            "COMM045"
+          ],
+          "hard": [
+            "COMD045"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L072",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Contexto → referencial + metalinguística.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-045"
+        ],
+        "question_ids": [
+          "COMD045"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM045"
+          ],
+          "medium": [
+            "COMM045"
+          ],
+          "hard": [
+            "COMD045"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L073",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Conexão emocional → emotiva + fática.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-041",
+          "com-detail-045"
+        ],
+        "question_ids": [
+          "COMD041",
+          "COMD045"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM041",
+            "COM045"
+          ],
+          "medium": [
+            "COMM041",
+            "COMM045"
+          ],
+          "hard": [
+            "COMD041",
+            "COMD045"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L074",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Direção para ação → conativa.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-042"
+        ],
+        "question_ids": [
+          "COMD042"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM042"
+          ],
+          "medium": [
+            "COMM042"
+          ],
+          "hard": [
+            "COMD042"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L075",
+        "module": 2,
+        "list_page": 4,
+        "level": "subitem",
+        "text": "Memorabilidade → poética.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-044"
+        ],
+        "question_ids": [
+          "COMD044"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM044"
+          ],
+          "medium": [
+            "COMM044"
+          ],
+          "hard": [
+            "COMD044"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L076",
+        "module": 2,
+        "list_page": 4,
+        "level": "item",
+        "text": "Reconhecer que a mesma narrativa não serve para todos .",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-046",
+          "com-detail-047",
+          "com-detail-048",
+          "com-detail-049",
+          "com-detail-050"
+        ],
+        "question_ids": [
+          "COMD046",
+          "COMD047",
+          "COMD048",
+          "COMD049",
+          "COMD050"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM046",
+            "COM047",
+            "COM048",
+            "COM049",
+            "COM050"
+          ],
+          "medium": [
+            "COMM046",
+            "COMM047",
+            "COMM048",
+            "COMM049",
+            "COMM050"
+          ],
+          "hard": [
+            "COMD046",
+            "COMD047",
+            "COMD048",
+            "COMD049",
+            "COMD050"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L077",
+        "module": 2,
+        "list_page": 5,
+        "level": "item",
+        "text": "Identificar fatores de adaptação:",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-046",
+          "com-detail-047",
+          "com-detail-048",
+          "com-detail-049",
+          "com-detail-050"
+        ],
+        "question_ids": [
+          "COMD046",
+          "COMD047",
+          "COMD048",
+          "COMD049",
+          "COMD050"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM046",
+            "COM047",
+            "COM048",
+            "COM049",
+            "COM050"
+          ],
+          "medium": [
+            "COMM046",
+            "COMM047",
+            "COMM048",
+            "COMM049",
+            "COMM050"
+          ],
+          "hard": [
+            "COMD046",
+            "COMD047",
+            "COMD048",
+            "COMD049",
+            "COMD050"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L078",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Idade,",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-046"
+        ],
+        "question_ids": [
+          "COMD046"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM046"
+          ],
+          "medium": [
+            "COMM046"
+          ],
+          "hard": [
+            "COMD046"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L079",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Objetivos (estética vs saúde),",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-046"
+        ],
+        "question_ids": [
+          "COMD046"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM046"
+          ],
+          "medium": [
+            "COMM046"
+          ],
+          "hard": [
+            "COMD046"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L080",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Nível de motivação,",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-047"
+        ],
+        "question_ids": [
+          "COMD047"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM047"
+          ],
+          "medium": [
+            "COMM047"
+          ],
+          "hard": [
+            "COMD047"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L081",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Histórico do aluno,",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-047"
+        ],
+        "question_ids": [
+          "COMD047"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM047"
+          ],
+          "medium": [
+            "COMM047"
+          ],
+          "hard": [
+            "COMD047"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L082",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Estilo cognitivo,",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-048"
+        ],
+        "question_ids": [
+          "COMD048"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM048"
+          ],
+          "medium": [
+            "COMM048"
+          ],
+          "hard": [
+            "COMD048"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L083",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Literacia,",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-048"
+        ],
+        "question_ids": [
+          "COMD048"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM048"
+          ],
+          "medium": [
+            "COMM048"
+          ],
+          "hard": [
+            "COMD048"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L084",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Cultura e valores socioculturais,",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-049"
+        ],
+        "question_ids": [
+          "COMD049"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM049"
+          ],
+          "medium": [
+            "COMM049"
+          ],
+          "hard": [
+            "COMD049"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L085",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Estado emocional,",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-049"
+        ],
+        "question_ids": [
+          "COMD049"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM049"
+          ],
+          "medium": [
+            "COMM049"
+          ],
+          "hard": [
+            "COMD049"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L086",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Preferências de canal e formato,",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-050"
+        ],
+        "question_ids": [
+          "COMD050"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM050"
+          ],
+          "medium": [
+            "COMM050"
+          ],
+          "hard": [
+            "COMD050"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L087",
+        "module": 2,
+        "list_page": 5,
+        "level": "subitem",
+        "text": "Tempo disponível.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-050"
+        ],
+        "question_ids": [
+          "COMD050"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM050"
+          ],
+          "medium": [
+            "COMM050"
+          ],
+          "hard": [
+            "COMD050"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L088",
+        "module": 2,
+        "list_page": 5,
+        "level": "item",
+        "text": "Aplicar estratégias para personalizar narrativa e aumentar engajamento, retenção e adesão.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-050"
+        ],
+        "question_ids": [
+          "COMD050"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM050"
+          ],
+          "medium": [
+            "COMM050"
+          ],
+          "hard": [
+            "COMD050"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L089",
+        "module": 2,
+        "list_page": 5,
+        "level": "item",
+        "text": "Definição clara de intenção comunicativa.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-026"
+        ],
+        "question_ids": [
+          "COMD026"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM026"
+          ],
+          "medium": [
+            "COMM026"
+          ],
+          "hard": [
+            "COMD026"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L090",
+        "module": 2,
+        "list_page": 5,
+        "level": "item",
+        "text": "Uso estratégico de atos de fala.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-031",
+          "com-detail-032",
+          "com-detail-033",
+          "com-detail-034",
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD031",
+          "COMD032",
+          "COMD033",
+          "COMD034",
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM031",
+            "COM032",
+            "COM033",
+            "COM034",
+            "COM035"
+          ],
+          "medium": [
+            "COMM031",
+            "COMM032",
+            "COMM033",
+            "COMM034",
+            "COMM035"
+          ],
+          "hard": [
+            "COMD031",
+            "COMD032",
+            "COMD033",
+            "COMD034",
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L091",
+        "module": 2,
+        "list_page": 5,
+        "level": "item",
+        "text": "Estruturação de narrativas eficazes.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-039",
+          "com-detail-040"
+        ],
+        "question_ids": [
+          "COMD039",
+          "COMD040"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM039",
+            "COM040"
+          ],
+          "medium": [
+            "COMM039",
+            "COMM040"
+          ],
+          "hard": [
+            "COMD039",
+            "COMD040"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L092",
+        "module": 2,
+        "list_page": 5,
+        "level": "item",
+        "text": "Aplicação das funções da linguagem para impacto.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-045"
+        ],
+        "question_ids": [
+          "COMD045"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM045"
+          ],
+          "medium": [
+            "COMM045"
+          ],
+          "hard": [
+            "COMD045"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L093",
+        "module": 2,
+        "list_page": 5,
+        "level": "item",
+        "text": "Adaptação da narrativa ao perfil do público.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-046",
+          "com-detail-047",
+          "com-detail-048",
+          "com-detail-049",
+          "com-detail-050"
+        ],
+        "question_ids": [
+          "COMD046",
+          "COMD047",
+          "COMD048",
+          "COMD049",
+          "COMD050"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM046",
+            "COM047",
+            "COM048",
+            "COM049",
+            "COM050"
+          ],
+          "medium": [
+            "COMM046",
+            "COMM047",
+            "COMM048",
+            "COMM049",
+            "COMM050"
+          ],
+          "hard": [
+            "COMD046",
+            "COMD047",
+            "COMD048",
+            "COMD049",
+            "COMD050"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L094",
+        "module": 3,
+        "list_page": 5,
+        "level": "item",
+        "text": "O que é storytelling? Uso estratégico de narrativas para transmitir mensagens com significado, emoção e propósito.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-006"
+        ],
+        "question_ids": [
+          "COMD006"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM006"
+          ],
+          "medium": [
+            "COMM006"
+          ],
+          "hard": [
+            "COMD006"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L095",
+        "module": 3,
+        "list_page": 5,
+        "level": "item",
+        "text": "Aplicações: Motivação no treino, adesão à prática, liderança, construção de identidade profissional.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-051",
+          "com-detail-052",
+          "com-detail-053",
+          "com-detail-056",
+          "com-detail-057",
+          "com-detail-058",
+          "com-detail-059",
+          "com-detail-060"
+        ],
+        "question_ids": [
+          "COMD051",
+          "COMD052",
+          "COMD053",
+          "COMD056",
+          "COMD057",
+          "COMD058",
+          "COMD059",
+          "COMD060"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM051",
+            "COM052",
+            "COM053",
+            "COM056",
+            "COM057",
+            "COM058",
+            "COM059",
+            "COM060"
+          ],
+          "medium": [
+            "COMM051",
+            "COMM052",
+            "COMM053",
+            "COMM056",
+            "COMM057",
+            "COMM058",
+            "COMM059",
+            "COMM060"
+          ],
+          "hard": [
+            "COMD051",
+            "COMD052",
+            "COMD053",
+            "COMD056",
+            "COMD057",
+            "COMD058",
+            "COMD059",
+            "COMD060"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L096",
+        "module": 3,
+        "list_page": 5,
+        "level": "item",
+        "text": "Elementos da narrativa (Modelo das 5 pétalas): Origem, Propósito, Valores, Impacto, Visão.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-056",
+          "com-detail-057",
+          "com-detail-058",
+          "com-detail-059",
+          "com-detail-060"
+        ],
+        "question_ids": [
+          "COMD056",
+          "COMD057",
+          "COMD058",
+          "COMD059",
+          "COMD060"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM056",
+            "COM057",
+            "COM058",
+            "COM059",
+            "COM060"
+          ],
+          "medium": [
+            "COMM056",
+            "COMM057",
+            "COMM058",
+            "COMM059",
+            "COMM060"
+          ],
+          "hard": [
+            "COMD056",
+            "COMD057",
+            "COMD058",
+            "COMD059",
+            "COMD060"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L097",
+        "module": 3,
+        "list_page": 6,
+        "level": "item",
+        "text": "Arco narrativo: Contexto → Conflito → Transformação → Mensagem final.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-039"
+        ],
+        "question_ids": [
+          "COMD039"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM039"
+          ],
+          "medium": [
+            "COMM039"
+          ],
+          "hard": [
+            "COMD039"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L098",
+        "module": 3,
+        "list_page": 6,
+        "level": "item",
+        "text": "Funções da linguagem: Emotiva, Conativa, Metalinguística, Referencial, Poética.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-041",
+          "com-detail-042",
+          "com-detail-043",
+          "com-detail-044",
+          "com-detail-045"
+        ],
+        "question_ids": [
+          "COMD041",
+          "COMD042",
+          "COMD043",
+          "COMD044",
+          "COMD045"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM041",
+            "COM042",
+            "COM043",
+            "COM044",
+            "COM045"
+          ],
+          "medium": [
+            "COMM041",
+            "COMM042",
+            "COMM043",
+            "COMM044",
+            "COMM045"
+          ],
+          "hard": [
+            "COMD041",
+            "COMD042",
+            "COMD043",
+            "COMD044",
+            "COMD045"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L099",
+        "module": 3,
+        "list_page": 6,
+        "level": "item",
+        "text": "Atos de fala: Assertivo, Diretivo, Compromissivo, Expressivo, Declarativo.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-031",
+          "com-detail-032",
+          "com-detail-033",
+          "com-detail-034",
+          "com-detail-035"
+        ],
+        "question_ids": [
+          "COMD031",
+          "COMD032",
+          "COMD033",
+          "COMD034",
+          "COMD035"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM031",
+            "COM032",
+            "COM033",
+            "COM034",
+            "COM035"
+          ],
+          "medium": [
+            "COMM031",
+            "COMM032",
+            "COMM033",
+            "COMM034",
+            "COMM035"
+          ],
+          "hard": [
+            "COMD031",
+            "COMD032",
+            "COMD033",
+            "COMD034",
+            "COMD035"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L100",
+        "module": 3,
+        "list_page": 6,
+        "level": "item",
+        "text": "Princípios: Autenticidade, coerência, adaptabilidade.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-062",
+          "com-detail-063"
+        ],
+        "question_ids": [
+          "COMD062",
+          "COMD063"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM062",
+            "COM063"
+          ],
+          "medium": [
+            "COMM062",
+            "COMM063"
+          ],
+          "hard": [
+            "COMD062",
+            "COMD063"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L101",
+        "module": 3,
+        "list_page": 6,
+        "level": "item",
+        "text": "Aplicações: práticas: CV, pitch, redes sociais, entrevistas.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-064"
+        ],
+        "question_ids": [
+          "COMD064"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM064"
+          ],
+          "medium": [
+            "COMM064"
+          ],
+          "hard": [
+            "COMD064"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L102",
+        "module": 3,
+        "list_page": 6,
+        "level": "item",
+        "text": "Benefícios: Confiança, diferenciação, oportunidades.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-065"
+        ],
+        "question_ids": [
+          "COMD065"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM065"
+          ],
+          "medium": [
+            "COMM065"
+          ],
+          "hard": [
+            "COMD065"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L103",
+        "module": 4,
+        "list_page": 6,
+        "level": "item",
+        "text": "Oralidade espontânea vs escrita oralizada: Comunicação viva, autêntica, adaptável, que cria conexão emocional.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-066"
+        ],
+        "question_ids": [
+          "COMD066"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM066"
+          ],
+          "medium": [
+            "COMM066"
+          ],
+          "hard": [
+            "COMD066"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L104",
+        "module": 4,
+        "list_page": 6,
+        "level": "item",
+        "text": "Estilos comunicacionais: Passivo, Agressivo, Manipulador, Assertivo (modelo ideal para líderes).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-067",
+          "com-detail-068",
+          "com-detail-069",
+          "com-detail-070"
+        ],
+        "question_ids": [
+          "COMD067",
+          "COMD068",
+          "COMD069",
+          "COMD070"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM067",
+            "COM068",
+            "COM069",
+            "COM070"
+          ],
+          "medium": [
+            "COMM067",
+            "COMM068",
+            "COMM069",
+            "COMM070"
+          ],
+          "hard": [
+            "COMD067",
+            "COMD068",
+            "COMD069",
+            "COMD070"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L105",
+        "module": 4,
+        "list_page": 6,
+        "level": "item",
+        "text": "Voz como instrumento de impacto: Elementos vocais: Ritmo, Intensidade, Pausa, Silêncio.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-071",
+          "com-detail-072",
+          "com-detail-073"
+        ],
+        "question_ids": [
+          "COMD071",
+          "COMD072",
+          "COMD073"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM071",
+            "COM072",
+            "COM073"
+          ],
+          "medium": [
+            "COMM071",
+            "COMM072",
+            "COMM073"
+          ],
+          "hard": [
+            "COMD071",
+            "COMD072",
+            "COMD073"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L106",
+        "module": 4,
+        "list_page": 6,
+        "level": "item",
+        "text": "Construção de climas emocionais: Calma e Reflexão, Energia e Motivação, Seriedade e Foco. Clima deve ser criado nos primeiros 30 segundos.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-074",
+          "com-detail-075"
+        ],
+        "question_ids": [
+          "COMD074",
+          "COMD075"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM074",
+            "COM075"
+          ],
+          "medium": [
+            "COMM074",
+            "COMM075"
+          ],
+          "hard": [
+            "COMD074",
+            "COMD075"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L107",
+        "module": 4,
+        "list_page": 6,
+        "level": "item",
+        "text": "Comunicação não verbal: Postura, Gestos, Olhar, Proximidade (mais de 50% do impacto comunicativo).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-076",
+          "com-detail-077",
+          "com-detail-078",
+          "com-detail-079",
+          "com-detail-080"
+        ],
+        "question_ids": [
+          "COMD076",
+          "COMD077",
+          "COMD078",
+          "COMD079",
+          "COMD080"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM076",
+            "COM077",
+            "COM078",
+            "COM079",
+            "COM080"
+          ],
+          "medium": [
+            "COMM076",
+            "COMM077",
+            "COMM078",
+            "COMM079",
+            "COMM080"
+          ],
+          "hard": [
+            "COMD076",
+            "COMD077",
+            "COMD078",
+            "COMD079",
+            "COMD080"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "COM-L108",
+        "module": 4,
+        "list_page": 6,
+        "level": "item",
+        "text": "Princípios-chave: Presença autêntica, voz funcional, estilo assertivo, comunicação não verbal eficaz.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "com-detail-080"
+        ],
+        "question_ids": [
+          "COMD080"
+        ],
+        "question_ids_by_difficulty": {
+          "easy": [
+            "COM080"
+          ],
+          "medium": [
+            "COMM080"
+          ],
+          "hard": [
+            "COMD080"
+          ]
+        },
+        "question_coverage": "thematic_reference_not_each_component"
+      }
+    ]
+  }
+}

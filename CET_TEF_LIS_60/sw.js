@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cet-tef-v31';
+const CACHE_NAME = 'cet-tef-v32';
 
 const CORE_URLS = [
   './',
@@ -93,6 +93,8 @@ const OPTIONAL_URLS = [
   './centro_estudo/comunicacao-no-fitness_treino.html',
   './centro_estudo/comunicacao-no-fitness_simulador.html',
   './centro_estudo/comunicacao-no-fitness_banco_80_perguntas.json',
+  './centro_estudo/comunicacao-no-fitness_banco_80_perguntas_medio.json',
+  './centro_estudo/comunicacao-no-fitness_banco_80_perguntas_dificil.json',
 
   // Centro de Estudo — Ética e Deontologia no Fitness
   './centro_estudo/etica-e-deontologia-no-fitness_resumo.html',

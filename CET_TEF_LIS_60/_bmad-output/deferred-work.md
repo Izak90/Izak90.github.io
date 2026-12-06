@@ -1,0 +1,3 @@
+- source_plan: `_bmad-output/plan-comunicacao-tres-niveis.md`
+  summary: O teste P0 do resumo de Comunicação pode manter o destaque do tema anterior depois de clicar no tema seguinte.
+  evidence: Reproduzido no HTML atual e no HTML exato do commit 599bad5b0f65a84efa0a09fc7a3e077cf0b3b2fb, com motores partilhados inalterados. Após clicar s2 e aguardar 1300 ms, o destaque continua em s1; s2 fica a 250/262 px, abaixo do menu cujo limite é 179 px. Verificação temporária p0-summary-debug.cjs e p0-summary-baseline-debug.cjs em %TEMP%/academy-comunicacao-20261205-verify. A origem do desvio de posição ainda exige diagnóstico; os fluxos de treino/exame são independentes e passaram.

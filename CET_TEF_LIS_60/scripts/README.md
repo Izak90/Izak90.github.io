@@ -54,6 +54,14 @@ Regressões: `node --test scripts/validate.test.cjs scripts/uc-registry.test.cjs
 ## Conteúdo PEVS
 `node --test scripts/pevs-content.test.cjs` compara os 31 itens finais/hierarquia da Lista extraída com a matriz, verifica 45 âncoras, três bancos e oito temas em cada exame, além de regressões de polarização, dados agregados e risco cardiovascular versus limiar de diabetes. Integração: `node --test scripts/*.test.cjs`. Referências são temáticas para entradas compostas; testes estruturais não certificam semântica de todos os componentes.
 
+## Comunicação no Fitness
+
+`node scripts/build-comunicacao.cjs` gera as páginas e bancos Fácil/Médio/Difícil (80 por nível, 240 no total, seis exames de 40). Reutiliza os seletores CF e os motores partilhados. Conserva o JSON Fácil existente, incluindo opções, exames e IDs COM; novos IDs COMM/COMD mantêm a revisão de erros separada por dificuldade. As opções novas são baralhadas e a chave recalculada, sem distribuição de letras forçada.
+
+As quatro aulas e a Lista fornecidas em Comunicacao.zip são as únicas fontes. Fixtures editoriais `comunicacao-medium.cjs`/`comunicacao-hard.cjs` usam chave na primeira opção, explicação da distinção e página do PDF. A matriz dos 108 marcadores conserva `question_ids` Fácil por compatibilidade e acrescenta `question_ids_by_difficulty`; cobertura temática de componentes compostos não significa avaliação isolada de todos. Ver `docs/COMUNICACAO_COVERAGE.md`.
+
+`node --test scripts/comunicacao-content.test.cjs` verifica três bancos, chaves após baralhamento, 16 temas nos seis exames, matriz integral, registo/HTML/precache e geração isolada sem alterar bancos. `node scripts/render-comunicacao-summary.cjs` atualiza só o guia e preserva os três bancos. Integração: `node scripts/validate.cjs` e `node --test scripts/*.test.cjs`. Verificação estrutural não certifica qualidade pedagógica; revisão de chaves/distratores é feita contra as fontes. Service worker v32 inclui os dois novos JSON.
+
 ## Psicologia do Exercício
 `node --test scripts/psiex-content.test.cjs` verifica 51 itens, referências de resumo/perguntas/fontes, invariantes 80/40/40, os 11 temas em ambos os exames e configuração dos motores. Matriz: `docs/PSIEX_COVERAGE.md`.
 Para focar os fluxos nativos no browser em PowerShell: `$env:P0_UCS="psiex"; node scripts/p0-smoke.cjs`. Sem P0_UCS, verifica as quatro UC nativas. A fase PWA confirma v22→v23 e todas as páginas offline.
