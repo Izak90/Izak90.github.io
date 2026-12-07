@@ -3,14 +3,14 @@ title: 'Progresso persistente dos resumos e do treino'
 type: feature
 ticket: ''
 created: '2026-12-06'
-status: in-progress
+status: built
 baseline_revision: 'dc3185faac4dd6b8768345e98387b49a50171d79'
 route: full
 route_source: auto
 risk: medium
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - AGENTS.md
@@ -59,11 +59,11 @@ O utilizador quer sair da aplicação e voltar a reconhecer o que estudou e o qu
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `assets/study-progress.js` — armazenamento versionado por UC, resumo e dificuldade; leitura validada, atualização e notificação; testes próprios.
-- [ ] `assets/study.js`, `study.css` e páginas de resumo — controlos manuais por tema, contagem, indicação de temas feitos e ligação para continuar no primeiro pendente.
-- [ ] `assets/training.js`, `training.css` e páginas de treino — registar após confirmar; mostrar feitas/total por nível e tema sem alterar avaliação.
-- [ ] `index.html` e estilos partilhados — apresentar separadamente progresso de resumo e treino nos cartões; atualizar no regresso e entre abas.
-- [ ] `sw.js`, `docs/ARCHITECTURE.md`, `scripts/study-progress.test.cjs` e teste browser — cache, limites de persistência e evidência dos cenários.
+- [x] `assets/study-progress.js` — armazenamento versionado por UC, resumo e dificuldade; leitura validada, atualização e notificação; testes próprios.
+- [x] `assets/study.js`, `study.css` e páginas de resumo — controlos manuais por tema, contagem, indicação de temas feitos e ligação para continuar no primeiro pendente.
+- [x] `assets/training.js`, `training.css` e páginas de treino — registar após confirmar; mostrar feitas/total por nível e tema sem alterar avaliação.
+- [x] `index.html` e estilos partilhados — apresentar separadamente progresso de resumo e treino nos cartões; atualizar no regresso e entre abas.
+- [x] `sw.js`, `docs/ARCHITECTURE.md`, `scripts/study-progress.test.cjs` e teste browser — cache, limites de persistência e evidência dos cenários.
 
 **Acceptance Criteria:**
 - Quando um tema é marcado ou desmarcado, o controlo é utilizável por teclado e anuncia o estado; contagem e navegação refletem-no sem ocultar a matéria.
@@ -74,9 +74,22 @@ O utilizador quer sair da aplicação e voltar a reconhecer o que estudou e o qu
 
 ## Implementation Notes
 
+- 2026-12-07: helper partilhado, controlos manuais e progresso automático implementados nas nove páginas de resumo e sete de treino. Secção Estudo apresenta contagens separadas; IDs existentes e todos os bancos preservados. PWA v33 inclui o helper.
+- Verificação final: 93 testes Node aprovados; validador 15 bancos, 45 HTML, 897 referências e 82 ficheiros offline, sem erros ou avisos. Regenerações de Comunicação, Ética e Marketing conservam o helper e os IDs.
+- `node scripts/study-progress-browser.cjs`: 90 verificações aprovadas, sem erros JavaScript. Exercitados todos os cenários da matriz: nove resumos, teclado, marcação/desmarcação, primeira pendência, regresso pelo histórico, outras abas, identidades abreviadas, três dificuldades, confirmação certa/errada e repetida, erros/resultados antigos, falha de escrita, recuperação de corrupção, reinício real de navegador com perfil persistente, 320/390 px e dois temas, atualização v32→v33, cache alheia e offline com cache HTTP limpo. Relatório temporário: %TEMP%/academy-study-progress-PUEMGC/report.json. Servidores e browsers encerrados.
+- O ensaio móvel revelou que o botão de instalação podia empurrar a pesquisa para fora do cabeçalho a 320 px. Correção direta: marca flexível com truncagem e controlos sem encolher. Novos controlos de marcação têm altura mínima de 44 px. Sem alterações à matéria nem ao problema de destaque anteriormente diferido.
+- Após as correções da revisão: 94 testes Node e 101 verificações browser aprovados, incluindo recuperação de catálogo após falha inicial de escrita, remoção/corrupção noutra aba sem recarregar e conservação da pesquisa após focus/pageshow/storage. Relatório final: %TEMP%/academy-study-progress-Jsew3O/report.json. Validador novamente sem erros/avisos; todos os processos de verificação encerrados.
+
 ## Plan Change Log
 
 ## Review Triage Log
+
+| Achado | Veredicto / rota | Evidência e resolução |
+| --- | --- | --- |
+| mark descartava ações sem catálogo persistido e reportava sucesso | medium / patch | Confirmado no retorno antecipado dentro de update: a escrita prosseguia. Catálogo carregado agora fica em memória, restaura a entrada nas ações e rejeita IDs desconhecidos; teste cobre falha inicial, recuperação, clear e corrupção. Casos equivalentes passaram também no browser. |
+| Atualizar progresso descartava o filtro de pesquisa do treino | medium / patch | renderTopics substituía os botões sem aplicar o texto atual. Passa a reaplicar applySearch após renderizar; pesquisa preservada em focus/pageshow/storage nos testes browser. |
+
+Ambos os achados corrigidos e verificados. Nada novo diferido.
 
 ## Design Notes
 

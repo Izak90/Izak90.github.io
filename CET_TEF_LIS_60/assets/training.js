@@ -155,6 +155,7 @@
         <div class="text-[9px] opacity-70 mt-1">${practiced}/${count} praticadas · ${diffName()}</div>
       </button>`;
     }).join('');
+    applySearch();
   }
 
   function refreshStats() {

@@ -99,19 +99,19 @@
         <div class="max-w-2xl mx-auto px-4 py-3">
             <div class="flex items-center justify-between">
                 <!-- Brand & Logo -->
-                <div class="flex items-center gap-3" onclick="resetFilters()" role="button" tabindex="0" aria-label="Repor filtros e ir para o início">
-                    <div class="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center p-1.5 shadow-sm relative group cursor-pointer touch-active">
+                <div class="flex items-center gap-3 min-w-0 flex-1" onclick="resetFilters()" role="button" tabindex="0" aria-label="Repor filtros e ir para o início">
+                    <div class="w-10 h-10 shrink-0 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-center p-1.5 shadow-sm relative group cursor-pointer touch-active">
                         <img src="https://www.grupo-academy.pt/wp-content/uploads/2022/11/Logo-Grupo-A.png" alt="Logo Grupo Academy" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/100x100/1e293b/ffffff?text=A';">
                     </div>
-                    <div>
+                    <div class="min-w-0">
                         <div class="flex items-center gap-1.5">
-                            <h1 class="font-black text-base tracking-tight text-slate-900 dark:text-white leading-none">CET_TEF_LIS_60</h1>
+                            <h1 class="truncate font-black text-base tracking-tight text-slate-900 dark:text-white leading-none">CET_TEF_LIS_60</h1>
                         </div>
                     </div>
                 </div>
 
                 <!-- Action Controls -->
-                <div class="flex items-center gap-2">
+                <div class="flex items-center gap-2 shrink-0">
                     <button id="pwa-install-btn" onclick="triggerPwaInstall()" class="hidden px-2.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition flex items-center gap-1.5 shadow-md shadow-blue-500/20 touch-active" aria-label="Instalar Aplicação">
                         <i class="fa-solid fa-download"></i>
                         <span>Instalar</span>

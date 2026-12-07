@@ -28,6 +28,34 @@ test('a failed write keeps previous persisted marks and notifies the view', () =
   assert.equal(p.mark('fe', 'summary', null, 's1', false), false);
   assert.equal(p.stats('fe', 'summary').count, 1);
 });
+test('loaded catalogues survive failed registration, external clear and corruption without reloading', () => {
+  const storage = new Map();
+  const set = storage.set.bind(storage);
+  const p = setup(storage);
+  storage.set = () => { throw Error('quota'); };
+  assert.equal(p.catalog('cf', 'training', 'easy', ['q1', 'q2']), false);
+  assert.equal(p.stats('cf', 'training', 'easy').total, 2);
+  storage.set = set;
+  assert.equal(p.mark('cf', 'training', 'easy', 'q1'), true);
+  assert.equal(p.stats('cf', 'training', 'easy').count, 1);
+  const key = p.PREFIX + 'cf';
+  const saved = JSON.parse(storage.get(key));
+  saved.training.easy.catalog = [];
+  set(key, JSON.stringify(saved));
+  assert.equal(p.mark('cf', 'training', 'easy', 'q2'), true);
+  assert.equal(p.stats('cf', 'training', 'easy').count, 2, 'rebuilding preserves recorded done IDs');
+  for (const replacement of [null, '{']) {
+    if (replacement === null) storage.delete(key); else set(key, replacement);
+    assert.equal(p.stats('cf', 'training', 'easy').total, 2);
+    assert.equal(p.mark('cf', 'training', 'easy', 'q1'), true);
+    assert.equal(setup(storage).stats('cf', 'training', 'easy').count, 1);
+  }
+  const before = storage.get(key);
+  assert.equal(p.mark('cf', 'training', 'easy', 'unknown'), false);
+  assert.equal(storage.get(key), before);
+  assert.match(p.message(), /não pertence/);
+  assert.equal(setup(storage).mark('unloaded', 'summary', null, 's1'), false);
+});
 test('explicit actions persist, deduplicate and remain isolated by UC and level', () => {
   const storage = new Map();
   const p = setup(storage);

@@ -81,6 +81,14 @@ function card(page,title){return page.locator('#study-uc-list article').filter({
     check(slug+': persistent correct identity',(await stats(page,id,'summary')).count===1);
   }
   await open(page,registry.find(u=>u.slug===uc).training,'#setup:not(.hidden)');
+  await page.evaluate(()=>{const input=document.getElementById('search-input');input.value='storytelling';applySearch();});
+  const filteredTopics=await page.locator('.topic-chip:not(.hidden)').count();
+  check('training search filters topics',filteredTopics>0&&filteredTopics<16);
+  for(const event of ['focus','pageshow','storage']){
+    await page.evaluate(event=>window.dispatchEvent(new Event(event)),event);
+    check('training search survives '+event,await page.locator('.topic-chip:not(.hidden)').count()===filteredTopics);
+  }
+  await page.evaluate(()=>{document.getElementById('search-input').value='';applySearch();});
   for(const [difficulty,suffix] of [['easy',''],['medium','_medio'],['hard','_dificil']]){
     const bank=JSON.parse(fs.readFileSync(path.join(root,'centro_estudo',`${uc}_banco_80_perguntas${suffix}.json`),'utf8'));
     const button={easy:'#difficultyEasyBtn',medium:'#difficultyMediumBtn',hard:'#difficultyHardBtn'}[difficulty];
@@ -117,6 +125,35 @@ function card(page,title){return page.locator('#study-uc-list article').filter({
   check('corrupt progress recovers safely',(await stats(page,uc,'summary')).count===0);
   check('corrupt progress has visible notice',/inválid|ler o progresso|recuper|danific/i.test(await page.locator('.study-progress-note').first().innerText()));
   await page.evaluate(({uc,saved})=>localStorage.setItem(StudyProgress.PREFIX+uc,saved),{uc,saved});
+  const pevsSaved=await page.evaluate(()=>localStorage.getItem(StudyProgress.PREFIX+'pevs'));
+  await page.evaluate(()=>localStorage.removeItem(StudyProgress.PREFIX+'pevs'));
+  const recovery=await context.newPage();
+  await recovery.addInitScript(()=>{
+    window.allowProgressWrites=false;
+    const original=Storage.prototype.setItem;
+    Storage.prototype.setItem=function(key,value){
+      if(key.startsWith('cet_study_progress_v1:')&&!window.allowProgressWrites)throw new DOMException('quota','QuotaExceededError');
+      return original.call(this,key,value);
+    };
+  });
+  await summary(recovery,'pevs');
+  check('initial registration failure remains visible',(await recovery.locator('.study-progress-note').first().innerText()).includes('não foi guardada'));
+  check('loaded catalogue survives initial failure',(await stats(recovery,'pevs','summary')).total===8);
+  await recovery.evaluate(()=>window.allowProgressWrites=true);
+  await recovery.locator('.study-progress-toggle').first().click();
+  check('mark after storage recovery needs no reload',(await stats(recovery,'pevs','summary')).count===1);
+  for(const replacement of [null,'{invalid']){
+    await recovery.evaluate(value=>{
+      const key=StudyProgress.PREFIX+'pevs';
+      if(value===null)localStorage.removeItem(key);else localStorage.setItem(key,value);
+      window.dispatchEvent(new StorageEvent('storage',{key}));
+    },replacement);
+    check('loaded catalogue survives external '+replacement,(await stats(recovery,'pevs','summary')).total===8);
+    await recovery.locator('.study-progress-toggle').first().click();
+    check('external storage recovery without reload '+replacement,(await stats(recovery,'pevs','summary')).count===1);
+  }
+  await recovery.close();
+  await page.evaluate(saved=>localStorage.setItem(StudyProgress.PREFIX+'pevs',saved),pevsSaved);
   await context.close();page=await launch();await summary(page,uc);
   check('browser restart preserves summary',(await stats(page,uc,'summary')).count===1);
   check('browser restart preserves partial training',(await stats(page,uc,'training','hard')).count===1);

@@ -4,6 +4,8 @@
   const PREFIX = 'cet_study_progress_v1:';
   let problem = '';
   const listeners = new Set();
+  const loadedCatalogs = new Map();
+  const catalogKey = (uc, kind, difficulty) => JSON.stringify([uc, kind, difficulty]);
   const id = value => String(value);
   const ids = values => [...new Set(values.map(id))];
   function identity(url) {
@@ -32,7 +34,7 @@
   }
   function update(uc, change, clearProblem = true) {
     const value = read(uc);
-    change(value);
+    if (change(value) === false) return false;
     try { root.localStorage.setItem(PREFIX + uc, JSON.stringify(value)); }
     catch (error) { fail('Não foi possível guardar o progresso neste navegador. Esta alteração não foi guardada.'); return false; }
     if (clearProblem) problem = '';
@@ -44,6 +46,7 @@
   }
   function catalog(uc, kind, difficulty, values) {
     const next = ids(values);
+    loadedCatalogs.set(catalogKey(uc, kind, difficulty), next);
     const current = part(read(uc), kind, difficulty);
     if (current && JSON.stringify(current.catalog) === JSON.stringify(next)) return true;
     return update(uc, value => {
@@ -55,14 +58,22 @@
   }
   function mark(uc, kind, difficulty, question, done = true) {
     return update(uc, value => {
-      const entry = part(value, kind, difficulty);
-      if (!entry || !entry.catalog.includes(id(question))) return;
+      const previous = part(value, kind, difficulty);
+      const catalog = loadedCatalogs.get(catalogKey(uc, kind, difficulty)) || previous?.catalog;
+      if (!catalog?.includes(id(question))) {
+        fail('Não foi possível guardar esta marcação: o tema ou pergunta não pertence ao conteúdo carregado.');
+        return false;
+      }
+      const entry = {catalog, done: previous ? previous.done : []};
+      if (kind === 'summary') value.summary = entry;
+      else value.training[difficulty] = entry;
       entry.done = done ? ids([...entry.done, question]) : entry.done.filter(item => item !== id(question));
     });
   }
   function stats(uc, kind, difficulty, subset) {
     const entry = part(read(uc), kind, difficulty);
-    const catalog = entry ? entry.catalog.filter(item => !subset || ids(subset).includes(item)) : [];
+    const currentCatalog = loadedCatalogs.get(catalogKey(uc, kind, difficulty)) || entry?.catalog || [];
+    const catalog = currentCatalog.filter(item => !subset || ids(subset).includes(item));
     const done = entry ? catalog.filter(item => entry.done.includes(item)) : [];
     return {total: catalog.length, count: done.length, done, pending: catalog.filter(item => !done.includes(item))};
   }
