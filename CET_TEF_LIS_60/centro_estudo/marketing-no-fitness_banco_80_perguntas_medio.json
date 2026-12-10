@@ -1,0 +1,2842 @@
+{
+  "uc": "Marketing no Fitness",
+  "version": "2026-12-07",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "id": "MKTM001",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: um PT publica diariamente, mas não consegue cumprir o acompanhamento anunciado. Que dimensão do marketing precisa de rever?",
+      "options": [
+        "Entrega de valor e coerência do serviço",
+        "Frequência de publicação, mantendo a entrega",
+        "Horário das publicações, mantendo a promessa",
+        "Quantidade de anúncios, mantendo a oferta"
+      ],
+      "answer": 0,
+      "explanation": "A entrega integra marketing. Publicar melhor é uma tática possível, mas não resolve o incumprimento descrito.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C001",
+        "MKT-C002",
+        "MKT-C020"
+      ]
+    },
+    {
+      "id": "MKTM002",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Uma equipa decide servir principiantes com pouco tempo, distinguindo-se pelo acompanhamento, e medir retenção. Como classificar esta decisão?",
+      "options": [
+        "Segmentação apenas, sem escolha de público",
+        "Campanha, por definir uma proposta",
+        "Tática, por mencionar uma métrica",
+        "Estratégia, por definir público, diferença e medição"
+      ],
+      "answer": 3,
+      "explanation": "Há escolhas articuladas sobre para quem, porquê nós e como medir. Segmentar apenas identificaria grupos sem escolher esta direção.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C003"
+      ]
+    },
+    {
+      "id": "MKTM003",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: depois de escolher trabalhadores por turnos como foco, um clube cria um anúncio sobre horários flexíveis. Que parte é tática?",
+      "options": [
+        "Escolher trabalhadores por turnos como foco",
+        "Produzir o anúncio sobre horários flexíveis",
+        "Definir conveniência como diferenciação",
+        "Decidir servir necessidades de horários variáveis"
+      ],
+      "answer": 1,
+      "explanation": "O anúncio executa a direção definida. Escolher o grupo é público-alvo, embora influencie o conteúdo do anúncio.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C004"
+      ]
+    },
+    {
+      "id": "MKTM004",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Um estudo distingue iniciantes, praticantes experientes e pessoas que regressam ao treino, antes de escolher um grupo. Que passo do STP exemplifica?",
+      "options": [
+        "Seleção do público-alvo",
+        "Segmentação",
+        "Posicionamento",
+        "Definição do CTA"
+      ],
+      "answer": 1,
+      "explanation": "São identificados grupos do mercado. Ainda não há seleção de um deles, que seria o passo seguinte.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C005"
+      ]
+    },
+    {
+      "id": "MKTM005",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Um estúdio analisa três grupos e decide concentrar a oferta em adultos que regressam ao exercício. Que decisão tomou?",
+      "options": [
+        "Escolheu o público-alvo",
+        "Escolheu o formato editorial",
+        "Calculou o valor de cada cliente",
+        "Concluiu apenas a segmentação"
+      ],
+      "answer": 0,
+      "explanation": "Selecionar um grupo como foco é escolher o público-alvo; a segmentação anterior tornou os grupos visíveis.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C006"
+      ]
+    },
+    {
+      "id": "MKTM006",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: para o mesmo público, um PT quer ser reconhecido pelo acompanhamento próximo em vez do menor preço. O que está a definir?",
+      "options": [
+        "Taxa de conversão",
+        "Cadência editorial",
+        "Custo de aquisição",
+        "Posicionamento"
+      ],
+      "answer": 3,
+      "explanation": "Define uma diferença relevante pela qual pretende ser escolhido. A cadência pode comunicá-la, mas não a define.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C007"
+      ]
+    },
+    {
+      "id": "MKTM007",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Qual proposta de estudo articula promessa e prova?",
+      "options": [
+        "Acompanhamento regular, demonstrado pelo maior alcance",
+        "O melhor serviço, demonstrado por publicar mais vezes",
+        "Resultados rápidos, demonstrados por repetir a promessa",
+        "Acompanhamento regular, demonstrado por um exemplo de check-in"
+      ],
+      "answer": 3,
+      "explanation": "O check-in mostra como o acompanhamento é entregue. Alcance mede exposição e não prova, por si, a entrega prometida.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C009"
+      ]
+    },
+    {
+      "id": "MKTM008",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Um clube promete serviço individual contínuo, mas opera apenas com acesso self-service. Que relação precisa de corrigir?",
+      "options": [
+        "Posicionamento e quantidade de seguidores",
+        "Segmentação e hora do primeiro email",
+        "Promessa e capacidade de entrega",
+        "Público-alvo e tamanho do logótipo"
+      ],
+      "answer": 2,
+      "explanation": "A promessa deve corresponder ao sistema. Mais seguidores podem ampliar a exposição, mas não criam o acompanhamento prometido.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C010"
+      ]
+    },
+    {
+      "id": "MKTM009",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: “publicar três vídeos amanhã” responde sobretudo a que pergunta?",
+      "options": [
+        "Para quem existe o negócio?",
+        "Por que razão escolher a marca?",
+        "Que ação executar?",
+        "Que posição ocupar no mercado?"
+      ],
+      "answer": 2,
+      "explanation": "É uma ação operacional. Pode servir o posicionamento, mas não o estabelece sem outras escolhas.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C004"
+      ]
+    },
+    {
+      "id": "MKTM010",
+      "topic": "1. Conceitos base, STP e proposta de valor",
+      "type": "multiple_choice",
+      "question": "Uma marca muda semanalmente de público e oferta em função dos formatos populares. O que falta para orientar as táticas?",
+      "options": [
+        "Escolhas coerentes de público, valor e medição",
+        "Apenas uma newsletter mais longa",
+        "Apenas maior velocidade de produção",
+        "Apenas um novo canal de descoberta"
+      ],
+      "answer": 0,
+      "explanation": "A estratégia dá coerência às ações. Um novo canal pode executar uma direção, mas não substitui a sua definição.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11",
+      "saberes": [
+        "MKT-C003",
+        "MKT-C008"
+      ]
+    },
+    {
+      "id": "MKTM011",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Um clube quer competir por preço e conveniência com muitos clientes. Que exigência do modelo low-cost deve considerar?",
+      "options": [
+        "Exclusividade como única razão de escolha",
+        "Acompanhamento individual permanente para todos",
+        "Baixa escala como principal motor económico",
+        "Eficiência operacional para sustentar o volume"
+      ],
+      "answer": 3,
+      "explanation": "O low-cost articula preço, conveniência e volume. Acompanhamento intensivo pode ter valor, mas precisa de estrutura económica própria.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C011"
+      ]
+    },
+    {
+      "id": "MKTM012",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: um estúdio diferencia-se pela experiência próxima e comunidade, em vez de maximizar volume. Que modelo é mais próximo?",
+      "options": [
+        "PT premium exclusivamente individual",
+        "Boutique",
+        "Campanha transacional",
+        "Low-cost de volume"
+      ],
+      "answer": 1,
+      "explanation": "A experiência e comunidade caracterizam a boutique. PT premium também pode ser próximo, mas aqui não há serviço exclusivamente individual.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C012"
+      ]
+    },
+    {
+      "id": "MKTM013",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Um PT vende acompanhamento individual de elevado valor percebido e reconhece ter poucas vagas. Que combinação é coerente?",
+      "options": [
+        "Volume sem limite de capacidade",
+        "Preço baixo e escala ilimitada",
+        "Comunidade como substituto de toda a entrega",
+        "Ticket elevado e baixa escala"
+      ],
+      "answer": 3,
+      "explanation": "O modelo PT premium combina valor percebido e accountability com baixa escala. Preço baixo não resolve a limitação de horas.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C013"
+      ]
+    },
+    {
+      "id": "MKTM014",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Um serviço online quer crescer mantendo clientes. Que elemento merece integrar na entrega?",
+      "options": [
+        "Aquisição sem observar permanência",
+        "Ausência de processos para personalizar tudo",
+        "Publicações como substituto do suporte",
+        "Suporte sistematizado e comunidade"
+      ],
+      "answer": 3,
+      "explanation": "O online articula sistema, suporte remoto e retenção. Aquisição contribui para crescer, mas não substitui a continuidade da entrega.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C014"
+      ]
+    },
+    {
+      "id": "MKTM015",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Exemplo criado: 7200 € de receita mensal do serviço e 120 utilizadores no mesmo âmbito. Qual é a receita média mensal por utilizador?",
+      "options": [
+        "120 €",
+        "7200 €",
+        "600 €",
+        "60 €"
+      ],
+      "answer": 3,
+      "explanation": "7200 ÷ 120 = 60 €/utilizador/mês. 7200 € é o total e não a média.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C017"
+      ]
+    },
+    {
+      "id": "MKTM016",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Exemplo criado: dois clubes apresentam ARPU de 50 €, um mensal e outro trimestral. Podem ser comparados diretamente?",
+      "options": [
+        "Sim; ARPU já elimina a necessidade de período",
+        "Não; é preciso alinhar o período",
+        "Sim; o mesmo valor significa receita equivalente",
+        "Não; ARPU só permite comparar preços de entrada"
+      ],
+      "answer": 1,
+      "explanation": "O período altera a interpretação. A coincidência do número não torna 50 €/mês equivalente a 50 €/trimestre.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C016"
+      ]
+    },
+    {
+      "id": "MKTM017",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Uma boutique tem ARPU superior ao de um low-cost. Que conclusão é sustentada por esse dado isolado?",
+      "options": [
+        "Tem necessariamente maior lucro por utilizador",
+        "Tem necessariamente menor custo de aquisição",
+        "Tem necessariamente menor abandono",
+        "Recebe mais receita média por utilizador no âmbito medido"
+      ],
+      "answer": 3,
+      "explanation": "ARPU mede receita média. Pode acompanhar diferenciação, mas lucro também depende dos custos.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C018"
+      ]
+    },
+    {
+      "id": "MKTM018",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: um serviço aumenta o preço e perde clientes que valorizavam conveniência económica. O que deve analisar?",
+      "options": [
+        "Apenas a estética do anúncio do aumento",
+        "Coerência entre preço, valor percebido e retenção",
+        "Apenas o novo ARPU dos que ficaram",
+        "Apenas o número de emails enviados"
+      ],
+      "answer": 1,
+      "explanation": "O efeito estratégico envolve oferta e permanência. ARPU dos restantes é relevante, mas não descreve sozinho o impacto.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C018"
+      ]
+    },
+    {
+      "id": "MKTM019",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Uma equipa quer reter clientes, mas investe apenas em captação. Que mecanismos da Aula 2 está a deixar por desenvolver?",
+      "options": [
+        "Anúncios, leads e novos contactos",
+        "Preço, logótipo e formato",
+        "Descoberta, alcance e visualizações",
+        "Rotina, progressão e comunidade"
+      ],
+      "answer": 3,
+      "explanation": "A retenção depende de continuidade da experiência. Alcance pode captar atenção, mas não cria necessariamente rotina.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C019"
+      ]
+    },
+    {
+      "id": "MKTM020",
+      "topic": "2. Modelos de negócio e ARPU",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: a procura aumenta, mas o serviço deixa de responder aos clientes atuais. Que decisão respeita a análise do sistema?",
+      "options": [
+        "Aumentar anúncios para compensar o atraso",
+        "Rever capacidade e processos antes de ampliar a procura",
+        "Medir apenas novas inscrições",
+        "Reduzir o acompanhamento sem rever a promessa"
+      ],
+      "answer": 1,
+      "explanation": "Marketing amplifica o sistema. Mais inscrições podem agravar a falha de capacidade, mesmo parecendo um resultado comercial positivo.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–11",
+      "saberes": [
+        "MKT-C020"
+      ]
+    },
+    {
+      "id": "MKTM021",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "Exemplo criado: numa ação, 900 € de custos de aquisição considerados geram 30 novos clientes atribuídos. Pelo cálculo definido, qual é o CAC?",
+      "options": [
+        "300 € por cliente",
+        "30 € por cliente",
+        "900 € por cliente",
+        "3 € por cliente"
+      ],
+      "answer": 1,
+      "explanation": "900 ÷ 30 = 30 €. Dividir por leads responderia a outra pergunta, pois o enunciado define clientes adquiridos.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C022"
+      ]
+    },
+    {
+      "id": "MKTM022",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "Uma campanha gera 100 contactos e 10 adesões. Que denominador corresponde ao CAC, se o custo da campanha for o custo considerado?",
+      "options": [
+        "As 110 interações somadas",
+        "Os 100 contactos recolhidos",
+        "Os seguidores existentes",
+        "As 10 adesões atribuídas"
+      ],
+      "answer": 3,
+      "explanation": "CAC refere aquisição de cliente. Os 100 contactos seriam o denominador de um custo por lead, não deste CAC.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C021"
+      ]
+    },
+    {
+      "id": "MKTM023",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "No exemplo dos slides, 49 €/mês durante quatro meses produz 196 €. O que ainda falta para concluir que são 196 € de lucro?",
+      "options": [
+        "Conhecer apenas o número de seguidores",
+        "Trocar a unidade de euros por percentagem",
+        "Conhecer custos e margens relevantes",
+        "Multiplicar de novo pelos quatro meses"
+      ],
+      "answer": 2,
+      "explanation": "A conta simplificada não detalha custos. A retenção já foi usada na multiplicação e repeti-la não demonstra lucro.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C023",
+        "MKT-C024"
+      ]
+    },
+    {
+      "id": "MKTM024",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "Exemplo criado, com a mesma simplificação dos slides: ARPU de 40 €/mês e retenção média de seis meses. Que estimativa resulta?",
+      "options": [
+        "240 € ao longo da relação média",
+        "6,67 € ao longo da relação média",
+        "46 € ao longo da relação média",
+        "240 € de lucro líquido comprovado"
+      ],
+      "answer": 0,
+      "explanation": "40 × 6 = 240 €. O valor calculado não demonstra lucro líquido, porque não foram fornecidos custos.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C023",
+        "MKT-C024"
+      ]
+    },
+    {
+      "id": "MKTM025",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "O caso da aula regista churn de 22% aos 60 dias. A que população se refere?",
+      "options": [
+        "Aos novos inscritos do caso",
+        "Às visitas que não aderiram",
+        "A todos os leads que não marcaram",
+        "A todos os clientes em cada mês"
+      ],
+      "answer": 0,
+      "explanation": "A fonte especifica novos inscritos e 60 dias. Aplicar a taxa mensalmente a toda a base muda população e período.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C025"
+      ]
+    },
+    {
+      "id": "MKTM026",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "Exemplo criado: numa coorte inicial de 80 inscritos, 12 abandonam até ao dia 60. Que proporção abandonou nessa janela?",
+      "options": [
+        "12%",
+        "6,7%",
+        "15%",
+        "85%"
+      ],
+      "answer": 2,
+      "explanation": "12 ÷ 80 × 100 = 15%. Os 85% correspondem aos que não abandonaram nessa coorte.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C026"
+      ]
+    },
+    {
+      "id": "MKTM027",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "Exemplo criado: recuperar um CAC de 120 € usando 30 € mensais de contribuição disponível, constante e integralmente destinada à recuperação. Qual é o payback?",
+      "options": [
+        "Quatro meses",
+        "Centovinte meses",
+        "Trinta meses",
+        "Quatro euros"
+      ],
+      "answer": 0,
+      "explanation": "120 ÷ 30 = 4 meses. A contribuição mensal é uma premissa do exercício, não uma fórmula adicional transcrita dos slides.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C028"
+      ]
+    },
+    {
+      "id": "MKTM028",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "Um colega usa a mensalidade como contribuição disponível para recuperar CAC, sem conhecer custos. Que ressalva é necessária?",
+      "options": [
+        "O CAC deixa de existir depois da inscrição",
+        "Receita mensal pode não estar integralmente disponível após custos",
+        "Receita mensal é sempre igual ao lucro",
+        "Payback não depende de recuperação de custos"
+      ],
+      "answer": 1,
+      "explanation": "A mensalidade é receita. Pode ajudar a estimar, mas não equivale automaticamente à contribuição após custos.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C027",
+        "MKT-C028"
+      ]
+    },
+    {
+      "id": "MKTM029",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "Duas ações têm o mesmo CAC, mas os clientes de uma permanecem menos tempo. Que análise se torna relevante?",
+      "options": [
+        "Ler CAC em conjunto com LTV e retenção",
+        "Comparar apenas o alcance dos anúncios",
+        "Assumir o mesmo payback nas duas",
+        "Escolher apenas pela igualdade do CAC"
+      ],
+      "answer": 0,
+      "explanation": "O valor da relação depende da permanência e entrega. Igual CAC não demonstra igual sustentabilidade.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C029",
+        "MKT-C030"
+      ]
+    },
+    {
+      "id": "MKTM030",
+      "topic": "3. CAC, LTV, churn e payback",
+      "type": "multiple_choice",
+      "question": "No caso da aula, Google tem melhor conversão lead→adesão que Instagram. É possível concluir que tem menor CAC?",
+      "options": [
+        "Sim, conversão e CAC são a mesma métrica",
+        "Não, porque conversão nunca informa decisões",
+        "Não, faltam custos de aquisição atribuídos",
+        "Sim, ambos usam contactos como denominador"
+      ],
+      "answer": 2,
+      "explanation": "Conversão informa o funil, mas sem despesas atribuídas não se calcula CAC por canal.",
+      "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27",
+      "saberes": [
+        "MKT-C021",
+        "MKT-C049"
+      ]
+    },
+    {
+      "id": "MKTM031",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Num exercício SWOT, a equipa identifica resposta lenta da receção e crescimento da procura local. Como separar os elementos?",
+      "options": [
+        "Fragilidade interna e oportunidade externa",
+        "Ameaça externa e força interna",
+        "Duas oportunidades externas",
+        "Duas fragilidades internas"
+      ],
+      "answer": 0,
+      "explanation": "O processo de resposta pertence à organização; a procura pertence ao contexto. Ser negativo não torna automaticamente um fator externo.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C031",
+        "MKT-C032",
+        "MKT-C033"
+      ]
+    },
+    {
+      "id": "MKTM032",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: dois ginásios disputam a mesma inscrição presencial na mesma zona. Que relação é mais direta?",
+      "options": [
+        "Apenas parceria",
+        "Concorrência direta",
+        "Opção zero",
+        "Métrica de retenção"
+      ],
+      "answer": 1,
+      "explanation": "Ambos oferecem uma alternativa semelhante para a escolha do cliente. Opção zero seria não avançar com uma solução.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C034"
+      ]
+    },
+    {
+      "id": "MKTM033",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Uma pessoa troca a inscrição num clube por treino autónomo com outra solução. Como analisar essa alternativa?",
+      "options": [
+        "Como possível substituto para a necessidade procurada",
+        "Como concorrente direto em qualquer circunstância",
+        "Como ausência de concorrência, por ser diferente",
+        "Como opção zero, por envolver outra marca"
+      ],
+      "answer": 0,
+      "explanation": "Um substituto satisfaz a necessidade por outra via. Não é opção zero quando a pessoa adota uma solução alternativa.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C035"
+      ]
+    },
+    {
+      "id": "MKTM034",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: o cliente adia qualquer solução e mantém a rotina sem exercício planeado. Qual alternativa da análise concorrencial representa?",
+      "options": [
+        "Concorrente direto",
+        "Novo posicionamento do clube",
+        "Opção zero",
+        "Parceiro de distribuição"
+      ],
+      "answer": 2,
+      "explanation": "A opção zero inclui não mudar ou adiar. Um concorrente direto implicaria escolher outro prestador semelhante.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C036"
+      ]
+    },
+    {
+      "id": "MKTM035",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Uma equipa escreve “precisamos de melhorar o Instagram”. O que falta para um problem statement útil?",
+      "options": [
+        "Apenas o nome de mais uma plataforma",
+        "Métrica observada, etapa e impacto no negócio",
+        "Apenas um formato de vídeo",
+        "Apenas uma cor de campanha"
+      ],
+      "answer": 1,
+      "explanation": "A frase sugere uma ação sem demonstrar o problema. Escolher um formato não localiza uma discrepância observável.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C038"
+      ]
+    },
+    {
+      "id": "MKTM036",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "No caso da aula, muitos contactos não passam a marcação. Que etapa deve ser localizada no diagnóstico?",
+      "options": [
+        "Adesão→retenção",
+        "Lead→marcação",
+        "Descoberta→alcance",
+        "Show→adesão"
+      ],
+      "answer": 1,
+      "explanation": "A perda descrita ocorre entre contacto e marcação. A etapa seguinte, marcação→show, só começa depois de marcar.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C038",
+        "MKT-C047"
+      ]
+    },
+    {
+      "id": "MKTM037",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Qual formulação constitui uma hipótese testável num exemplo criado?",
+      "options": [
+        "A marca precisa de ficar melhor",
+        "Os nossos clientes nunca valorizam o serviço",
+        "Um lembrete pode aumentar a presença, medida pelo show rate",
+        "O Instagram é a causa de todos os cancelamentos"
+      ],
+      "answer": 2,
+      "explanation": "A hipótese liga uma mudança a um resultado observável. Atribuir toda a causa a uma plataforma ultrapassa a evidência.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C039"
+      ]
+    },
+    {
+      "id": "MKTM038",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Os dados mostram baixa presença nas visitas. Que interpretação respeita a aula?",
+      "options": [
+        "Dispensam qualquer hipótese de teste",
+        "Localizam uma fricção e justificam investigar causas",
+        "Provam que o preço é demasiado alto",
+        "Provam que a receção comunica mal"
+      ],
+      "answer": 1,
+      "explanation": "A métrica indica onde se perde progressão. Comunicação pode ser hipótese, mas ainda não é causa demonstrada.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C050"
+      ]
+    },
+    {
+      "id": "MKTM039",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: um concorrente não esclarece o processo inicial, e o clube consegue fazê-lo com uma visita guiada. Que condição torna isto oportunidade?",
+      "options": [
+        "Ter uma ideia nova sem ligação ao problema",
+        "Resolver uma fricção com vantagem entregável e KPI",
+        "Prometer acompanhamento que a equipa não presta",
+        "Imitar todos os formatos desse concorrente"
+      ],
+      "answer": 1,
+      "explanation": "A oportunidade articula lacuna, problema, capacidade e medição. A novidade isolada não basta.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C040"
+      ]
+    },
+    {
+      "id": "MKTM040",
+      "topic": "4. Diagnóstico, concorrência e hipóteses",
+      "type": "multiple_choice",
+      "question": "Uma equipa propõe melhorar show rate, mas a ação pode aumentar o custo por adesão. Que desenho segue o exemplo da aula?",
+      "options": [
+        "Medir apenas o número de lembretes",
+        "Medir presença e acompanhar o custo como condição",
+        "Declarar sucesso antes de observar resultados",
+        "Usar seguidores como prova de sustentabilidade"
+      ],
+      "answer": 1,
+      "explanation": "A hipótese da fonte inclui não aumentar custo por adesão. Medir apenas a execução não testa o resultado pretendido.",
+      "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 8–10, 15–27",
+      "saberes": [
+        "MKT-C039",
+        "MKT-C079"
+      ]
+    },
+    {
+      "id": "MKTM041",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "Uma pessoa descobre um clube, consulta conteúdos, adere e continua a treinar. Qual sequência organiza esta progressão?",
+      "options": [
+        "Converter→atrair→envolver→reter",
+        "Atrair→reter→converter→envolver",
+        "Atrair→envolver→converter→reter",
+        "Envolver→converter→reter→atrair"
+      ],
+      "answer": 2,
+      "explanation": "É a ordem do funil apresentado. Reter não precede a adesão nesta progressão.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C041",
+        "MKT-C042"
+      ]
+    },
+    {
+      "id": "MKTM042",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: um mapa regista receio antes da visita e dificuldade em encontrar a entrada. Que modelo está a aprofundar?",
+      "options": [
+        "Customer journey",
+        "Distribuição de custos",
+        "Calendário editorial apenas",
+        "ARPU"
+      ],
+      "answer": 0,
+      "explanation": "Emoções e fricções nos pontos de contacto pertencem à jornada. Um calendário pode planear mensagens, mas não descreve sozinho essa experiência.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C044"
+      ]
+    },
+    {
+      "id": "MKTM043",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "Qual elemento pertence à arquitetura de conversão?",
+      "options": [
+        "Apenas a lista de segmentos possíveis",
+        "Landing page com CTA ligada ao agendamento",
+        "Apenas o total de clientes ativos",
+        "Apenas a definição de lucro"
+      ],
+      "answer": 1,
+      "explanation": "A arquitetura liga páginas, mensagens e próximos passos. Identificar segmentos orienta a estratégia, mas não constitui esse sistema de execução.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C043"
+      ]
+    },
+    {
+      "id": "MKTM044",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "No caso da aula, 70 marcações surgem de 180 leads. Que taxa resulta, arredondada a uma casa decimal?",
+      "options": [
+        "25,0% de lead→marcação",
+        "38,9% de lead→marcação",
+        "13,9% de lead→marcação",
+        "64,3% de lead→marcação"
+      ],
+      "answer": 1,
+      "explanation": "70 ÷ 180 × 100 = 38,9%. 64,3% usa 45 presenças e 70 marcações, medindo outra etapa.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C047"
+      ]
+    },
+    {
+      "id": "MKTM045",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "No mesmo caso, 45 presenças resultam de 70 marcações. Qual é o show rate, a uma casa decimal?",
+      "options": [
+        "25,0%",
+        "38,9%",
+        "64,3%",
+        "55,6%"
+      ],
+      "answer": 2,
+      "explanation": "45 ÷ 70 × 100 = 64,3%. 55,6% refere adesões por presença.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C048"
+      ]
+    },
+    {
+      "id": "MKTM046",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "Com 25 adesões em 45 presenças no caso, qual é a conversão show→adesão, a uma casa decimal?",
+      "options": [
+        "64,3%",
+        "13,9%",
+        "35,7%",
+        "55,6%"
+      ],
+      "answer": 3,
+      "explanation": "25 ÷ 45 × 100 = 55,6%. Dividir 25 por 180 mediria a conversão global a partir dos leads.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C046"
+      ]
+    },
+    {
+      "id": "MKTM047",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "No caso da aula, qual é a conversão global de 180 leads em 25 adesões, a uma casa decimal?",
+      "options": [
+        "55,6%",
+        "25,0%",
+        "13,9%",
+        "38,9%"
+      ],
+      "answer": 2,
+      "explanation": "25 ÷ 180 × 100 = 13,9%. 55,6% tem como base apenas quem compareceu.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C046"
+      ]
+    },
+    {
+      "id": "MKTM048",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "Um clube perde pessoas entre marcação e presença. Qual microconversão deve procurar melhorar primeiro?",
+      "options": [
+        "Show→inscrição",
+        "Inscrição→renovação",
+        "Descoberta→lead",
+        "Marcação→show"
+      ],
+      "answer": 3,
+      "explanation": "A fricção descrita ocorre antes da visita. Melhorar fecho pode ser útil, mas não resolve diretamente a falta de comparência.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C046",
+        "MKT-C048"
+      ]
+    },
+    {
+      "id": "MKTM049",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "Uma campanha diz “marca em dois minutos”, mas o formulário exige várias etapas pouco claras. Onde está a incoerência?",
+      "options": [
+        "Entre conteúdo gerado por marca e por equipa",
+        "Entre segmentação e taxa de churn",
+        "Entre ARPU e receita total",
+        "Entre promessa de comunicação e experiência de conversão"
+      ],
+      "answer": 3,
+      "explanation": "A jornada real contradiz a mensagem. A contagem de etapas não informa, por si, ARPU ou churn.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C043",
+        "MKT-C045"
+      ]
+    },
+    {
+      "id": "MKTM050",
+      "topic": "5. Funil, jornada e microconversões",
+      "type": "multiple_choice",
+      "question": "Por que guardar versões antigas do mapa de jornada, segundo a aula?",
+      "options": [
+        "Para compreender decisões com os dados disponíveis na altura",
+        "Para evitar recolher novos dados",
+        "Para garantir que o primeiro mapa nunca muda",
+        "Para avaliar decisões apenas pelo resultado final"
+      ],
+      "answer": 0,
+      "explanation": "O histórico permite contextualizar decisões. Congelar o mapa impediria a atualização defendida no material.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–10, 16–19, 32; Aula 2, p. 12",
+      "saberes": [
+        "MKT-C044"
+      ]
+    },
+    {
+      "id": "MKTM051",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: um novo subscritor recebe uma apresentação e indicação do primeiro passo. Que tipo de email corresponde melhor?",
+      "options": [
+        "Transacional de recuperação de palavra-passe",
+        "Promoção sazonal",
+        "Reativação",
+        "Boas-vindas"
+      ],
+      "answer": 3,
+      "explanation": "A mensagem inicia a relação. Um email transacional responde a uma ação específica como recuperar a palavra-passe.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C053"
+      ]
+    },
+    {
+      "id": "MKTM052",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Uma sequência explica o serviço e responde gradualmente a dúvidas de potenciais clientes. Qual objetivo predomina?",
+      "options": [
+        "Nutrir a relação",
+        "Substituir o acompanhamento contratado",
+        "Reativar apenas ex-clientes",
+        "Confirmar um pagamento"
+      ],
+      "answer": 0,
+      "explanation": "A nutrição fornece informação relevante e desenvolve relação. Confirmar pagamento seria transacional.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C054"
+      ]
+    },
+    {
+      "id": "MKTM053",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Um email apresenta um novo serviço, sem reduzir preço. Segundo a aula, pode ser promocional?",
+      "options": [
+        "Não; exige sempre desconto",
+        "Sim; promoção também significa divulgar a oferta",
+        "Não; toda a divulgação é transacional",
+        "Sim; mas apenas se confirmar uma compra"
+      ],
+      "answer": 1,
+      "explanation": "A aula distingue divulgar de conceder desconto. Um email de apresentação não se torna transacional só por falar de serviço.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C055"
+      ]
+    },
+    {
+      "id": "MKTM054",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: após meses sem participação, um cliente recebe um convite para retomar contacto. Que objetivo corresponde melhor?",
+      "options": [
+        "Reativação",
+        "Segmentação do mercado inteiro",
+        "Descoberta de pessoas que nunca conheceram a marca",
+        "Confirmação automática de pagamento"
+      ],
+      "answer": 0,
+      "explanation": "A reativação procura recuperar relação ou atividade. Aquisição procura novas pessoas, que não é a situação descrita.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C056"
+      ]
+    },
+    {
+      "id": "MKTM055",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Uma pessoa pede reposição da palavra-passe e recebe o respetivo email. Que tipo é?",
+      "options": [
+        "Transacional",
+        "Campanha de notoriedade",
+        "Newsletter de nutrição",
+        "Email de reativação comercial"
+      ],
+      "answer": 0,
+      "explanation": "É esperado após uma ação concreta. Embora exista contacto com a marca, isso não o torna uma campanha comercial.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C057"
+      ]
+    },
+    {
+      "id": "MKTM056",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Um email procura obter marcações de uma visita. Qual CTA é mais coerente?",
+      "options": [
+        "Pedir esclarecimentos sobre os horários",
+        "Conhecer o processo da primeira visita",
+        "Subscrever dicas para preparar o regresso ao treino",
+        "Marcar a visita"
+      ],
+      "answer": 3,
+      "explanation": "Marcar a visita concretiza diretamente o objetivo definido. Conhecer o processo da primeira visita é o concorrente mais próximo: reduz dúvidas e pode preparar a decisão, mas ainda não constitui uma marcação.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C059"
+      ]
+    },
+    {
+      "id": "MKTM057",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Qual métrica avalia mais diretamente um email cujo objetivo é gerar marcações?",
+      "options": [
+        "Pedidos de informação recebidos após o envio",
+        "Taxa de abertura do email",
+        "Marcações atribuídas ao email",
+        "Cliques no botão de agendamento"
+      ],
+      "answer": 2,
+      "explanation": "Marcações atribuídas ao email medem o resultado pretendido. Os cliques no agendamento são o indicador intermédio mais próximo, mas uma pessoa pode clicar e abandonar antes de concluir a marcação; aberturas e pedidos de informação também não demonstram esse resultado.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C060"
+      ]
+    },
+    {
+      "id": "MKTM058",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Uma sequência dá informação útil, depois oferece agendamento e acompanha a decisão. O que a distingue de envios soltos?",
+      "options": [
+        "Repetição do convite à visita em cada contacto",
+        "Intervalos regulares entre mensagens sobre a oferta",
+        "Alternância de formatos para manter variedade",
+        "Intenção e progressão entre próximos passos"
+      ],
+      "answer": 3,
+      "explanation": "A sequência liga informação, convite e acompanhamento numa progressão intencional. Intervalos regulares são o concorrente mais próximo: organizam a cadência, mas podem limitar-se a espaçar mensagens soltas. Variedade e repetição também não estabelecem por si a ligação entre próximos passos.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C058"
+      ]
+    },
+    {
+      "id": "MKTM059",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Uma newsletter partilha novidades da empresa e dos serviços. Como é apresentada na aula?",
+      "options": [
+        "Como email informativo",
+        "Como email exclusivamente de recuperação de acesso",
+        "Como sinónimo de confirmação de compra",
+        "Como mensagem obrigatoriamente sem informação comercial"
+      ],
+      "answer": 0,
+      "explanation": "A newsletter é descrita como informativa. Pode tratar serviços, sem se confundir com resposta transacional a uma compra.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C051",
+        "MKT-C054"
+      ]
+    },
+    {
+      "id": "MKTM060",
+      "topic": "6. Email marketing, sequências e medição",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: um email de retenção é dirigido a quem já frequenta o clube. Qual conteúdo serve melhor essa intenção?",
+      "options": [
+        "Oferta de entrada que ignora a relação existente",
+        "Reposição de palavra-passe sem pedido",
+        "Recurso útil ligado à continuidade da prática",
+        "Mensagem sobre um público sem relação com o serviço"
+      ],
+      "answer": 2,
+      "explanation": "A retenção fortalece a relação atual. Uma oferta de entrada pode ter função comercial, mas não responde tão diretamente à continuidade descrita.",
+      "source": "Lista de Saberes, p. 1; Aula 1, pp. 24–32",
+      "saberes": [
+        "MKT-C052"
+      ]
+    },
+    {
+      "id": "MKTM061",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Uma equipa escolhe quatro temas recorrentes ligados a dúvidas e continuidade dos clientes. Como classificá-los?",
+      "options": [
+        "Pilares de conteúdo",
+        "Quatro canais obrigatórios",
+        "Quatro taxas de conversão",
+        "Quatro públicos necessariamente distintos"
+      ],
+      "answer": 0,
+      "explanation": "Os pilares organizam temas da estratégia. Um tema pode aparecer em vários canais, pelo que não equivale a canal.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C061"
+      ]
+    },
+    {
+      "id": "MKTM062",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Qual escolha respeita a orientação da Lista para pilares?",
+      "options": [
+        "Escolher pilares apenas pelo formato popular",
+        "Selecionar 3–5 alinhados com aquisição e retenção",
+        "Eliminar temas relacionados com clientes atuais",
+        "Criar um pilar novo para cada publicação"
+      ],
+      "answer": 1,
+      "explanation": "A Lista pede 3–5 pilares com alinhamento. Variar formatos pode ser útil, mas não substitui a organização temática.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C061",
+        "MKT-C062"
+      ]
+    },
+    {
+      "id": "MKTM063",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: um vídeo mostra passo a passo como agendar uma avaliação. Que abordagem predomina?",
+      "options": [
+        "Lateral",
+        "Earned media",
+        "Reativação",
+        "Literal"
+      ],
+      "answer": 3,
+      "explanation": "Explica diretamente um processo. Pode ser interessante sem usar o reenquadramento ou metáfora da abordagem lateral.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C063"
+      ]
+    },
+    {
+      "id": "MKTM064",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Uma história compara começar a treinar com aprender uma nova rota para falar da resistência inicial. Que abordagem usa?",
+      "options": [
+        "Literal exclusivamente técnica",
+        "Lateral",
+        "Cálculo de ARPU",
+        "Transacional automática"
+      ],
+      "answer": 1,
+      "explanation": "A analogia muda o enquadramento do tema. A abordagem literal explicaria o processo de forma direta.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C064"
+      ]
+    },
+    {
+      "id": "MKTM065",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Um conteúdo foi criado para pessoas descobrirem uma marca que ainda não conhecem. Que função do canal deve orientar a escolha?",
+      "options": [
+        "Descoberta",
+        "Recuperação de CAC",
+        "Confirmação de compra",
+        "Retenção apenas"
+      ],
+      "answer": 0,
+      "explanation": "A função é alcançar novas pessoas. Retenção visa continuidade da relação com clientes, embora um canal possa servir mais de uma função.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C065"
+      ]
+    },
+    {
+      "id": "MKTM066",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Uma sessão de perguntas e respostas demonstra competência e reduz dúvidas. Que função predomina no esquema das aulas?",
+      "options": [
+        "Cancelamento",
+        "Transação automática",
+        "Descoberta obrigatoriamente",
+        "Confiança"
+      ],
+      "answer": 3,
+      "explanation": "Q&A é exemplo de construção de confiança. Pode também alcançar novas pessoas, mas a intenção descrita é demonstrar e esclarecer.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C066"
+      ]
+    },
+    {
+      "id": "MKTM067",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Uma landing page permite marcar e pagar um serviço. Que função principal está a cumprir?",
+      "options": [
+        "Análise interna SWOT",
+        "Retenção exclusivamente",
+        "Segmentação do mercado",
+        "Conversão"
+      ],
+      "answer": 3,
+      "explanation": "A ação permite fechar o próximo passo comercial. Pode integrar a jornada, mas não equivale a uma análise de segmentos.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C067"
+      ]
+    },
+    {
+      "id": "MKTM068",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Um grupo de alunos partilha recursos e check-ins após a inscrição. Que função se destaca?",
+      "options": [
+        "Descoberta de desconhecidos",
+        "Aquisição paga obrigatória",
+        "Retenção",
+        "Comparação de preços"
+      ],
+      "answer": 2,
+      "explanation": "Comunidade e continuidade pós-venda apoiam retenção. Ser digital não significa que o objetivo seja captar desconhecidos.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C068"
+      ]
+    },
+    {
+      "id": "MKTM069",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Qual linha constitui um plano editorial mais utilizável?",
+      "options": [
+        "Tema, formato, cadência, objetivo e KPI",
+        "Apenas uma lista de dias livres",
+        "Apenas o número desejado de seguidores",
+        "Apenas uma lista de plataformas"
+      ],
+      "answer": 0,
+      "explanation": "O plano articula o que publicar, como, quando e para quê. Listar plataformas ajuda distribuição, mas não define objetivos e avaliação.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C069"
+      ]
+    },
+    {
+      "id": "MKTM070",
+      "topic": "7. Pilares, canais e plano editorial",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: uma equipa escolhe o canal só por ser popular. Qual pergunta melhora a decisão?",
+      "options": [
+        "Que função cumpre na jornada deste público?",
+        "Quantos canais podemos abrir esta semana?",
+        "Podemos repetir o mesmo conteúdo sem objetivo?",
+        "Qual canal dispensa oferta e prova?"
+      ],
+      "answer": 0,
+      "explanation": "A fonte organiza canais por função. Ter muitos canais não garante adequação à descoberta, confiança, conversão ou retenção pretendida.",
+      "source": "Lista de Saberes, p. 1; Aula 3, pp. 33–44",
+      "saberes": [
+        "MKT-C070"
+      ]
+    },
+    {
+      "id": "MKTM071",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Uma marca promete acompanhamento próximo. Qual ligação deve verificar antes de divulgar a oferta?",
+      "options": [
+        "Se a promessa pode substituir processos",
+        "Se todos os conteúdos têm o mesmo formato",
+        "Se o alcance é suficiente para dispensar acompanhamento",
+        "Se CRM, email e entrega concretizam essa proximidade"
+      ],
+      "answer": 3,
+      "explanation": "O posicionamento precisa de expressão na relação e entrega. Alcance aumenta exposição, mas não concretiza proximidade.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C071",
+        "MKT-C073"
+      ]
+    },
+    {
+      "id": "MKTM072",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Um plano liga oferta, conteúdos e captação, mas termina na inscrição. Que elo da Lista falta desenvolver?",
+      "options": [
+        "Apenas repetição do CTA inicial",
+        "Apenas nova segmentação demográfica",
+        "Apenas maior variedade de criativos",
+        "Retenção e continuidade da relação"
+      ],
+      "answer": 3,
+      "explanation": "A integração final inclui CRM/email e retenção. Mais criativos não cobrem por si a experiência pós-venda.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C071"
+      ]
+    },
+    {
+      "id": "MKTM073",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Que conjunto acompanha três etapas distintas do funil?",
+      "options": [
+        "Seguidores, gostos e alcance apenas",
+        "Lead→marcação, show rate e churn definido",
+        "Cores, fontes e dimensões dos anúncios",
+        "Número de posts, vídeos e fotografias"
+      ],
+      "answer": 1,
+      "explanation": "O conjunto mede progressão e retenção. As métricas de exposição podem ter utilidade, mas ficam concentradas antes desses resultados.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C072"
+      ]
+    },
+    {
+      "id": "MKTM074",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Uma equipa obtém mais seguidores. Pode concluir que melhorou a receita?",
+      "options": [
+        "Não; precisa de medir a ligação aos resultados comerciais",
+        "Não; seguidores nunca têm utilidade",
+        "Sim; alcance equivale a ARPU",
+        "Sim; seguidores são clientes adquiridos"
+      ],
+      "answer": 0,
+      "explanation": "Seguidores são sinal de exposição ou interesse. Podem contribuir para o funil, mas não demonstram receita isoladamente.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C037"
+      ]
+    },
+    {
+      "id": "MKTM075",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Um cliente publica espontaneamente a sua experiência com o clube. Que tipo de conteúdo é?",
+      "options": [
+        "Email transacional",
+        "EGC",
+        "FGC",
+        "UGC"
+      ],
+      "answer": 3,
+      "explanation": "UGC é criado pelo utilizador. EGC exigiria que o autor estivesse a comunicar enquanto colaborador.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C075"
+      ]
+    },
+    {
+      "id": "MKTM076",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Uma treinadora mostra o trabalho da equipa no seu perfil pessoal. Que rótulo descreve a origem do conteúdo?",
+      "options": [
+        "FGC necessariamente",
+        "EGC",
+        "Paid media necessariamente",
+        "UGC apenas por ser público"
+      ],
+      "answer": 1,
+      "explanation": "EGC identifica conteúdo gerado por colaborador. O perfil pessoal não o torna automaticamente publicidade paga.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C075"
+      ]
+    },
+    {
+      "id": "MKTM077",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "O clube compra distribuição para um anúncio. Como classificar esse meio?",
+      "options": [
+        "Paid media",
+        "Owned media exclusivamente",
+        "Earned media",
+        "UGC necessariamente"
+      ],
+      "answer": 0,
+      "explanation": "Paid corresponde a distribuição paga. Ser produzido pela marca não elimina o facto de a distribuição ter sido comprada.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C076"
+      ]
+    },
+    {
+      "id": "MKTM078",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Uma newsletter da marca integra que categoria de meios?",
+      "options": [
+        "EGC obrigatoriamente",
+        "Paid media obrigatoriamente",
+        "Earned media exclusivamente",
+        "Owned media"
+      ],
+      "answer": 3,
+      "explanation": "É um canal próprio. Exige trabalho e recursos, mas não pressupõe pagar a distribuição como num anúncio.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C076"
+      ]
+    },
+    {
+      "id": "MKTM079",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Um utilizador publica espontaneamente uma avaliação do estúdio no seu perfil. Qual categoria descreve essa exposição?",
+      "options": [
+        "Earned media",
+        "Paid media por definição",
+        "Owned media",
+        "CRM transacional"
+      ],
+      "answer": 0,
+      "explanation": "A avaliação espontânea é conteúdo do utilizador que gera exposição para a marca. Não é owned, porque o estúdio não controla o perfil do autor.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C075",
+        "MKT-C076"
+      ]
+    },
+    {
+      "id": "MKTM080",
+      "topic": "8. Integração: oferta, conteúdos, CRM e retenção",
+      "type": "multiple_choice",
+      "question": "Caso de estudo: vendas sobem com uma campanha, mas as dúvidas e o abandono também aumentam. Qual leitura integra transacional e relacional?",
+      "options": [
+        "Ignorar vendas e medir apenas comentários",
+        "Declarar sucesso apenas pelo aumento de vendas",
+        "Trocar toda a relação por descontos de entrada",
+        "Observar vendas e qualidade da relação ao longo da jornada"
+      ],
+      "answer": 3,
+      "explanation": "A integração pede aquisição e continuidade. Vendas são relevantes, mas não bastam para avaliar experiência e retenção.",
+      "source": "Lista de Saberes, p. 2; Aula 2, pp. 12, 23–30; Aula 4, pp. 3–14, 27",
+      "saberes": [
+        "MKT-C078",
+        "MKT-C080"
+      ]
+    }
+  ],
+  "exams": {
+    "exam1": [
+      "MKTM025",
+      "MKTM075",
+      "MKTM064",
+      "MKTM035",
+      "MKTM013",
+      "MKTM014",
+      "MKTM031",
+      "MKTM002",
+      "MKTM047",
+      "MKTM069",
+      "MKTM052",
+      "MKTM061",
+      "MKTM030",
+      "MKTM032",
+      "MKTM010",
+      "MKTM048",
+      "MKTM007",
+      "MKTM038",
+      "MKTM057",
+      "MKTM070",
+      "MKTM071",
+      "MKTM005",
+      "MKTM079",
+      "MKTM026",
+      "MKTM024",
+      "MKTM056",
+      "MKTM073",
+      "MKTM043",
+      "MKTM055",
+      "MKTM019",
+      "MKTM045",
+      "MKTM067",
+      "MKTM006",
+      "MKTM059",
+      "MKTM042",
+      "MKTM018",
+      "MKTM039",
+      "MKTM028",
+      "MKTM016",
+      "MKTM076"
+    ],
+    "exam2": [
+      "MKTM001",
+      "MKTM009",
+      "MKTM062",
+      "MKTM037",
+      "MKTM044",
+      "MKTM027",
+      "MKTM060",
+      "MKTM058",
+      "MKTM021",
+      "MKTM050",
+      "MKTM078",
+      "MKTM011",
+      "MKTM074",
+      "MKTM063",
+      "MKTM049",
+      "MKTM004",
+      "MKTM041",
+      "MKTM036",
+      "MKTM051",
+      "MKTM072",
+      "MKTM068",
+      "MKTM046",
+      "MKTM022",
+      "MKTM015",
+      "MKTM066",
+      "MKTM034",
+      "MKTM008",
+      "MKTM040",
+      "MKTM003",
+      "MKTM017",
+      "MKTM012",
+      "MKTM053",
+      "MKTM033",
+      "MKTM080",
+      "MKTM020",
+      "MKTM029",
+      "MKTM054",
+      "MKTM023",
+      "MKTM077",
+      "MKTM065"
+    ]
+  },
+  "coverage_audit": {
+    "status": "source_reviewed",
+    "date": "2026-12-07",
+    "sources": [
+      "Aula 1.pdf (33 páginas)",
+      "Aula 2.pdf (30 páginas)",
+      "Aula 3.pdf (47 páginas)",
+      "Aula 4.pdf (28 páginas)",
+      "Lista de Saberes.pdf (2 páginas)"
+    ],
+    "summary": "23 marcadores em oito grupos da Lista, ligados explicitamente ao resumo de oito temas/80 conceitos. Cinco perguntas de cada tema por exame.",
+    "limits": [
+      "Referências temáticas não significam avaliação isolada de cada componente em cada exame.",
+      "Exemplos de cálculo autorais indicam âmbito e pressupostos; não são fórmulas adicionais atribuídas aos slides.",
+      "LTV simplificado de 196 € não demonstra lucro; métricas e proxies não demonstram causalidade.",
+      "Exemplos de ferramentas, plataformas e percentagens históricas não são recomendações atuais ou garantias."
+    ],
+    "items": [
+      {
+        "id": "MKT-C001",
+        "concept": "Marketing",
+        "summary_anchor": "mkt-detail-001",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM001"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C002",
+        "concept": "Criação de valor",
+        "summary_anchor": "mkt-detail-002",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM001"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C003",
+        "concept": "Estratégia",
+        "summary_anchor": "mkt-detail-003",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM002",
+          "MKTM010"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C004",
+        "concept": "Tática",
+        "summary_anchor": "mkt-detail-004",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM003",
+          "MKTM009"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C005",
+        "concept": "Segmentação",
+        "summary_anchor": "mkt-detail-005",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM004"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C006",
+        "concept": "Público-alvo",
+        "summary_anchor": "mkt-detail-006",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM005"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C007",
+        "concept": "Posicionamento",
+        "summary_anchor": "mkt-detail-007",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM006"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C008",
+        "concept": "STP articulado",
+        "summary_anchor": "mkt-detail-008",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM010"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C009",
+        "concept": "Proposta de valor: promessa e prova",
+        "summary_anchor": "mkt-detail-009",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM007"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C010",
+        "concept": "Coerência e trade-offs",
+        "summary_anchor": "mkt-detail-010",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–7, 10–11; Aula 3, pp. 13–16, 33–34",
+        "question_ids": [
+          "MKTM008"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C011",
+        "concept": "Low-cost",
+        "summary_anchor": "mkt-detail-011",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM011"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C012",
+        "concept": "Boutique",
+        "summary_anchor": "mkt-detail-012",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM012"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C013",
+        "concept": "PT premium",
+        "summary_anchor": "mkt-detail-013",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM013"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C014",
+        "concept": "Online coaching",
+        "summary_anchor": "mkt-detail-014",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM014"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C015",
+        "concept": "Comparar modelos",
+        "summary_anchor": "mkt-detail-015",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C016",
+        "concept": "ARPU",
+        "summary_anchor": "mkt-detail-016",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM016"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C017",
+        "concept": "ARPU: exemplo de cálculo",
+        "summary_anchor": "mkt-detail-017",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM015"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C018",
+        "concept": "ARPU e estratégia",
+        "summary_anchor": "mkt-detail-018",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM017",
+          "MKTM018"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C019",
+        "concept": "Rotina, progressão e comunidade",
+        "summary_anchor": "mkt-detail-019",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM019"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C020",
+        "concept": "Sistema antes da amplificação",
+        "summary_anchor": "mkt-detail-020",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 3–4, 9–14",
+        "question_ids": [
+          "MKTM001",
+          "MKTM020"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C021",
+        "concept": "CAC: definição",
+        "summary_anchor": "mkt-detail-021",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM022",
+          "MKTM030"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C022",
+        "concept": "CAC: cálculo com âmbito definido",
+        "summary_anchor": "mkt-detail-022",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM021"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C023",
+        "concept": "LTV: definição e limites",
+        "summary_anchor": "mkt-detail-023",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM023",
+          "MKTM024"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C024",
+        "concept": "LTV: exemplo 49 € × 4 meses",
+        "summary_anchor": "mkt-detail-024",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM023",
+          "MKTM024"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C025",
+        "concept": "Churn: definição",
+        "summary_anchor": "mkt-detail-025",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM025"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C026",
+        "concept": "Churn: cálculo de uma coorte definida",
+        "summary_anchor": "mkt-detail-026",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM026"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C027",
+        "concept": "Payback: definição",
+        "summary_anchor": "mkt-detail-027",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM028"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C028",
+        "concept": "Payback: exemplo condicionado",
+        "summary_anchor": "mkt-detail-028",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM027",
+          "MKTM028"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C029",
+        "concept": "CAC versus LTV",
+        "summary_anchor": "mkt-detail-029",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM029"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C030",
+        "concept": "Interpretar métricas em conjunto",
+        "summary_anchor": "mkt-detail-030",
+        "source": "Lista de Saberes, p. 1; Aula 2, pp. 4, 7, 12, 22–23, 27–30",
+        "question_ids": [
+          "MKTM029"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C031",
+        "concept": "SWOT: fatores internos",
+        "summary_anchor": "mkt-detail-031",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM031"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C032",
+        "concept": "SWOT: fatores externos",
+        "summary_anchor": "mkt-detail-032",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM031"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C033",
+        "concept": "SWOT para decidir",
+        "summary_anchor": "mkt-detail-033",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM031"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C034",
+        "concept": "Concorrentes diretos",
+        "summary_anchor": "mkt-detail-034",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM032"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C035",
+        "concept": "Substitutos",
+        "summary_anchor": "mkt-detail-035",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM033"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C036",
+        "concept": "Opção zero",
+        "summary_anchor": "mkt-detail-036",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM034"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C037",
+        "concept": "Proxies e observação da concorrência",
+        "summary_anchor": "mkt-detail-037",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM074"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C038",
+        "concept": "Problem statement",
+        "summary_anchor": "mkt-detail-038",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM035",
+          "MKTM036"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C039",
+        "concept": "Hipótese testável",
+        "summary_anchor": "mkt-detail-039",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM037",
+          "MKTM040"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C040",
+        "concept": "Oportunidade e prioridade",
+        "summary_anchor": "mkt-detail-040",
+        "source": "Lista de Saberes, p. 1; Aula 1, p. 3; Aula 2, pp. 15–29",
+        "question_ids": [
+          "MKTM039"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C041",
+        "concept": "Funil de marketing",
+        "summary_anchor": "mkt-detail-041",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM041"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C042",
+        "concept": "Atrair, envolver, converter e reter",
+        "summary_anchor": "mkt-detail-042",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM041"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C043",
+        "concept": "Arquitetura de conversão",
+        "summary_anchor": "mkt-detail-043",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM043",
+          "MKTM049"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C044",
+        "concept": "Customer journey",
+        "summary_anchor": "mkt-detail-044",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM042",
+          "MKTM050"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C045",
+        "concept": "Consistência entre pontos de contacto",
+        "summary_anchor": "mkt-detail-045",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM049"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C046",
+        "concept": "Microconversões",
+        "summary_anchor": "mkt-detail-046",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM046",
+          "MKTM047",
+          "MKTM048"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C047",
+        "concept": "Lead para marcação",
+        "summary_anchor": "mkt-detail-047",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM036",
+          "MKTM044"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C048",
+        "concept": "Show rate",
+        "summary_anchor": "mkt-detail-048",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM045",
+          "MKTM048"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C049",
+        "concept": "Comparação de canais",
+        "summary_anchor": "mkt-detail-049",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM030"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C050",
+        "concept": "Métrica não prova causa",
+        "summary_anchor": "mkt-detail-050",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 7–18, 32; Aula 2, pp. 12, 21–23",
+        "question_ids": [
+          "MKTM038"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C051",
+        "concept": "Definição de email marketing",
+        "summary_anchor": "mkt-detail-051",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM059"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C052",
+        "concept": "Objetivos: nutrir, converter, reter e reativar",
+        "summary_anchor": "mkt-detail-052",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM060"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C053",
+        "concept": "Boas-vindas",
+        "summary_anchor": "mkt-detail-053",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM051"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C054",
+        "concept": "Nutrição",
+        "summary_anchor": "mkt-detail-054",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM052",
+          "MKTM059"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C055",
+        "concept": "Promoção não é sempre desconto",
+        "summary_anchor": "mkt-detail-055",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM053"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C056",
+        "concept": "Reativação",
+        "summary_anchor": "mkt-detail-056",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM054"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C057",
+        "concept": "Transacionais",
+        "summary_anchor": "mkt-detail-057",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM055"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C058",
+        "concept": "Sequência e follow-up",
+        "summary_anchor": "mkt-detail-058",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM058"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C059",
+        "concept": "CTA",
+        "summary_anchor": "mkt-detail-059",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM056"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C060",
+        "concept": "Métrica por email",
+        "summary_anchor": "mkt-detail-060",
+        "source": "Lista de Saberes, p. 1; Aula 1, pp. 20–32; Aula 2, pp. 22–23",
+        "question_ids": [
+          "MKTM057"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C061",
+        "concept": "Pilares de conteúdo: 3–5",
+        "summary_anchor": "mkt-detail-061",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM061",
+          "MKTM062"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C062",
+        "concept": "Aquisição e retenção nos pilares",
+        "summary_anchor": "mkt-detail-062",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM062"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C063",
+        "concept": "Abordagem literal",
+        "summary_anchor": "mkt-detail-063",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM063"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C064",
+        "concept": "Abordagem lateral",
+        "summary_anchor": "mkt-detail-064",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM064"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C065",
+        "concept": "Canais de descoberta",
+        "summary_anchor": "mkt-detail-065",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM065"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C066",
+        "concept": "Canais de confiança",
+        "summary_anchor": "mkt-detail-066",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM066"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C067",
+        "concept": "Canais de conversão",
+        "summary_anchor": "mkt-detail-067",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM067"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C068",
+        "concept": "Canais de retenção",
+        "summary_anchor": "mkt-detail-068",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM068"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C069",
+        "concept": "Plano editorial",
+        "summary_anchor": "mkt-detail-069",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM069"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C070",
+        "concept": "Seleção de canais e capacidade",
+        "summary_anchor": "mkt-detail-070",
+        "source": "Lista de Saberes, p. 1; Aula 3, pp. 12–16, 33–46",
+        "question_ids": [
+          "MKTM070"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C071",
+        "concept": "Cadeia integrada",
+        "summary_anchor": "mkt-detail-071",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [
+          "MKTM071",
+          "MKTM072"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C072",
+        "concept": "Escolher três KPIs por etapa",
+        "summary_anchor": "mkt-detail-072",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [
+          "MKTM073"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C073",
+        "concept": "CRM e próximo passo",
+        "summary_anchor": "mkt-detail-073",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [
+          "MKTM071"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C074",
+        "concept": "Briefing do criativo",
+        "summary_anchor": "mkt-detail-074",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C075",
+        "concept": "FGC, UGC e EGC",
+        "summary_anchor": "mkt-detail-075",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [
+          "MKTM075",
+          "MKTM076",
+          "MKTM079"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C076",
+        "concept": "Paid, owned e earned",
+        "summary_anchor": "mkt-detail-076",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [
+          "MKTM077",
+          "MKTM078",
+          "MKTM079"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C077",
+        "concept": "Copywriting ao serviço do objetivo",
+        "summary_anchor": "mkt-detail-077",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C078",
+        "concept": "Transacional, relacional e engagement",
+        "summary_anchor": "mkt-detail-078",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [
+          "MKTM080"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C079",
+        "concept": "Testar com condição de sucesso",
+        "summary_anchor": "mkt-detail-079",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [
+          "MKTM040"
+        ],
+        "status": "explicit"
+      },
+      {
+        "id": "MKT-C080",
+        "concept": "Plano final aplicado",
+        "summary_anchor": "mkt-detail-080",
+        "source": "Lista de Saberes, p. 2; Aula 1, p. 32; Aula 2, pp. 23–30; Aula 3, pp. 43–46; Aula 4, pp. 3–9, 12–16, 21–27",
+        "question_ids": [
+          "MKTM080"
+        ],
+        "status": "explicit"
+      }
+    ],
+    "lista_items": [
+      {
+        "id": "MKT-L001",
+        "group": 1,
+        "list_page": 1,
+        "saber": "Marketing (definição) e criação de valor.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-001",
+          "mkt-detail-002"
+        ],
+        "question_ids": [
+          "MKTM001"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L002",
+        "group": 1,
+        "list_page": 1,
+        "saber": "Estratégia vs tática (saber distinguir).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-003",
+          "mkt-detail-004"
+        ],
+        "question_ids": [
+          "MKTM002",
+          "MKTM003",
+          "MKTM009",
+          "MKTM010"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L003",
+        "group": 1,
+        "list_page": 1,
+        "saber": "STP: segmentação, público-alvo e posicionamento.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-005",
+          "mkt-detail-006",
+          "mkt-detail-007",
+          "mkt-detail-008"
+        ],
+        "question_ids": [
+          "MKTM004",
+          "MKTM005",
+          "MKTM006",
+          "MKTM010"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L004",
+        "group": 1,
+        "list_page": 1,
+        "saber": "Proposta de valor (promessa + prova).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-009",
+          "mkt-detail-010"
+        ],
+        "question_ids": [
+          "MKTM007",
+          "MKTM008"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L005",
+        "group": 2,
+        "list_page": 1,
+        "saber": "Low-cost vs Boutique vs PT premium vs Online coaching.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-011",
+          "mkt-detail-012",
+          "mkt-detail-013",
+          "mkt-detail-014",
+          "mkt-detail-015",
+          "mkt-detail-019",
+          "mkt-detail-020"
+        ],
+        "question_ids": [
+          "MKTM001",
+          "MKTM011",
+          "MKTM012",
+          "MKTM013",
+          "MKTM014",
+          "MKTM019",
+          "MKTM020"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L006",
+        "group": 2,
+        "list_page": 1,
+        "saber": "ARPU e implicação na estratégia.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-016",
+          "mkt-detail-017",
+          "mkt-detail-018"
+        ],
+        "question_ids": [
+          "MKTM015",
+          "MKTM016",
+          "MKTM017",
+          "MKTM018"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L007",
+        "group": 3,
+        "list_page": 1,
+        "saber": "CAC, LTV, churn e payback.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-021",
+          "mkt-detail-022",
+          "mkt-detail-023",
+          "mkt-detail-024",
+          "mkt-detail-025",
+          "mkt-detail-026",
+          "mkt-detail-027",
+          "mkt-detail-028",
+          "mkt-detail-030"
+        ],
+        "question_ids": [
+          "MKTM021",
+          "MKTM022",
+          "MKTM023",
+          "MKTM024",
+          "MKTM025",
+          "MKTM026",
+          "MKTM027",
+          "MKTM028",
+          "MKTM029",
+          "MKTM030"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L008",
+        "group": 3,
+        "list_page": 1,
+        "saber": "Relação CAC vs LTV (sustentabilidade).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-029",
+          "mkt-detail-030"
+        ],
+        "question_ids": [
+          "MKTM029"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L009",
+        "group": 4,
+        "list_page": 1,
+        "saber": "SWOT (o que é e para que serve).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-031",
+          "mkt-detail-032",
+          "mkt-detail-033"
+        ],
+        "question_ids": [
+          "MKTM031"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L010",
+        "group": 4,
+        "list_page": 1,
+        "saber": "Concorrentes diretos, substitutos e ‘opção zero’.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-034",
+          "mkt-detail-035",
+          "mkt-detail-036",
+          "mkt-detail-037"
+        ],
+        "question_ids": [
+          "MKTM032",
+          "MKTM033",
+          "MKTM034",
+          "MKTM074"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L011",
+        "group": 4,
+        "list_page": 1,
+        "saber": "Problem statement + hipótese testável (X → Y medido por Z).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-038",
+          "mkt-detail-039",
+          "mkt-detail-040"
+        ],
+        "question_ids": [
+          "MKTM035",
+          "MKTM036",
+          "MKTM037",
+          "MKTM039",
+          "MKTM040"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L012",
+        "group": 5,
+        "list_page": 1,
+        "saber": "Funil: atrair → envolver → converter → reter.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-041",
+          "mkt-detail-042",
+          "mkt-detail-043"
+        ],
+        "question_ids": [
+          "MKTM041",
+          "MKTM043",
+          "MKTM049"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L013",
+        "group": 5,
+        "list_page": 1,
+        "saber": "Customer journey: emoções, fricções e pontos de contacto.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-044",
+          "mkt-detail-045",
+          "mkt-detail-050"
+        ],
+        "question_ids": [
+          "MKTM038",
+          "MKTM042",
+          "MKTM049",
+          "MKTM050"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L014",
+        "group": 5,
+        "list_page": 1,
+        "saber": "Microconversões: lead → marcação → show → inscrição.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-046",
+          "mkt-detail-047",
+          "mkt-detail-048",
+          "mkt-detail-049"
+        ],
+        "question_ids": [
+          "MKTM030",
+          "MKTM036",
+          "MKTM044",
+          "MKTM045",
+          "MKTM046",
+          "MKTM047",
+          "MKTM048"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L015",
+        "group": 6,
+        "list_page": 1,
+        "saber": "Definição + objetivos (nutrir, converter, reter, reativar).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-051",
+          "mkt-detail-052"
+        ],
+        "question_ids": [
+          "MKTM059",
+          "MKTM060"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L016",
+        "group": 6,
+        "list_page": 1,
+        "saber": "Tipos de emails: boas-vindas, nutrição, promoção, reativação, transacionais.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-053",
+          "mkt-detail-054",
+          "mkt-detail-055",
+          "mkt-detail-056",
+          "mkt-detail-057"
+        ],
+        "question_ids": [
+          "MKTM051",
+          "MKTM052",
+          "MKTM053",
+          "MKTM054",
+          "MKTM055",
+          "MKTM059"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L017",
+        "group": 6,
+        "list_page": 1,
+        "saber": "Sequência (follow-up) + CTA + métrica por email.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-058",
+          "mkt-detail-059",
+          "mkt-detail-060"
+        ],
+        "question_ids": [
+          "MKTM056",
+          "MKTM057",
+          "MKTM058"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L018",
+        "group": 7,
+        "list_page": 1,
+        "saber": "Pilares de conteúdo (3–5) alinhados com aquisição e retenção.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-061",
+          "mkt-detail-062"
+        ],
+        "question_ids": [
+          "MKTM061",
+          "MKTM062"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L019",
+        "group": 7,
+        "list_page": 1,
+        "saber": "Literal vs lateral (educação vs ângulos/storytelling).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-063",
+          "mkt-detail-064"
+        ],
+        "question_ids": [
+          "MKTM063",
+          "MKTM064"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L020",
+        "group": 7,
+        "list_page": 1,
+        "saber": "Canais por função: descoberta, confiança, conversão, retenção.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-065",
+          "mkt-detail-066",
+          "mkt-detail-067",
+          "mkt-detail-068",
+          "mkt-detail-070"
+        ],
+        "question_ids": [
+          "MKTM065",
+          "MKTM066",
+          "MKTM067",
+          "MKTM068",
+          "MKTM070"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L021",
+        "group": 7,
+        "list_page": 1,
+        "saber": "Plano editorial: cadência, formatos, objetivo e KPI.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-069",
+          "mkt-detail-074"
+        ],
+        "question_ids": [
+          "MKTM069"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L022",
+        "group": 8,
+        "list_page": 2,
+        "saber": "Ligar: posicionamento → oferta → funil → conteúdos/creaƟvos → CRM/email → retenção.",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-071",
+          "mkt-detail-073",
+          "mkt-detail-074",
+          "mkt-detail-075",
+          "mkt-detail-076",
+          "mkt-detail-077",
+          "mkt-detail-078",
+          "mkt-detail-079",
+          "mkt-detail-080"
+        ],
+        "question_ids": [
+          "MKTM040",
+          "MKTM071",
+          "MKTM072",
+          "MKTM075",
+          "MKTM076",
+          "MKTM077",
+          "MKTM078",
+          "MKTM079",
+          "MKTM080"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      },
+      {
+        "id": "MKT-L023",
+        "group": 8,
+        "list_page": 2,
+        "saber": "Escolher 3 KPIs e justificar (por etapa do funil).",
+        "status": "explicit_in_summary",
+        "summary_anchors": [
+          "mkt-detail-072",
+          "mkt-detail-079",
+          "mkt-detail-080"
+        ],
+        "question_ids": [
+          "MKTM040",
+          "MKTM073",
+          "MKTM080"
+        ],
+        "question_coverage": "thematic_reference_not_each_component"
+      }
+    ]
+  }
+}

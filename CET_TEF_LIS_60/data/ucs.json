@@ -238,6 +238,16 @@
           "id": "easy",
           "label": "Fácil",
           "bank": "./centro_estudo/marketing-no-fitness_banco_80_perguntas.json"
+        },
+        {
+          "id": "medium",
+          "label": "Médio",
+          "bank": "./centro_estudo/marketing-no-fitness_banco_80_perguntas_medio.json"
+        },
+        {
+          "id": "hard",
+          "label": "Difícil",
+          "bank": "./centro_estudo/marketing-no-fitness_banco_80_perguntas_dificil.json"
         }
       ],
       "trainer": null,

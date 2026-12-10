@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cet-tef-v33';
+const CACHE_NAME = 'cet-tef-v34';
 
 const CORE_URLS = [
   './',
@@ -107,7 +107,15 @@ const OPTIONAL_URLS = [
   './centro_estudo/marketing-no-fitness_resumo.html',
   './centro_estudo/marketing-no-fitness_treino.html',
   './centro_estudo/marketing-no-fitness_simulador.html',
-  './centro_estudo/marketing-no-fitness_banco_80_perguntas.json'
+  './centro_estudo/marketing-no-fitness_banco_80_perguntas.json',
+  './centro_estudo/marketing-no-fitness_banco_80_perguntas_medio.json',
+  './centro_estudo/marketing-no-fitness_banco_80_perguntas_dificil.json',
+  './assets/marketing/metricas.webp',
+  './assets/marketing/jornada.webp',
+  './assets/marketing/caso-funil.webp',
+  './assets/marketing/literal-lateral.webp',
+  './assets/marketing/canais-descoberta-confianca.webp',
+  './assets/marketing/canais-conversao-retencao.webp'
 ];
 
 // Dependências visuais usadas pelas páginas estáticas; mantém Tailwind via CDN.

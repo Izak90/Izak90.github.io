@@ -65,3 +65,8 @@ As quatro aulas e a Lista fornecidas em Comunicacao.zip são as únicas fontes. 
 ## Psicologia do Exercício
 `node --test scripts/psiex-content.test.cjs` verifica 51 itens, referências de resumo/perguntas/fontes, invariantes 80/40/40, os 11 temas em ambos os exames e configuração dos motores. Matriz: `docs/PSIEX_COVERAGE.md`.
 Para focar os fluxos nativos no browser em PowerShell: `$env:P0_UCS="psiex"; node scripts/p0-smoke.cjs`. Sem P0_UCS, verifica as quatro UC nativas. A fase PWA confirma v22→v23 e todas as páginas offline.
+# Marketing: guia e três níveis
+
+`node scripts/render-marketing-summary.cjs` atualiza apenas o resumo de Marketing a partir de `marketing-learning.cjs`, conservando os três bancos e exames. `node scripts/build-marketing.cjs` gera páginas e bancos Médio/Difícil, preservando integralmente o Fácil existente conferido contra o editorial; divergências exigem revisão manual. As opções novas são baralhadas e as chaves recalculadas.
+
+`node --test scripts/marketing-content.test.cjs` verifica 23 marcadores, 80 conceitos, três bancos, seis exames, chaves, recursos offline e regeneração em pasta temporária. Complementar com `node scripts/validate.cjs`, testes gerais e fluxos browser/PWA. A [matriz de Marketing](../docs/MARKETING_COVERAGE.md) documenta as cinco fontes, figuras e limites pedagógicos; testes estruturais não certificam qualidade didática.

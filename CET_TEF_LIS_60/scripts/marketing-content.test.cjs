@@ -52,16 +52,19 @@ test('Marketing: cálculos, denominadores, causalidade e promessas não são con
  assert.match(answer('MKT060'),/Presenças/);
  assert.match(answer('MKT072'),/lead→marcação.*show rate.*churn/);
  assert.match(answer('MKT076'),/não é totalmente controlado/);
- for(const term of ['não demonstra','não prova','100','3–5','promessa mais prova','sem previsão das perguntas do exame'])assert.ok(summary.includes(term),term);
+ for(const term of ['não demonstra','não prova','sem previsão das perguntas do exame'])assert.ok(summary.includes(term),term);
  assert.ok(!summary.includes('pode perder até 10kg'));
  // Fonte do caso e contas de estudo: denominadores explícitos.
  assert.equal(Math.round(70/180*1000)/10,38.9);assert.equal(Math.round(45/70*1000)/10,64.3);
+ assert.equal(Math.round(25/45*1000)/10,55.6);assert.equal(Math.round(25/180*1000)/10,13.9);
+ assert.ok(summary.includes('25 adesões/180 leads'));assert.ok(summary.includes('13,9%'));assert.ok(summary.includes('55,6%'));
 });
 
 test('Marketing: registo, fila própria, Workbook e recursos offline coerentes',()=>{
  const uc=json('data/ucs.json').ucs.find(u=>u.slug===slug),sw=read('sw.js');
  assert.equal(uc.sourceStatus.coverage,'source_reviewed');assert.equal(uc.title,'Marketing no Fitness');
- assert.deepEqual(uc.difficulties,[{id:'easy',label:'Fácil',bank:'./'+file}]);
+ assert.deepEqual(uc.difficulties.map(d=>d.id),['easy','medium','hard']);
+ assert.deepEqual(uc.difficulties.map(d=>d.bank),['./'+file,'./'+file.replace('.json','_medio.json'),'./'+file.replace('.json','_dificil.json')]);
  for(const [key,suffix] of [['summary','resumo'],['training','treino'],['simulator','simulador']]){
   const f=`centro_estudo/${slug}_${suffix}.html`,html=read(f);
   assert.equal(uc[key],'./'+f);assert.ok(sw.includes("'./"+f+"'"));
@@ -72,4 +75,43 @@ test('Marketing: registo, fila própria, Workbook e recursos offline coerentes',
  assert.ok(read(`centro_estudo/${slug}_treino.html`).includes(`data-storage-prefix="${slug}"`));
  const sim=read(`centro_estudo/${slug}_simulador.html`);
  assert.ok(sim.includes('Simulação UC — Workbook'));assert.ok(sim.includes('../simuladores/uc11_marketing_no_fitness.html'));
+});
+
+test('Marketing: Médio/Difícil preservam chaves editoriais e repartem dez perguntas por tema em seis exames',()=>{
+ for(const [difficulty,prefix,suffix] of [['medium','MKTM','medio'],['hard','MKTD','dificil']]){
+  const f=file.replace('.json',`_${suffix}.json`),b=json(f),rows=require(`./fixtures/marketing-${difficulty}.cjs`);
+  assert.equal(b.difficulty,difficulty);assert.deepEqual(validateBank(b,f,source.themes).errors,[]);
+  b.questions.forEach((q,i)=>{assert.equal(q.id,prefix+String(i+1).padStart(3,'0'));assert.equal(q.question,rows[i].question);assert.equal(q.options[q.answer],rows[i].options[0]);assert.deepEqual([...q.options].sort(),[...rows[i].options].sort());assert.equal(q.explanation,rows[i].explanation);assert.equal(q.source,rows[i].source);});
+  for(const entry of b.coverage_audit.lista_items){assert.ok(entry.question_ids.length,entry.id);for(const id of entry.question_ids){const q=b.questions.find(q=>q.id===id);assert.ok(q);assert.ok(q.saberes.some(c=>b.coverage_audit.items.some(item=>item.id===c&&entry.summary_anchors.includes(item.summary_anchor))));}}
+  for(const c of b.coverage_audit.items)assert.deepEqual(c.question_ids,b.questions.filter(q=>q.saberes.includes(c.id)).map(q=>q.id));
+  for(const ids of Object.values(b.exams))for(const topic of source.themes)assert.equal(ids.filter(id=>b.questions.find(q=>q.id===id).topic===topic).length,5);
+  assert.ok(read('sw.js').includes(`'./${f}'`));
+  for(const kind of ['treino','simulador'])assert.ok(read(`centro_estudo/${slug}_${kind}.html`).includes(`data-bank-file-${difficulty}="./${slug}_banco_80_perguntas_${suffix}.json"`));
+ }
+});
+
+test('Marketing: 80 conceitos desenvolvidos, comparações, recuperação e figuras independentes',()=>{
+ const learning=require('./fixtures/marketing-learning.cjs'),{figures}=require('./render-marketing-summary.cjs');
+ assert.equal(learning.topics.length,8);assert.ok(learning.glossary.length>=10);
+ for(const topic of learning.topics){assert.equal(topic.concepts.length,10);assert.ok(topic.comparison.length>=3);assert.ok(topic.recap.length>=3);assert.ok(topic.retrieval.question&&topic.retrieval.answer);for(const c of topic.concepts)for(const key of ['definition','development','recognition','application','source'])assert.ok(c[key]?.length>=(key==='source'?8:15),key);}
+ assert.equal((summary.match(/<strong>O que é:<\/strong>/g)||[]).length,80);
+ assert.equal((summary.match(/<strong>Como reconhecer:<\/strong>/g)||[]).length,80);
+ for(const [name,source,alt,explanation] of Object.values(figures).flat()){
+  const f=`assets/marketing/${name}.webp`;assert.ok(fs.statSync(path.join(root,f)).size>1000);assert.ok(summary.includes(`alt="${alt}"`));assert.ok(summary.includes(source));assert.ok(explanation.length>70);assert.ok(read('sw.js').includes(`'./${f}'`));
+ }
+ assert.ok(summary.includes('Lista de Saberes: 23 marcadores'));
+ assert.ok(summary.includes('study-progress.js'));assert.ok(!summary.includes('psiex'));
+});
+
+test('Marketing: regeneração isolada e completa conservam Fácil e produzem o mesmo guia',()=>{
+ const {spawnSync}=require('node:child_process'),os=require('node:os');
+ const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'marketing-regeneration-'));
+ try{
+  for(const dir of ['scripts','centro_estudo','docs'])fs.cpSync(path.join(root,dir),path.join(tmp,dir),{recursive:true});
+  const before=fs.readFileSync(path.join(tmp,file));
+  for(const script of ['render-marketing-summary.cjs','build-marketing.cjs']){
+   const result=spawnSync(process.execPath,[path.join(tmp,'scripts',script)],{encoding:'utf8',timeout:30000});assert.equal(result.status,0,result.stderr);assert.deepEqual(fs.readFileSync(path.join(tmp,file)),before);
+   assert.equal(fs.readFileSync(path.join(tmp,`centro_estudo/${slug}_resumo.html`),'utf8'),summary);
+  }
+ }finally{fs.rmSync(tmp,{recursive:true,force:true});}
 });
