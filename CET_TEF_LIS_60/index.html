@@ -508,6 +508,17 @@
 
             <!-- Lista de UC (Integrada diretamente no fluxo natural da página, sem caixa fixa/scroll interno) -->
             <div id="uc-details-container" >
+                <div class="flex flex-wrap gap-2 mb-3" role="group" aria-label="Filtrar UC por tipo de avaliação">
+                    <button type="button" onclick="setCourseAssessmentFilter('all')" id="course-assessment-all" aria-pressed="true" class="course-assessment-filter px-3 py-2 rounded-xl bg-blue-600 text-white font-bold text-xs">Todas</button>
+                    <button type="button" onclick="setCourseAssessmentFilter('theoretical')" id="course-assessment-theoretical" aria-pressed="false" class="course-assessment-filter px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 text-xs">Teóricas</button>
+                    <button type="button" onclick="setCourseAssessmentFilter('practical')" id="course-assessment-practical" aria-pressed="false" class="course-assessment-filter px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 text-xs">Práticas</button>
+                </div>
+                <details class="mb-4 p-3 rounded-xl border border-slate-200 dark:border-slate-800 text-xs">
+                    <summary class="cursor-pointer font-bold">UC teóricas sem ligação à aula assíncrona (<span id="missing-async-count">—</span>)</summary>
+                    <p class="mt-2 text-slate-500 dark:text-slate-400">Ligações em falta no registo do site; não confirma a inexistência de aulas no Campus. Inclui UC ainda não iniciadas.</p>
+                    <ul id="missing-async-list" class="list-disc pl-5 mt-2 space-y-1"></ul>
+                </details>
+                <a href="./ranking-estagio.html" class="block mb-4 p-3 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 font-bold text-sm">Ranking provisório para estágio <span class="block mt-1 text-xs font-normal">Notas das quatro pautas disponíveis, critérios e dados em falta.</span></a>
                 <div class="flex items-center justify-between mb-3">
                     <span id="uc-list-title" class="font-black text-xs text-slate-800 dark:text-slate-200 uppercase tracking-wider">
                         Lista de UC
@@ -809,6 +820,23 @@
         let activeUcFilter = null;
         let activeStudyFilter = 'unfinished';
         let activeAssessmentFilter = 'all';
+        let courseAssessmentFilter = 'all';
+
+        function matchesCourseAssessment(name) {
+            const theoretical = Boolean(simulatorUrls[name]);
+            return courseAssessmentFilter === 'all' || (courseAssessmentFilter === 'theoretical' ? theoretical : !theoretical);
+        }
+
+        function setCourseAssessmentFilter(filter) {
+            if (!['all', 'theoretical', 'practical'].includes(filter)) return;
+            courseAssessmentFilter = filter;
+            document.querySelectorAll('.course-assessment-filter').forEach(button => {
+                const selected = button.id === `course-assessment-${filter}`;
+                button.setAttribute('aria-pressed', String(selected));
+                button.className = 'course-assessment-filter px-3 py-2 rounded-xl text-xs ' + (selected ? 'bg-blue-600 text-white font-bold' : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300');
+            });
+            renderUcStatus();
+        }
 
         const mainTabsList = ['agenda', 'estudo', 'curso'];
 
@@ -1400,6 +1428,13 @@
         function renderUcStatus() {
             document.getElementById('course-uc-total').textContent = ucRegistryReady ? all27UC.length : '—';
             if (!ucRegistryReady) { ['uc-count-completed-main','uc-count-progress-main','uc-count-pending-main','uc-progress-percent-main'].forEach(id => { const el = document.getElementById(id); if (el) el.textContent = '—'; }); return; }
+            const missingAsync = all27UC.filter(name => simulatorUrls[name] && !moduleConfig[name].asynchronousClass);
+            document.getElementById('missing-async-count').textContent = missingAsync.length;
+            document.getElementById('missing-async-list').replaceChildren(...missingAsync.map(name => {
+                const li = document.createElement('li');
+                li.textContent = name;
+                return li;
+            }));
             const { completed, inProgress, pending } = getCategorizedUCs();
             const TOTAL_UC = all27UC.length;
             const compCount = completed.length, progCount = inProgress.length, pendCount = pending.length;
@@ -1434,6 +1469,7 @@
             const listEl = document.getElementById('uc-items-list');
             const { completed, inProgress, pending } = getCategorizedUCs();
             let allSorted = [...completed, ...inProgress, ...pending].sort((a, b) => a.sortDate.localeCompare(b.sortDate));
+            allSorted = allSorted.filter(item => matchesCourseAssessment(item.name));
 
             if (searchQuery.trim()) {
                 const q = searchQuery.trim().toLocaleLowerCase('pt-PT');
@@ -1502,6 +1538,7 @@
             const listEl = document.getElementById('uc-items-list');
             const { completed, inProgress, pending } = getCategorizedUCs();
             let items = type === 'completed' ? completed : (type === 'progress' ? inProgress : pending);
+            items = items.filter(item => matchesCourseAssessment(item.name));
 
             if (searchQuery.trim()) {
                 const q = searchQuery.trim().toLocaleLowerCase('pt-PT');
