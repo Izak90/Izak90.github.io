@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cet-tef-v35';
+const CACHE_NAME = 'cet-tef-v36';
 
 const CORE_URLS = [
   './',
@@ -8,11 +8,6 @@ const CORE_URLS = [
 ];
 
 const OPTIONAL_URLS = [
-  './ranking-estagio.html',
-  './assets/course-ranking.css',
-  './data/ranking-estagio.csv',
-  './data/documentos/programa-formacao-2026-2027.pdf',
-  './data/documentos/regulamento-estagio-2026-2027.pdf',
   './assets/comunicacao/dimensoes.webp',
   './assets/comunicacao/etica.webp',
   './assets/comunicacao/arco.webp',

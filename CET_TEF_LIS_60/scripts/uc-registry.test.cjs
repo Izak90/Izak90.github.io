@@ -36,7 +36,7 @@ test('loader rejeita HTTP e JSON inválido; devolve registo válido',async t=>{c
 test('validador deteta caminhos, schema, bancos omitidos e registo fora do precache',t=>{
  const os=require('node:os');const {validateRepository}=require('./validate.cjs');const source=path.resolve(__dirname,'..');const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'academy-p2-'));
  t.after(()=>{assert.ok(path.resolve(tmp).startsWith(path.resolve(os.tmpdir())+path.sep));fs.rmSync(tmp,{recursive:true,force:true});});
- for(const name of ['assets','data','centro_estudo','simuladores','index.html','ranking-estagio.html','manifest.json','sw.js','plano.html','plano_mj.html'])fs.cpSync(path.join(source,name),path.join(tmp,name),{recursive:true});
+ for(const name of ['assets','data','centro_estudo','simuladores','index.html','manifest.json','sw.js','plano.html','plano_mj.html'])fs.cpSync(path.join(source,name),path.join(tmp,name),{recursive:true});
  fs.mkdirSync(path.join(tmp,'scripts'));fs.copyFileSync(path.join(__dirname,'validation-topics.json'),path.join(tmp,'scripts/validation-topics.json'));
  assert.deepEqual(validateRepository(tmp).errors,[]);
  fs.writeFileSync(path.join(tmp,'data/ucs.json'),'null');assert.ok(validateRepository(tmp).errors.some(e=>e.code==='registry-schema'));
