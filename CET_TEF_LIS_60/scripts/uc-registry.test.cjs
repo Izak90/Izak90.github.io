@@ -17,7 +17,25 @@ old.moduleConfig['Coaching no Fitness'].resultsPdf='./data/pautas/PautaFinal_CF_
 old.moduleConfig['Promoção de Estilos de Vida Saudável'].resultsPdf='./data/pautas/PautaFinal_PEVS_CET_LIS_60.pdf';
 old.moduleConfig['Psicologia do Exercício'].resultsPdf='./data/pautas/PautaFinal_PSIEX_CET_LIS_60.pdf';
 old.moduleConfig['Pedagogia do Exercício'].resultsPdf='./data/pautas/PautaFinal_PedEx_CET_LIS_60.pdf';
+const asyncSuffixes = {'etica-e-deontologia-no-fitness':'11-2-4','marketing-no-fitness':'10-2-4','aplicacoes-digitais':'14-2-4','treino-de-fitness-online':'12-2-4','ingles-no-fitness':'18-4','satisfacao-de-clientes-no-fitness':'15-2-4','empreendedorismo-no-fitness':'17-2-4','nutricao-e-suplementacao':'3-2-4','primeiros-socorros-no-exercicio':'4-2-4','biomecanica-do-exercicio':'2-2-4','gestao-de-clientes-no-fitness':'8-2-4','gestao-no-fitness':'13-2-4'};
+for (const uc of registry.ucs) {
+ Object.assign(old.moduleConfig[uc.title], {officialCode:uc.officialCode, officialTitle:uc.officialTitle});
+ if (asyncSuffixes[uc.slug]) old.moduleConfig[uc.title].asynchronousClass=`https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-${asyncSuffixes[uc.slug]}/`;
+}
 assert.deepEqual(api.toMaps(registry),old);});
+
+test('designações oficiais opcionais, códigos únicos e ligações das 17 UC teóricas',()=>{
+ assert.equal(registry.ucs.filter(uc=>uc.officialCode&&uc.officialTitle).length,27);
+ assert.equal(registry.ucs.filter(uc=>uc.workbook&&uc.asynchronousClass).length,17);
+ const apps=registry.ucs.find(uc=>uc.slug==='aplicacoes-digitais');
+ assert.equal(apps.officialCode,'UC00205');
+ assert.equal(apps.officialTitle,'Utilizar aplicações digitais de produtividade');
+ for(const [key,value] of [['officialCode','UC123'],['officialCode',registry.ucs[1].officialCode],['officialTitle','<script>'],['officialTitle','']]){
+  const d=structuredClone(registry);d.ucs[0][key]=value;assert.ok(api.validate(d).some(e=>e.includes(key)));
+ }
+ const legacy=structuredClone(registry);for(const uc of legacy.ucs){delete uc.officialTitle;delete uc.officialCode;}
+ assert.deepEqual(api.validate(legacy),[]);
+});
 
 test('pauta opcional aceita PDF local e rejeita URLs injetados, externos e caminhos fora da raiz',()=>{
  for(const value of ['https://example.com/pauta.pdf','javascript:alert(1)','./data/../pauta.pdf','./data/pauta.html','./data/pauta.pdf" onclick="x','./data/pauta.pdf?x=1']){

@@ -34,7 +34,9 @@
         "materials": "linked_not_imported",
         "coverage": "source_reviewed",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02027",
+      "officialTitle": "Promover a atividade física, a saúde e estilos de vida saudável"
     },
     {
       "slug": "cf",
@@ -69,7 +71,9 @@
         "materials": "linked_not_imported",
         "coverage": "source_reviewed",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02031",
+      "officialTitle": "Aplicar técnicas de coaching no treino de exercício físico"
     },
     {
       "slug": "pedex",
@@ -104,7 +108,9 @@
         "materials": "linked_not_imported",
         "coverage": "source_reviewed",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02029",
+      "officialTitle": "Aplicar técnicas pedagógicas na dinamização das atividades de exercício físico"
     },
     {
       "slug": "fisiologia-do-exercicio",
@@ -122,7 +128,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02022",
+      "officialTitle": "Analisar as variáveis fisiológicas do esforço e adaptação física ao treino no desempenho desportivo"
     },
     {
       "slug": "psicologia-do-exercicio",
@@ -147,7 +155,9 @@
         "materials": "linked_not_imported",
         "coverage": "source_reviewed",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02028",
+      "officialTitle": "Avaliar os processos mentais nos praticantes de exercício físico"
     },
     {
       "slug": "aulas-de-grupo",
@@ -165,7 +175,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02034",
+      "officialTitle": "Criar e desenvolver programas de exercício físico para atividades em grupo"
     },
     {
       "slug": "comunicacao-no-fitness",
@@ -199,7 +211,9 @@
         "materials": "linked_not_imported",
         "coverage": "source_reviewed",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC00077",
+      "officialTitle": "Aplicar storytelling na comunicação"
     },
     {
       "slug": "etica-e-deontologia-no-fitness",
@@ -218,12 +232,14 @@
       ],
       "trainer": "José Júlio Vale Castro",
       "driveUrl": "https://drive.google.com/drive/folders/1bSB1j8L9-zVVOnnwXpfCN3Il_p3Gd8-c",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-11-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "source_reviewed",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02033",
+      "officialTitle": "Atuar com ética e deontologia profissional no serviço do exercício físico"
     },
     {
       "slug": "marketing-no-fitness",
@@ -252,12 +268,14 @@
       ],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1I4LjclxO9EeRhEMGG5UvUaQUDej56dqE",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-10-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "source_reviewed",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02032",
+      "officialTitle": "Desenvolver estratégias de marketing no fitness"
     },
     {
       "slug": "aplicacoes-digitais",
@@ -270,12 +288,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/19HIntsUWz6nIi_UXf9u5T8dxxelw4Nsa",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-14-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC00205",
+      "officialTitle": "Utilizar aplicações digitais de produtividade"
     },
     {
       "slug": "avaliacao-e-prescricao-de-exercicio",
@@ -293,7 +313,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02042",
+      "officialTitle": "Prescrever exercício adaptado à condição física"
     },
     {
       "slug": "treino-de-fitness-online",
@@ -306,12 +328,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1aO6NZIhWlpDsf0Mfj1SK4YSR4HumXL1Y",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-12-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02035",
+      "officialTitle": "Prescrever e acompanhar programas de treino online"
     },
     {
       "slug": "ingles-no-fitness",
@@ -324,12 +348,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1WAntr141CDbdlYTeYqy_HDcDTzzTAQ0I",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-18-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02021",
+      "officialTitle": "Interagir em inglês na atividade desportiva"
     },
     {
       "slug": "satisfacao-de-clientes-no-fitness",
@@ -342,12 +368,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1JnqT343qguHvMltZ2avt7iQXbH7cySx0",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-15-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02043",
+      "officialTitle": "Implementar e avaliar estratégias de satisfação de clientes"
     },
     {
       "slug": "treino-para-populacoes-especiais",
@@ -365,7 +393,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02039",
+      "officialTitle": "Criar e implementar atividades físicas para populações especiais"
     },
     {
       "slug": "treino-outdoor",
@@ -383,7 +413,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02040",
+      "officialTitle": "Criar e desenvolver programas de outdoor fitness"
     },
     {
       "slug": "hidroginastica",
@@ -401,7 +433,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02036",
+      "officialTitle": "Criar e desenvolver programas de hidroginástica"
     },
     {
       "slug": "body-e-mind",
@@ -419,7 +453,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02037",
+      "officialTitle": "Criar e desenvolver programas de atividades Body & Mind"
     },
     {
       "slug": "empreendedorismo-no-fitness",
@@ -432,12 +468,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1eejDdjB81Ucqui9RNXLiu3dvHMwKPR-Q",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-17-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC00031",
+      "officialTitle": "Criar e desenvolver ideias de negócio"
     },
     {
       "slug": "treino-personalizado",
@@ -455,7 +493,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02038",
+      "officialTitle": "Construir planos de treino personalizados"
     },
     {
       "slug": "colaborar-em-equipa",
@@ -473,7 +513,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC00034",
+      "officialTitle": "Colaborar e trabalhar em equipa"
     },
     {
       "slug": "nutricao-e-suplementacao",
@@ -486,12 +528,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/10jymW79m4k41FhwukS6bVBSpd-qrBabV",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-3-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02025",
+      "officialTitle": "Avaliar o impacto da alimentação, suplementação e doping no desempenho físico"
     },
     {
       "slug": "primeiros-socorros-no-exercicio",
@@ -504,12 +548,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1LFLqdf_OopIIsvecJ7yyUi9F16y_ii12",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-4-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02026",
+      "officialTitle": "Atuar em situações de emergência no treino desportivo"
     },
     {
       "slug": "biomecanica-do-exercicio",
@@ -522,12 +568,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1QJoLZ1g4qQA6H7ofjocnquB8uu3vqzgX",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-2-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02024",
+      "officialTitle": "Aplicar os princípios da biomecânica na seleção de exercícios e equipamentos no treino desportivo"
     },
     {
       "slug": "gestao-de-clientes-no-fitness",
@@ -540,12 +588,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1bXaywTML2ptFiMdw2FH3zpnXhXguy9cd",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-8-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02030",
+      "officialTitle": "Aplicar estratégias de captação, retenção e fidelização de clientes"
     },
     {
       "slug": "anatomia-do-movimento",
@@ -563,7 +613,9 @@
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "no_exercises_reported"
-      }
+      },
+      "officialCode": "UC02023",
+      "officialTitle": "Analisar a anatomia funcional no corpo humano em movimento"
     },
     {
       "slug": "gestao-no-fitness",
@@ -576,12 +628,14 @@
       "difficulties": [],
       "trainer": null,
       "driveUrl": "https://drive.google.com/drive/folders/1IQVKz-y0_zF2aRJyo-CzSPmUqdfGPxL9",
-      "asynchronousClass": null,
+      "asynchronousClass": "https://campus.fitnessacademy.pt/topic/aula-n-2-online-assincrona-13-2-4/",
       "sourceStatus": {
         "materials": "linked_not_imported",
         "coverage": "not_audited",
         "workbook": "transcribed_unverified_key"
-      }
+      },
+      "officialCode": "UC02041",
+      "officialTitle": "Aplicar técnicas de gestão de espaços de fitness"
     }
   ]
 }

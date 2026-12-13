@@ -10,12 +10,15 @@
   function validate(data) {
     const errors = [];
     if (!data || data.version !== 1 || !Array.isArray(data.ucs) || !data.ucs.length) return ['Registo: version 1 e lista ucs não vazia obrigatórias.'];
-    const slugs = new Set(), titles = new Set(), orders = new Set();
+    const slugs = new Set(), titles = new Set(), orders = new Set(), officialCodes = new Set();
     data.ucs.forEach((uc, i) => {
       const label = `ucs[${i}]`;
       if (!uc || typeof uc !== 'object') { errors.push(`${label}: objeto obrigatório.`); return; }
       if (!text(uc.slug) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(uc.slug) || slugs.has(uc.slug)) errors.push(`${label}: slug inválido/repetido.`);
       if (!text(uc.title) || /[<>]/.test(uc.title) || titles.has(uc.title)) errors.push(`${label}: título inválido/repetido.`);
+      if (uc.officialTitle != null && (!text(uc.officialTitle) || /[<>]/.test(uc.officialTitle))) errors.push(`${label}.officialTitle: texto válido obrigatório.`);
+      if (uc.officialCode != null && (!text(uc.officialCode) || !/^UC\d{5}$/.test(uc.officialCode) || officialCodes.has(uc.officialCode))) errors.push(`${label}.officialCode: código UC com cinco algarismos, único, obrigatório.`);
+      if (uc.officialCode != null) officialCodes.add(uc.officialCode);
       if (!Number.isInteger(uc.order) || uc.order < 1 || orders.has(uc.order)) errors.push(`${label}: ordem inválida/repetida.`);
       slugs.add(uc.slug); titles.add(uc.title); orders.add(uc.order);
       for (const key of ['summary','training','simulator','workbook']) if (uc[key] !== null && (!local(uc[key]) || !uc[key].endsWith('.html'))) errors.push(`${label}.${key}: URL local ou null obrigatório.`);
@@ -42,7 +45,7 @@
       maps.all27UC.push(uc.title);
       for (const [field,map] of [['workbook','simulatorUrls'],['summary','studyCenterUrls'],['training','studyCenterTrainingUrls'],['simulator','studyCenterSimulatorUrls']]) if (uc[field]) maps[map][uc.title] = uc[field];
       const cfg = {};
-      for (const key of ['trainer','driveUrl','asynchronousClass','resultsPdf']) if (uc[key]) cfg[key] = uc[key];
+      for (const key of ['trainer','driveUrl','asynchronousClass','resultsPdf','officialCode','officialTitle']) if (uc[key]) cfg[key] = uc[key];
       maps.moduleConfig[uc.title] = cfg;
     }
     return maps;
