@@ -39,6 +39,8 @@ CET_TEF_LIS_60/
 
 ## Shared responsibilities
 
+Navegação das UC (SW v43): as 23 páginas nativas em centro_estudo incluem Agenda, Estudo, Estágio e Curso, com Estudo ativo. A ligação Estágio aponta para ../index.html#estagio. Os geradores reutilizam estas páginas como templates. scripts/uc-navigation-smoke.cjs confere presença, ordem, destino, largura de 320px e funcionamento offline em todas as páginas.
+
 UX de Estágio (SW v41): regulamento/ranking e filtros recolhidos, com pesquisa de entidades sempre visível. Favoritos usam `cet_estagio_favoritos_v1`; a seleção ordenada de até quatro preferências usa `cet_estagio_preferencias_v1`, apenas no navegador, com exportação CSV. Nenhuma destas listas constitui candidatura. O ranking permite escolher um aluno para destacar «A minha posição» apenas na sessão; limpar/pagehide remove também essa identidade. O cálculo académico não foi alterado. `scripts/estagio-ux-smoke.cjs` verifica a apresentação compacta, preservação da leitura, seleções e recuperação dos filtros.
 
 Ranking na aba Estágio: `assets/ranking.js` contém o cálculo académico provisório e validação/importação; `assets/ranking-import.js` apresenta os resultados com o estilo de `assets/estagio.css`. A secção começa recolhida e vazia. A seleção explícita de um ficheiro lê JSON ou o invólucro legado `globalThis.NOTAS_ESTAGIO = <JSON>;` com JSON.parse, sem execução de código. As notas permanecem apenas em memória, sem rede, localStorage, IndexedDB ou caches; limpar, recarregar ou pagehide removem os resultados. A exportação CSV é uma transferência local solicitada pelo utilizador. A ferramenta não confirma elegibilidade ou colocação oficial.

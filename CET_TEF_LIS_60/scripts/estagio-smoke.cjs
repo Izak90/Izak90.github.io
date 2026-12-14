@@ -79,7 +79,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         await page.locator('#nav-tab-estagio').click();
         assert.equal(await page.locator('#tab-content-estagio').isVisible(),true);
         await page.evaluate(async () => { await navigator.serviceWorker.ready; });
-        await page.waitForFunction(async () => { const c=await caches.open('cet-tef-v42'); return Boolean(await c.match('./data/estagio/entidades.json')); });
+        await page.waitForFunction(async () => { const c=await caches.open('cet-tef-v43'); return Boolean(await c.match('./data/estagio/entidades.json')); });
         await context.setOffline(true);
         await page.reload();
         await page.waitForFunction(() => document.getElementById('estagio-count').textContent.includes('1467 de 1467'));

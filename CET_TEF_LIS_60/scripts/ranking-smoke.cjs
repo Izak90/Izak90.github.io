@@ -68,7 +68,7 @@ const fixture = JSON.parse(fs.readFileSync(path.join(__dirname,'../data/estagio/
         await page.reload();
         assert.equal(await page.locator('#ranking-results').isVisible(),false,'recarregar apaga notas');
         await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
-        await page.waitForFunction(async()=>{const cache=await caches.open('cet-tef-v42');return Boolean(await cache.match('./assets/ranking-import.js'));});
+        await page.waitForFunction(async()=>{const cache=await caches.open('cet-tef-v43');return Boolean(await cache.match('./assets/ranking-import.js'));});
         await context.setOffline(true);await page.reload();
         await page.locator('#estagio-tools-title').click();
         await page.locator('#ranking-local > summary').click();
