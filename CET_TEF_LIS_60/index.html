@@ -92,6 +92,7 @@
         .pb-safe { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
         .pt-safe { padding-top: env(safe-area-inset-top); }
     </style>
+    <link rel="stylesheet" href="./assets/estagio.css">
 </head>
 <body class="bg-slate-50 dark:bg-[#090d16] text-slate-800 dark:text-slate-100 min-h-screen pb-28 selection:bg-blue-500 selection:text-white">
 
@@ -530,6 +531,129 @@
                 <ul id="uc-items-list" class="space-y-2"></ul>
             </div>
         </div>
+
+        <section id="tab-content-estagio" class="tab-pane hidden space-y-4" aria-labelledby="estagio-title">
+            <div class="estagio-box">
+                <h2 id="estagio-title" class="text-xl font-black">Estágio</h2>
+                <p>400 horas presenciais · Uma única entidade · Máximo de 6 meses após o início</p>
+            </div>
+            <div class="grid grid-cols-3 items-start gap-2 estagio-info-group" data-info-group>
+                <button type="button" id="estagio-tools-title" aria-expanded="false" aria-controls="estagio-tools" onclick="toggleInfoGroup(this)" class="group min-w-0 rounded-2xl p-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm text-left text-sm font-bold text-slate-900 dark:text-white aria-expanded:bg-blue-50 dark:aria-expanded:bg-blue-950 aria-expanded:border-blue-500 aria-expanded:text-blue-700 dark:aria-expanded:text-blue-300"><span aria-hidden="true" class="inline-block mr-1 transition-transform group-aria-expanded:rotate-90">&#9654;</span>Regulamento e Ranking</button>
+                <button type="button" id="estagio-preferences-title" aria-expanded="false" aria-controls="estagio-preferences" onclick="toggleInfoGroup(this)" class="group min-w-0 rounded-2xl p-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm text-left text-sm font-bold text-slate-900 dark:text-white aria-expanded:bg-blue-50 dark:aria-expanded:bg-blue-950 aria-expanded:border-blue-500 aria-expanded:text-blue-700 dark:aria-expanded:text-blue-300"><span aria-hidden="true" class="inline-block mr-1 transition-transform group-aria-expanded:rotate-90">&#9654;</span>Favoritos<span id="estagio-preference-count" class="estagio-hint"> · 0/4</span></button>
+                <button type="button" id="estagio-source-title" aria-expanded="false" aria-controls="estagio-source" onclick="toggleInfoGroup(this)" class="group min-w-0 rounded-2xl p-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm text-left text-sm font-bold text-slate-900 dark:text-white aria-expanded:bg-blue-50 dark:aria-expanded:bg-blue-950 aria-expanded:border-blue-500 aria-expanded:text-blue-700 dark:aria-expanded:text-blue-300"><span aria-hidden="true" class="inline-block mr-1 transition-transform group-aria-expanded:rotate-90">&#9654;</span>Documento original</button>
+                <div id="estagio-tools" role="region" aria-labelledby="estagio-tools-title" hidden class="col-span-3 estagio-box min-w-0">
+                <details id="estagio-regras">
+                    <summary>Informações e regulamento do estágio</summary>
+                    <p class="text-sm">Resumo do Regulamento de Estágio CET TEEF 2026/2027. Os prazos abaixo contam a partir do início das aulas ou da conclusão curricular, conforme indicado.</p>
+                    <details><summary>Candidatura, acesso e colocação · pp. 5–8</summary><ul>
+                        <li>Apresentar quatro entidades protocoladas por ordem de preferência no formulário disponibilizado pelo departamento de estágios, até ao final do 5.º mês do curso (candidatura entre o 4.º e o 5.º mês).</li>
+                        <li>Para propor uma entidade fora da lista, contactar o departamento até ao final do 4.º mês: indicar nome e localidade da entidade e nome, email e telemóvel do responsável. A proposta não garante protocolo nem colocação.</li>
+                        <li>Acesso: aprovação em pelo menos 70% das UC concluídas à data do envio da colocação, cumprimento da assiduidade, apreciação positiva da coordenação e ausência de prestações pendentes.</li>
+                        <li>Em caso de excesso de candidatos, a seriação considera a média ponderada das UC concluídas. A entidade pode selecionar através de entrevista e/ou CV. O email inicial com a primeira opção não confirma a colocação.</li>
+                        <li>Início no 8.º mês de formação ou no final da parte curricular. Nesta última opção, iniciar até 4 meses após a conclusão curricular e terminar até 10 meses após essa conclusão.</li>
+                        <li>Não é permitido estagiar onde um familiar em 1.º grau seja proprietário, diretor ou responsável do ginásio, nem ter um familiar como orientador.</li>
+                    </ul></details>
+                    <details><summary>Duração, horário e assiduidade · pp. 8–10</summary><ul>
+                        <li>400 horas presenciais obrigatórias na mesma entidade, num máximo de 6 meses. Recomendação: 4 horas por dia, 5 dias por semana; limite de 8 horas por dia e 40 horas por semana.</li>
+                        <li>O horário é ajustado à entidade e à disponibilidade do estagiário; sem acordo, aplica-se o horário da entidade. Não pode coincidir com aulas, mesmo para trabalhadores-estudantes; horas coincidentes não contam.</li>
+                        <li>Não antecipar a data de início autorizada pela escola. Iniciar, no máximo, até 15 dias após a data prevista; horas anteriores à data definida não contam.</li>
+                        <li>O orientador regista faltas e atrasos. Atrasos superiores a 30 minutos contam também como falta de presença nessa hora. Justificar faltas até 5 dias após a ocorrência; comunicar por escrito impossibilidades de cumprir o horário com 5 dias de antecedência.</li>
+                        <li>Para prolongar para além dos 6 meses, enviar pedido fundamentado ao departamento; a autorização depende da Fitness Academy e da entidade.</li>
+                    </ul></details>
+                    <details><summary>Atividades, acompanhamento e deveres · pp. 3–4 e 9–13</summary><ul>
+                        <li>Participar, com supervisão e conforme os serviços existentes, em avaliação física e prescrição, musculação e cardiofitness, aulas de grupo, meio aquático, outdoor fitness e adesão/fidelização de praticantes.</li>
+                        <li>Registar todas as atividades; garantir segurança, confidencialidade dos dados, equipamento e identificação adequados e uma atitude profissional e participativa. Não está prevista retribuição.</li>
+                        <li>Preparação da escolha até ao 3.º mês do curso; reunião com o orientador nos 30 dias anteriores ao início; acompanhamento aos 3 meses de estágio; balanço final até uma semana após a conclusão.</li>
+                        <li>É responsabilidade do aluno entregar os documentos ao orientador e garantir a respetiva submissão.</li>
+                    </ul></details>
+                    <details><summary>Avaliação, relatório e entrega · pp. 14–16</summary><ul>
+                        <li>Desempenho: 70%; relatório final: 30%. Exige-se pelo menos 9,5 valores em cada componente.</li>
+                        <li>Relatório em Word, Arial 11, máximo de 10 páginas. Entregar ao orientador até 10 dias úteis após o término. O orientador submete avaliação, registo de atividades preenchido manualmente e assinado por ambos e relatório, também até 10 dias úteis após o término.</li>
+                        <li>Conteúdo e ponderação do relatório: apresentação/estrutura (7,5%), caracterização da entidade (7,5%), pelo menos dois planos com objetivos e periodização (20%), metodologia/dificuldades/estratégias (35%), propostas de melhoria (15%) e conclusão/autoavaliação (15%).</li>
+                        <li>O coordenador regional avalia o relatório até 3 semanas após a receção. Reprovação implica repetição da componente e taxa de 2.ª época de 50 €. Plágio implica novo relatório e penalização de 100 €.</li>
+                    </ul></details>
+                    <details><summary>Alteração de entidade e incumprimento de prazos · pp. 5–9</summary><ul>
+                        <li>Alterações após candidatura devem ser fundamentadas por escrito, por motivos de força maior. A mudança implica recomeço com zero horas, taxa de 50 €, novo início 3 a 6 meses após a nova candidatura e impossibilidade de novo pedido para clube da mesma cadeia.</li>
+                        <li>O incumprimento dos prazos pode obrigar a reingresso na turma seguinte (taxa de 200 €). Após comunicação de reprovação no relatório, o prazo para pagamento de 2.ª época e nova entrega é de 10 dias úteis.</li>
+                    </ul></details>
+                    <p><a href="mailto:estagios@grupo-academy.pt">estagios@grupo-academy.pt</a> · <a href="./data/estagio/regulamento.pdf" target="_blank" rel="noopener">Consultar regulamento completo (PDF)</a></p>
+                </details>
+            <details id="ranking-local" class="estagio-ranking-tool">
+                <summary>Ranking local <span class="estagio-hint">· Importar notas</span></summary>
+                <div class="ranking-content space-y-3">
+                    <p class="estagio-hint">Importa um ficheiro do teu dispositivo para calcular a ordenação provisória. As notas não são enviadas nem guardadas pela aplicação. Ficam nesta sessão até limpares ou recarregares a página.</p>
+                    <div class="estagio-toolbar">
+                        <label class="estagio-action ranking-file-label" for="ranking-file">Importar notas</label>
+                        <input id="ranking-file" class="ranking-file" type="file" accept=".json,.js,application/json,text/javascript" aria-describedby="ranking-file-help">
+                        <a href="./data/estagio/ranking-modelo.json" download="ranking-modelo.json">Descarregar modelo fictício</a>
+                    </div>
+                    <p id="ranking-file-help" class="estagio-hint">JSON ou notas.js existente · Até 5 MB. Para atualizar pautas, edita o ficheiro e volta a importar. O modelo contém apenas alunos fictícios.</p>
+                    <p id="ranking-status" class="estagio-hint" role="status" aria-live="polite">Nenhum ficheiro importado.</p>
+                    <p id="ranking-error" class="ranking-error" role="alert" hidden></p>
+                    <div id="ranking-results" class="space-y-3" hidden>
+                        <label for="ranking-me">A minha posição<select id="ranking-me"><option value="">Escolher aluno nesta sessão…</option></select></label>
+                        <div id="ranking-my-position" class="ranking-my-position" role="status" aria-live="polite" hidden></div>
+                        <div id="ranking-stats" class="ranking-stats"></div>
+                        <div class="estagio-grid">
+                            <label for="ranking-search">Pesquisar aluno<input id="ranking-search" type="search" placeholder="Nome ou número" autocomplete="off"></label>
+                            <label for="ranking-weighting">Ponderação das UC<select id="ranking-weighting"><option value="equal">Peso igual · pressuposto</option><option value="hours">Por horas · simulação</option></select></label>
+                        </div>
+                        <p id="ranking-assumption" class="ranking-notice"></p>
+                        <div class="estagio-toolbar"><button id="ranking-export" class="estagio-action estagio-secondary" type="button">Exportar CSV</button><button id="ranking-clear" class="estagio-action estagio-secondary" type="button">Limpar notas da sessão</button></div>
+                        <h3 id="ranking-complete-title" class="font-bold"></h3>
+                        <div id="ranking-complete"></div>
+                        <h3 id="ranking-partial-title" class="font-bold"></h3>
+                        <div id="ranking-partial"></div>
+                        <details><summary>UC e fontes importadas</summary><ul id="ranking-units"></ul></details>
+                    </div>
+                    <details><summary>Como funciona o cálculo</summary>
+                        <p>Seriação académica provisória: não confirma elegibilidade ou colocação. A fórmula curricular usa (0,10 × média geral/científica + 0,55 × média tecnológica) / soma dos pesos das componentes com notas. O estágio não entra neste cálculo.</p>
+                        <p>A ponderação interna das UC não está explicitada nos documentos consultados. Peso igual por UC é um pressuposto; ponderar pelas horas é uma simulação. Confirma com a coordenação antes de usar para seriação oficial.</p>
+                        <p>Contam notas ≥ 9,5 com situação «Aprovado» ou «Equivalência». Só recebem posição os alunos com todas as UC do ficheiro aprovadas. Os restantes aparecem separadamente, com média parcial. Notas em falta não valem zero; empates mantêm a mesma posição. A pesquisa não altera posições e o CSV exporta todos os alunos.</p>
+                        <p>A colocação oficial considera as UC concluídas à data da notificação e exige as condições administrativas, assiduidade e apreciação da coordenação. Estas condições não são verificadas aqui.</p>
+                        <p class="estagio-hint">Fontes do cálculo existente: Programa de Formação CET TEEF 2026/2027, pp. 10, 22, 28–29 e 39; Regulamento de Estágio, pp. 6–7. <a href="./data/estagio/regulamento.pdf#page=6" target="_blank" rel="noopener">Consultar regulamento</a>.</p>
+                    </details>
+                    <details><summary>Como preparar e atualizar o ficheiro</summary><p>Usa o modelo JSON ou o notas.js existente. Em students, identifica cada aluno com id (número em texto) e name. Em units, indica id, title, component (geral_cientifica ou tecnologica), hours, source e results.</p><p>Cada resultado associa o número de aluno a grade (0 a 20, no máximo uma casa decimal, com ponto decimal; ou null) e status. Usa «Aprovado» ou «Equivalência» para aprovações com nota válida. Atualiza a UC existente ao substituir uma pauta, sem duplicar o seu código. Atualiza updatedAt e volta a importar o ficheiro completo.</p><p>O importador lê apenas os dados JSON. Não executa código contido em ficheiros .js. Não é feita leitura automática do disco.</p></details>
+                </div>
+            </details>
+                </div>
+                <div id="estagio-preferences" role="region" aria-labelledby="estagio-preferences-title" hidden class="col-span-3 estagio-box min-w-0">
+                <p class="estagio-hint">Adiciona entidades a partir da lista ou das favoritas e ordena-as. Guardadas neste navegador; não submetem candidatura.</p>
+                <ol id="estagio-preference-list" class="estagio-preference-list"></ol>
+                <button id="estagio-preference-export" type="button" class="estagio-action estagio-secondary" disabled>Exportar preferências</button>
+                <p id="estagio-preference-notice" class="estagio-hint" role="status" aria-live="polite"></p>
+                </div>
+                <div id="estagio-source" role="region" aria-labelledby="estagio-source-title" hidden class="col-span-3 estagio-box min-w-0">
+<p class="estagio-hint">Vagas indicativas, sujeitas a alterações. Confirma a disponibilidade; pode ser necessária entrevista e envio de CV.</p><p class="estagio-hint">☆ Guarda favoritas neste navegador para preparar as quatro preferências. Não submete candidatura.</p><p class="estagio-hint">Localidades conforme a fonte; não equivalem necessariamente a concelhos. Variantes de distrito uniformizadas e três correções assinaladas nos detalhes das entidades.</p><a href="./data/estagio/entidades.pdf" target="_blank" rel="noopener">Consultar lista original (PDF)</a>                </div>
+            </div>
+            <div class="estagio-box space-y-3">
+                <h2 class="font-bold">Filtros</h2>
+                <input type="search" id="estagio-search" aria-label="Pesquisar nome, código ou local" placeholder="Pesquisar nome, código ou local" autocomplete="off">
+                <details id="estagio-filters" class="estagio-filters">
+                    <summary>Mais filtros <span id="estagio-filter-total" class="estagio-hint">· Sem filtros ativos</span></summary>
+                    <div class="space-y-3">
+                <p class="estagio-hint">Seleciona um ou vários distritos e localidades.</p>
+                <div class="estagio-grid">
+                    <details class="estagio-filter"><summary>Distrito / região <span id="estagio-distritos-count">Todos</span></summary><input type="search" data-option-search="distritos" aria-label="Procurar distrito ou região" placeholder="Procurar distrito…"><div id="estagio-distritos" class="estagio-options"></div><p class="estagio-option-empty" hidden>Sem opções encontradas.</p></details>
+                    <details class="estagio-filter"><summary>Localidade <span id="estagio-localidades-count">Todos</span></summary><input type="search" data-option-search="localidades" aria-label="Procurar localidade" placeholder="Procurar localidade…"><div id="estagio-localidades" class="estagio-options"></div><p class="estagio-option-empty" hidden>Sem opções encontradas.</p></details>
+                </div>
+                <div class="estagio-grid">
+                    <label class="block" for="estagio-vagas">Vagas indicativas<select id="estagio-vagas"><option value="all">Todas</option><option value="1">Pelo menos 1</option><option value="2">Pelo menos 2</option><option value="5">Pelo menos 5</option><option value="unknown">Sem número indicado</option></select></label>
+                    <label class="block" for="estagio-sort">Ordenar por<select id="estagio-sort"><option value="district">Distrito e localidade</option><option value="name">Nome da entidade</option><option value="vacancies">Mais vagas</option></select></label>
+                </div>
+                <div class="estagio-toolbar"><label class="estagio-option"><input id="estagio-favoritos" type="checkbox">Só favoritas</label><button id="estagio-clear" class="estagio-action estagio-secondary" type="button">Limpar filtros</button></div>
+                    </div>
+                </details>
+                <div id="estagio-active-filters" class="estagio-chips" aria-label="Filtros selecionados"></div>
+
+                <p id="estagio-storage" role="status" class="text-sm"></p>
+            </div>
+            <p id="estagio-filter-notice" class="estagio-hint" role="status" aria-live="polite" hidden></p>
+            <p id="estagio-count" role="status" aria-live="polite">A carregar entidades…</p>
+            <button type="button" id="estagio-retry" class="estagio-action" hidden>Tentar novamente</button>
+            <div id="estagio-results" class="space-y-2.5"></div>
+            <button type="button" id="estagio-more" class="estagio-action" hidden>Mostrar mais 40 entidades</button>
+        </section>
     </main>
 
     <!-- Barra Fixa no Rodapé - Navegação Principal -->
@@ -543,6 +667,11 @@
             <button onclick="switchMainTab('estudo')" id="nav-tab-estudo" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition touch-active">
                 <i class="fa-solid fa-book-open-reader text-base"></i>
                 <span class="font-bold text-[10px] leading-none">Estudo</span>
+            </button>
+
+            <button onclick="switchMainTab('estagio')" id="nav-tab-estagio" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition touch-active">
+                <i class="fa-solid fa-briefcase text-base"></i>
+                <span class="font-bold text-[10px] leading-none">Estágio</span>
             </button>
 
             <button onclick="switchMainTab('curso')" id="nav-tab-curso" class="flex-1 h-full flex flex-col items-center justify-center gap-0.5 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition touch-active">
@@ -682,6 +811,9 @@
         </div>
     </div>
 
+    <script src="./assets/estagio.js"></script>
+    <script src="./assets/ranking.js"></script>
+    <script src="./assets/ranking-import.js"></script>
     <script src="./assets/uc-registry.js"></script>
     <script src="./assets/study-progress.js"></script>
     <script>
@@ -838,7 +970,7 @@
             renderUcStatus();
         }
 
-        const mainTabsList = ['agenda', 'estudo', 'curso'];
+        const mainTabsList = ['agenda', 'estudo', 'curso', 'estagio'];
 
         function getTabFromHash() {
             const hash = window.location.hash.replace('#', '').toLowerCase();
@@ -1960,6 +2092,7 @@
             const input = document.getElementById('search-input');
             if (!input) return;
 
+            document.getElementById('search-box').classList.toggle('hidden', currentMainTab === 'estagio' || document.getElementById('search-box').classList.contains('hidden'));
             input.placeholder = getCurrentTabSearchPlaceholder();
             input.value = searchQuery;
         }
@@ -1975,6 +2108,7 @@
         }
 
         function toggleSearch() {
+            if (currentMainTab === 'estagio') { document.getElementById('estagio-search').focus(); return; }
             const box = document.getElementById('search-box');
             const input = document.getElementById('search-input');
 
@@ -2122,9 +2256,14 @@
         }
 
         function toggleCourseInfo(button) {
+            toggleInfoGroup(button);
+        }
+
+        function toggleInfoGroup(button) {
             const expanded = button.getAttribute('aria-expanded') !== 'true';
-            for (const id of ['course-contacts-title', 'course-documents-title']) {
-                const heading = document.getElementById(id);
+            const group = button.closest('[data-info-group]');
+            const headings = group ? group.querySelectorAll(':scope > button[aria-controls]') : ['course-contacts-title', 'course-documents-title'].map(id => document.getElementById(id));
+            for (const heading of headings) {
                 const isOpen = heading === button && expanded;
                 heading.setAttribute('aria-expanded', String(isOpen));
                 document.getElementById(heading.getAttribute('aria-controls')).hidden = !isOpen;

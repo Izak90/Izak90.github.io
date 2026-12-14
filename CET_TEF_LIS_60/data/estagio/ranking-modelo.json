@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updatedAt": "Exemplo fictício — substituir pelas pautas",
+  "withinComponentWeighting": "equal",
+  "students": [
+    { "id": "1", "name": "Aluno de exemplo A" },
+    { "id": "2", "name": "Aluno de exemplo B" },
+    { "id": "3", "name": "Aluno de exemplo C" }
+  ],
+  "units": [
+    {
+      "id": "UC_EXEMPLO_1",
+      "title": "UC de exemplo 1",
+      "component": "tecnologica",
+      "hours": 21,
+      "source": "Dados fictícios para demonstrar o formato",
+      "results": {
+        "1": { "grade": 16, "status": "Aprovado" },
+        "2": { "grade": 16, "status": "Equivalência" },
+        "3": { "grade": null, "status": "Faltou ao exame" }
+      }
+    },
+    {
+      "id": "UC_EXEMPLO_2",
+      "title": "UC de exemplo 2",
+      "component": "tecnologica",
+      "hours": 21,
+      "source": "Dados fictícios para demonstrar o formato",
+      "results": {
+        "1": { "grade": 18, "status": "Aprovado" },
+        "2": { "grade": 18, "status": "Aprovado" },
+        "3": { "grade": 12, "status": "Aprovado" }
+      }
+    }
+  ]
+}

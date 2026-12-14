@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cet-tef-v37';
+const CACHE_NAME = 'cet-tef-v42';
 
 const CORE_URLS = [
   './',
@@ -8,6 +8,14 @@ const CORE_URLS = [
 ];
 
 const OPTIONAL_URLS = [
+  './assets/ranking.js',
+  './assets/ranking-import.js',
+  './data/estagio/ranking-modelo.json',
+  './assets/estagio.js',
+  './assets/estagio.css',
+  './data/estagio/entidades.json',
+  './data/estagio/entidades.pdf',
+  './data/estagio/regulamento.pdf',
   './assets/comunicacao/dimensoes.webp',
   './assets/comunicacao/etica.webp',
   './assets/comunicacao/arco.webp',
