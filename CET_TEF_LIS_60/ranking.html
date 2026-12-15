@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-PT">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ranking — CET TEEF LIS 60</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.6 system-ui,sans-serif;background:#f1f5f9;color:#0f172a}*{box-sizing:border-box}body{margin:0}main{max-width:1280px;margin:auto;padding:28px 20px 70px}h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2}h2{font-size:1.25rem;margin-top:30px}.muted,small{color:#475569}small{display:block;font-weight:400}.panel{padding:18px;border:1px solid #cbd5e1;border-radius:14px;background:#fff;margin:18px 0}.notice{border-left:4px solid #b45309;background:#fffbeb}.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:end}label{display:block;font-size:.875rem;font-weight:600}input[type=search],select,button{font:inherit;padding:10px 12px;border:1px solid #94a3b8;border-radius:8px;max-width:100%}button{cursor:pointer;background:#1d4ed8;color:#fff;border-color:#1d4ed8}button:disabled{opacity:.5;cursor:default}input[type=search]{width:280px}.stats{display:flex;flex-wrap:wrap;gap:12px}.stats span{background:#e2e8f0;border-radius:10px;padding:12px 18px}.scroll{overflow:auto;max-width:100%;border:1px solid #cbd5e1;border-radius:12px}table{border-collapse:collapse;width:100%;font-size:.875rem}th,td{text-align:left;padding:12px;border-bottom:1px solid #cbd5e1;vertical-align:top}thead{background:#e2e8f0}caption{text-align:left;padding:12px;font-weight:700}th[scope=row]{min-width:210px}details summary{font-weight:700;cursor:pointer}code{overflow-wrap:anywhere}#error{background:#fee2e2;color:#991b1b;border:1px solid #ef4444;padding:16px;border-radius:10px}p,li{overflow-wrap:anywhere}[hidden]{display:none!important}:focus-visible{outline:3px solid #2563eb;outline-offset:3px}@media(prefers-color-scheme:dark){:root{background:#0f172a;color:#e2e8f0}.panel{background:#172033;border-color:#475569}.notice{background:#422006}.muted,small{color:#cbd5e1}.stats span,thead{background:#273449}th,td,.scroll{border-color:#475569}#error{background:#450a0a;color:#fecaca}}@media print{.controls,#load-status{display:none}.scroll{overflow:visible}main{max-width:none;padding:0}body{font-size:11px}}
+</style><script src="./ranking/ranking.js"></script></head>
+<body><main>
+<p class="muted">CET TEEF LIS 60</p><h1>Ranking provisório para estágio</h1>
+<p>O cálculo é atualizado a partir do ficheiro <code>ranking/notas.js</code>. Basta guardar as alterações nesse ficheiro; com a atualização automática ativa, a página volta a lê-lo a cada 5 segundos.</p>
+<div class="panel notice"><strong>Seriação académica provisória.</strong> Não confirma elegibilidade ou colocação. As novas pautas alteram o conjunto de UC considerado; faltas e notas em falta não valem zero.</div>
+<div class="panel controls">
+<button id="reload" type="button">Reler ficheiro</button>
+<label><input id="automatic" type="checkbox" checked> Atualização automática</label>
+<label>Ponderação dentro de cada componente<select id="weighting"><option value="equal">Peso igual por UC — pressuposto</option><option value="hours">Peso pelas horas — simulação</option></select></label>
+<label>Pesquisar aluno<input id="search" type="search" placeholder="Nome ou número"></label>
+<button id="export" type="button" disabled>Exportar CSV</button>
+</div>
+<p id="load-status" class="muted" role="status" aria-live="polite">A ler notas.js…</p>
+<p id="error" role="alert" hidden></p>
+<div id="results" hidden>
+<div id="stats" class="stats"></div>
+<p id="assumption" class="panel notice"></p>
+<details class="panel"><summary>Fórmula e limites do cálculo</summary>
+<p>O programa, p. 39, define a nota final como <strong>0,10 × CFGC + 0,55 × CFT + 0,35 × CFCT</strong>. O regulamento de estágio, p. 7, prevê a média ponderada das UC concluídas na data da notificação das colocações. Aqui a média curricular é normalizada pelas componentes disponíveis: <strong>(0,10 × média geral/científica + 0,55 × média tecnológica) / soma dos pesos das componentes com notas</strong>. O estágio não entra nesta seriação.</p>
+<p>Os documentos consultados não especificam a ponderação interna das UC em cada componente. O modo «Peso igual por UC» usa a média simples das UC aprovadas; o modo por horas permite comparar o resultado. Ambos são pressupostos até confirmação pela coordenação. Nas quatro pautas iniciais todas as UC são tecnológicas e têm 21 horas, pelo que os dois modos dão o mesmo resultado.</p>
+<p>Contam apenas notas ≥ 9,5 com situação «Aprovado» ou «Equivalência». A primeira tabela inclui alunos com todas as UC deste ficheiro aprovadas; os restantes aparecem separadamente, sem posição comparável. A média parcial destes alunos usa apenas as suas UC aprovadas. Empates mantêm a mesma posição; a ordem pelo número de aluno dentro de um empate não constitui desempate. O cálculo compara frações exatas; a apresentação usa três casas decimais.</p>
+<p>As condições de acesso incluem aprovação em pelo menos 70% das UC concluídas à data da colocação, assiduidade, apreciação positiva da coordenação e ausência de prestações pendentes (regulamento, pp. 6–7). Este ficheiro não confirma essas condições nem contém preferências ou vagas das entidades.</p>
+</details>
+<details class="panel"><summary>UC e pautas consideradas</summary><ul id="units"></ul></details>
+<h2 id="complete-title"></h2><div id="complete"></div>
+<h2 id="partial-title"></h2><div id="partial"></div>
+</div>
+<details class="panel"><summary>Como acrescentar uma pauta</summary>
+<ol><li>Abra <code>notas.js</code> num editor de texto.</li><li>Acrescente uma entrada à lista <code>units</code>, com código, nome, componente, horas e os resultados da nova UC. Adicione a <code>students</code> os alunos novos, identificados pelo número.</li><li>Use <code>grade: null</code> quando não existe nota. Só «Aprovado» e «Equivalência», com nota válida, entram na média. Use ponto decimal nos números, por exemplo <code>17.5</code>.</li><li>Atualize <code>updatedAt</code>, guarde e mantenha esta página aberta. Ao substituir uma pauta por uma versão mais recente, atualize a entrada da mesma UC e os seus resultados.</li></ol>
+<p>Para abrir a partir do disco, mantenha <code>ranking.html</code> junto da pasta <code>ranking</code>. A página e os ficheiros dessa pasta estão incluídos no repositório. A página só lê o ficheiro de notas; não o altera.</p>
+</details>
+</main>
+<script>
+'use strict';
+let dataset = null, computed = null, fingerprint = '', busy = false, modeChanged = false;
+const $ = id => document.getElementById(id);
+const number = value => value === undefined || value === null ? '—' : value.toLocaleString('pt-PT',{minimumFractionDigits:3,maximumFractionDigits:3});
+function node(tag,text){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;return el;}
+function showError(message){dataset=null;computed=null;fingerprint='';$('error').textContent=message;$('error').hidden=false;$('results').hidden=true;$('export').disabled=true;}
+function table(rows, caption){
+  const region=node('div');region.className='scroll';region.tabIndex=0;region.setAttribute('role','region');region.setAttribute('aria-label',caption);
+  const table=node('table');table.append(node('caption',caption));
+  const head=node('thead'),header=node('tr');
+  ['Pos.','Aluno',...dataset.units.map(u=>u.title),'UC aprovadas','Geral/científica','Tecnológica','Média'].forEach(text=>{const th=node('th',text);th.scope='col';header.append(th);});head.append(header);table.append(head);
+  const body=node('tbody');
+  for(const row of rows){const tr=node('tr');tr.append(node('td',row.position??'—'));const name=node('th',row.name);name.scope='row';name.append(node('small','N.º '+row.id));tr.append(name);
+    for(const {result} of row.records){const td=node('td',result.grade===null?'—':result.grade.toLocaleString('pt-PT'));td.append(node('small',result.status));tr.append(td);}
+    tr.append(node('td',row.completed+'/'+dataset.units.length),node('td',number(row.componentMeans.geral_cientifica)),node('td',number(row.componentMeans.tecnologica)),node('td',number(row.average)));body.append(tr);
+  }
+  table.append(body);region.append(table);return region;
+}
+function render(){
+  if(!dataset)return;
+  computed=LocalRanking.calculate(dataset,$('weighting').value);
+  const query=$('search').value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  const matches=row=>(row.name+' '+row.id).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().includes(query);
+  const complete=computed.complete.filter(matches),partial=computed.partial.filter(matches);
+  $('stats').replaceChildren(...[dataset.units.length+' UC com pauta',dataset.students.length+' alunos',computed.complete.length+' com todas as UC aprovadas',computed.partial.length+' com dados incompletos'].map(text=>node('span',text)));
+  $('assumption').textContent=$('weighting').value==='equal'?'Ponderação interna assumida: peso igual por UC. Os pesos das componentes são 10% e 55%, normalizados pelas componentes disponíveis. Confirme a ponderação interna com a coordenação antes de usar para seriação oficial.':'Simulação por horas: cada média de componente pondera as UC pelas horas do programa. Esta ponderação interna não está confirmada nos documentos consultados.';
+  $('units').replaceChildren(...dataset.units.map(u=>node('li',u.id+' · '+u.title+' · '+LocalRanking.componentLabels[u.component]+' · '+u.hours+' h · '+(u.source||'Fonte não indicada'))));
+  $('complete-title').textContent='Ordenação provisória — '+complete.length+' de '+computed.complete.length+' alunos';
+  $('partial-title').textContent='Sem posição comparável — '+partial.length+' de '+computed.partial.length+' alunos';
+  $('complete').replaceChildren(complete.length?table(complete,'Alunos com todas as UC do ficheiro aprovadas'):node('p','Nenhum aluno corresponde aos critérios.'));
+  $('partial').replaceChildren(partial.length?table(partial,'Dados incompletos ou UC por concluir; médias parciais'):node('p','Nenhum aluno nesta lista.'));
+  $('error').hidden=true;$('results').hidden=false;$('export').disabled=false;
+}
+async function load(){
+  if(busy)return;busy=true;$('reload').disabled=true;
+  const script=document.createElement('script');
+  try{
+    globalThis.NOTAS_ESTAGIO=undefined;
+    await new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('A leitura do ficheiro excedeu 5 segundos.')),5000);script.onload=()=>{clearTimeout(timeout);resolve();};script.onerror=()=>{clearTimeout(timeout);reject(new Error('Não foi possível ler ranking/notas.js. Confirme que a pasta ranking está junto desta página.'));};script.src='./ranking/notas.js?leitura='+Date.now();document.head.append(script);});
+    const next=LocalRanking.validate(globalThis.NOTAS_ESTAGIO),nextFingerprint=JSON.stringify(next);
+    if(nextFingerprint!==fingerprint){dataset=next;fingerprint=nextFingerprint;if(!modeChanged)$('weighting').value=dataset.withinComponentWeighting;render();}
+    $('load-status').textContent='Última leitura: '+new Date().toLocaleTimeString('pt-PT')+' · Data indicada no ficheiro: '+(dataset.updatedAt||'não indicada')+' · '+($('automatic').checked?'Atualização a cada 5 segundos':'Atualização automática pausada');
+  }catch(error){showError('Ficheiro inválido ou indisponível. '+error.message);$('load-status').textContent='Não foi possível calcular com o ficheiro atual.';}
+  finally{script.remove();busy=false;$('reload').disabled=false;}
+}
+$('reload').addEventListener('click',load);
+$('search').addEventListener('input',render);
+$('weighting').addEventListener('change',()=>{modeChanged=true;render();});
+$('automatic').addEventListener('change',load);
+window.addEventListener('focus',()=>{if($('automatic').checked)load();});
+setInterval(()=>{if($('automatic').checked)load();},5000);
+$('export').addEventListener('click',()=>{
+  if(!computed)return;
+  const rows=[['Posição provisória','Número','Nome',...dataset.units.map(u=>u.title),'UC aprovadas','Média',...dataset.units.map(u=>u.title+' — situação'),'Ponderação interna'],...[...computed.complete,...computed.partial].map(r=>[r.position??'',r.id,r.name,...r.records.map(({result})=>result.grade===null?'':String(result.grade).replace('.',',')),r.completed,number(r.average),...r.records.map(({result})=>result.status),$('weighting').value])];
+  const csv='\ufeff'+rows.map(row=>row.map(cell=>'"'+String(cell).replace(/"/g,'""')+'"').join(';')).join('\r\n');
+  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),a=node('a');a.href=url;a.download='ranking-estagio-local.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+load();
+</script></body></html>

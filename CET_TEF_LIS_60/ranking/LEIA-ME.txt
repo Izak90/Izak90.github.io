@@ -1,0 +1,51 @@
+RANKING LOCAL — CET TEEF LIS 60
+
+Abra ../ranking.html com Chrome ou Edge, por duplo clique, na raiz de CET_TEF_LIS_60. Não precisa de servidor nem Internet.
+
+A página lê notas.js ao abrir e, enquanto estiver aberta, a cada 5 segundos. No separador em segundo plano o navegador pode atrasar esse intervalo; ao voltar à janela a leitura é repetida. Também pode usar «Reler ficheiro».
+
+ATUALIZAÇÃO DE UMA PAUTA
+1. Abra notas.js no VS Code ou noutro editor de texto.
+2. Na lista units acrescente a nova UC: id (código único), title, component (geral_cientifica ou tecnologica), hours, source e results.
+3. results associa o número de aluno (texto) a grade (número de 0 a 20, até uma casa decimal, com ponto decimal; ou null) e status (situação na pauta).
+4. Em students acrescente novos alunos quando necessário, com id e name. Use sempre o número para unir pautas, mesmo quando os nomes têm grafias diferentes.
+5. Se for uma nova versão da pauta da mesma UC, substitua os seus resultados; não duplique o código da UC.
+6. Atualize updatedAt e guarde. A página recalcula automaticamente. Não precisa de a regenerar.
+
+EXEMPLO DE ENTRADA EM units
+{
+  "id": "UC02022",
+  "title": "Fisiologia do Exercício",
+  "component": "geral_cientifica",
+  "hours": 41,
+  "source": "Nome da pauta final.pdf",
+  "results": {
+    "16323": { "grade": 17.5, "status": "Aprovado" },
+    "17654": { "grade": null, "status": "Faltou ao exame" }
+  }
+}
+
+Não apague globalThis.NOTAS_ESTAGIO = no início, nem o ponto e vírgula final. Separe entradas por vírgulas. notas.js contém os dados, não o ranking calculado. O ficheiro é JavaScript para poder ser lido diretamente de disco sem as restrições de leitura JSON do navegador; edite apenas os dados e use ficheiros da sua confiança.
+
+CÁLCULO
+As quatro pautas iniciais são PEVS, CF, PedEx e PSIEX. 49 alunos, 28 com as quatro UC aprovadas e 21 sem posição comparável. Equivalências com nota explícita contam; faltas, reprovações e notas em branco não entram na média. Só recebem posição os alunos com todas as UC presentes no ficheiro aprovadas. Os restantes mantêm notas e médias parciais visíveis.
+
+Pesos das componentes do programa: geral/científica 0,10; tecnológica 0,55; estágio 0,35. Esta seriação usa apenas as componentes curriculares disponíveis e normaliza os pesos: (0,10 × média geral/científica + 0,55 × média tecnológica) / soma dos pesos disponíveis. Não introduza o estágio no ficheiro de seriação.
+
+A ponderação das UC dentro de cada componente não é explicitada nos documentos consultados. Por defeito assume-se peso igual por UC (withinComponentWeighting: "equal"). O seletor permite simular a ponderação por horas ("hours"). Nas quatro pautas iniciais os dois modos coincidem porque são todas da mesma componente e têm 21 horas. Confirme este pressuposto com a coordenação antes de usar novas pautas para seriação oficial.
+
+Empates usam a mesma posição, comparando frações exatas. Não há desempate inventado. As posições não mudam quando pesquisa um aluno. O CSV exporta todos os alunos do ficheiro, com as notas e situações, independentemente da pesquisa.
+
+FONTES
+Programa de Formação CET TEEF 2026/2027: pp. 10 (componentes e horas), 22 (aprovação ≥ 9,5), 28–29 (acesso/seriação), 39 (pesos).
+Regulamento de Estágio CET TEEF 2026/2027: pp. 6–7 (condições de acesso/seriação).
+Pautas finais da turma CET LIS 60, disponíveis em 13/12/2026.
+
+Não se confirma elegibilidade administrativa, assiduidade, pagamentos, apreciação da coordenação, preferências ou vagas. A ordenação oficial usa as UC concluídas à data da notificação das colocações.
+
+PRIVACIDADE E LOCALIZAÇÃO
+Esta pasta está em CET_TEF_LIS_60/ranking/ e está incluída no Git, com ranking.js e notas.js. A página está em CET_TEF_LIS_60/ranking.html e lê ranking/notas.js; não modifica os seus ficheiros. Mantenha ranking.html junto da pasta ranking. Ao publicar o repositório, os nomes e notas deste ficheiro também ficam disponíveis.
+
+ATUALIZAÇÃO 15/12/2026
+Integrada a pauta de Ética (UC02033): 50 alunos, cinco UC, 27 com todas aprovadas e 23 parciais. Os totais acima relativos às quatro pautas iniciais são históricos.
+Ética: 21 horas assumidas seguindo as restantes UC teóricas; confirmar no programa. O modo por defeito com peso igual por UC não depende das horas.
