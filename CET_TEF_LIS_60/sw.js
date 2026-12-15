@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cet-tef-v44';
+const CACHE_NAME = 'cet-tef-v45';
 
 const CORE_URLS = [
   './',

@@ -520,6 +520,12 @@
                     <button type="button" onclick="setCourseAssessmentFilter('theoretical')" id="course-assessment-theoretical" aria-pressed="false" class="course-assessment-filter px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 text-xs">Teóricas</button>
                     <button type="button" onclick="setCourseAssessmentFilter('practical')" id="course-assessment-practical" aria-pressed="false" class="course-assessment-filter px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 text-xs">Práticas</button>
                 </div>
+                <div class="flex flex-wrap gap-2 mb-3" role="group" aria-label="Filtrar UC por publicação de notas">
+                    <button type="button" onclick="setCourseGradesFilter('all')" id="course-grades-all" aria-pressed="true" class="course-grades-filter px-3 py-2 rounded-xl bg-blue-600 text-white font-bold text-xs">Todas as notas</button>
+                    <button type="button" onclick="setCourseGradesFilter('published')" id="course-grades-published" aria-pressed="false" class="course-grades-filter px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 text-xs">Com notas</button>
+                    <button type="button" onclick="setCourseGradesFilter('missing')" id="course-grades-missing" aria-pressed="false" class="course-grades-filter px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 text-xs">Sem notas</button>
+                </div>
+                <p class="mb-3 text-[10px] text-slate-500 dark:text-slate-400">Com notas: UC com pauta disponível na app. Sem notas: UC sem pauta disponível, incluindo as ainda não avaliadas.</p>
                 <div class="flex items-center justify-between mb-3">
                     <span id="uc-list-title" class="font-black text-xs text-slate-800 dark:text-slate-200 uppercase tracking-wider">
                         Lista de UC
@@ -953,6 +959,23 @@
         let activeStudyFilter = 'unfinished';
         let activeAssessmentFilter = 'all';
         let courseAssessmentFilter = 'all';
+        let courseGradesFilter = 'all';
+
+        function matchesCourseGrades(name) {
+            const published = Boolean((moduleConfig[name] || {}).resultsPdf);
+            return courseGradesFilter === 'all' || (courseGradesFilter === 'published' ? published : !published);
+        }
+
+        function setCourseGradesFilter(filter) {
+            if (!['all', 'published', 'missing'].includes(filter)) return;
+            courseGradesFilter = filter;
+            document.querySelectorAll('.course-grades-filter').forEach(button => {
+                const selected = button.id === `course-grades-${filter}`;
+                button.setAttribute('aria-pressed', String(selected));
+                button.className = 'course-grades-filter px-3 py-2 rounded-xl text-xs ' + (selected ? 'bg-blue-600 text-white font-bold' : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300');
+            });
+            renderUcStatus();
+        }
 
         function matchesCourseAssessment(name) {
             const theoretical = Boolean(simulatorUrls[name]);
@@ -1630,7 +1653,7 @@
             const listEl = document.getElementById('uc-items-list');
             const { completed, inProgress, pending } = getCategorizedUCs();
             let allSorted = [...completed, ...inProgress, ...pending].sort((a, b) => a.sortDate.localeCompare(b.sortDate));
-            allSorted = allSorted.filter(item => matchesCourseAssessment(item.name));
+            allSorted = allSorted.filter(item => matchesCourseAssessment(item.name) && matchesCourseGrades(item.name));
 
             if (searchQuery.trim()) {
                 const q = searchQuery.trim().toLocaleLowerCase('pt-PT');
@@ -1699,7 +1722,7 @@
             const listEl = document.getElementById('uc-items-list');
             const { completed, inProgress, pending } = getCategorizedUCs();
             let items = type === 'completed' ? completed : (type === 'progress' ? inProgress : pending);
-            items = items.filter(item => matchesCourseAssessment(item.name));
+            items = items.filter(item => matchesCourseAssessment(item.name) && matchesCourseGrades(item.name));
 
             if (searchQuery.trim()) {
                 const q = searchQuery.trim().toLocaleLowerCase('pt-PT');
