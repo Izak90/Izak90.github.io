@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cet-tef-v45';
+const CACHE_NAME = 'cet-tef-v46';
 
 const CORE_URLS = [
   './',
@@ -31,6 +31,7 @@ const OPTIONAL_URLS = [
   './data/pautas/PautaFinal_PEVS_CET_LIS_60.pdf',
   './data/pautas/PautaFinal_PSIEX_CET_LIS_60.pdf',
   './data/pautas/PautaFinal_PedEx_CET_LIS_60.pdf',
+  './data/pautas/PautaFinal_EDF_CET_LIS_60.pdf',
   './assets/uc-registry.js',
   './assets/app.css',
   './assets/study.css',

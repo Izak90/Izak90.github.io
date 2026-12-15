@@ -8,6 +8,7 @@ old.studyCenterUrls['Fisiologia do Exercício']='./centro_estudo/fe_resumo.html'
 for(const [map,suffix] of [['studyCenterUrls','resumo'],['studyCenterTrainingUrls','treino'],['studyCenterSimulatorUrls','simulador']])old[map]['Comunicação no Fitness']=`./centro_estudo/comunicacao-no-fitness_${suffix}.html`;
 for(const [map,suffix] of [['studyCenterUrls','resumo'],['studyCenterTrainingUrls','treino'],['studyCenterSimulatorUrls','simulador']])old[map]['Ética e Deontologia no Fitness']=`./centro_estudo/etica-e-deontologia-no-fitness_${suffix}.html`;
 old.moduleConfig['Ética e Deontologia no Fitness'].trainer='José Júlio Vale Castro';
+old.moduleConfig['Ética e Deontologia no Fitness'].resultsPdf='./data/pautas/PautaFinal_EDF_CET_LIS_60.pdf';
 for(const [map,suffix] of [['studyCenterUrls','resumo'],['studyCenterTrainingUrls','treino'],['studyCenterSimulatorUrls','simulador']])old[map]['Marketing no Fitness']=`./centro_estudo/marketing-no-fitness_${suffix}.html`;
 old.moduleConfig['Aulas de Grupo'].trainer='António Silva, Orlanda Máximo, David Brás, e Paulo Fischer';
 old.moduleConfig['Coaching no Fitness'].trainer='Ricardo Costa e Hugo Zegre';

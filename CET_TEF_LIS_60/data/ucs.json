@@ -218,6 +218,7 @@
     {
       "slug": "etica-e-deontologia-no-fitness",
       "title": "Ética e Deontologia no Fitness",
+      "resultsPdf": "./data/pautas/PautaFinal_EDF_CET_LIS_60.pdf",
       "order": 8,
       "summary": "./centro_estudo/etica-e-deontologia-no-fitness_resumo.html",
       "training": "./centro_estudo/etica-e-deontologia-no-fitness_treino.html",
