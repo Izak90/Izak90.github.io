@@ -1355,6 +1355,24 @@
         /* ----------------------------------------------------
            CENTRO DE ESTUDO
         ----------------------------------------------------- */
+        function gradeDeadlineBadge(ucName) {
+            const exams = rawSchedule.filter(event => event.module === ucName && event.type === 'exame' && !event.pending);
+            const lastExam = exams.reduce((last, event) => !last || event.date > last.date ? event : last, null);
+            if (!lastExam || lastExam.date >= simulatedDateISO) return '';
+            const published = Boolean((moduleConfig[ucName] || {}).resultsPdf);
+            const deadline = new Date(lastExam.date + 'T00:00:00Z');
+            deadline.setUTCDate(deadline.getUTCDate() + 21);
+            const days = Math.round((deadline.getTime() - Date.parse(simulatedDateISO + 'T00:00:00Z')) / 86400000);
+            const label = published ? 'Notas publicadas' : days < 0
+                ? `Fora do prazo · ${-days} ${days === -1 ? 'dia' : 'dias'} de atraso`
+                : days === 0 ? 'Dentro do prazo · Prazo termina hoje'
+                : `Dentro do prazo · ${days === 1 ? 'Falta 1 dia' : `Faltam ${days} dias`}`;
+            const colors = published ? 'text-emerald-700 dark:text-emerald-300' : days < 0
+                ? 'text-rose-700 dark:text-rose-300' : 'text-amber-800 dark:text-amber-300';
+            const detail = published ? '' : `<span class="block text-slate-500 dark:text-slate-400">Prazo das notas: ${formatIsoToDMY(deadline.toISOString().slice(0, 10))} (3 semanas após a avaliação)</span>`;
+            return `<div class="mt-1 text-[10px] ${colors}"><span class="font-bold">${label}</span>${detail}</div>`;
+        }
+
         function assessmentBadge(ucName) {
             const theoretical = Boolean(simulatorUrls[ucName]);
             const colors = theoretical
@@ -1505,7 +1523,7 @@
                                 <h3 class="font-extrabold text-sm text-slate-900 dark:text-white leading-snug mt-1">
                                     ${item.name}
                                 </h3>
-                                <div class="mt-1">${assessmentBadge(item.name)}</div>
+                                <div class="mt-1">${assessmentBadge(item.name)}</div>${gradeDeadlineBadge(item.name)}
                                 <p class="text-[10px] text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
                                     ${item.ready ? 'Conteúdos de estudo disponíveis para esta UC.' : 'Conteúdos de estudo ainda por adicionar.'}
                                 </p>
@@ -1653,7 +1671,7 @@
                         <div class="flex items-start justify-between gap-2">
                             <div>
                                 <div class="font-bold text-xs text-slate-900 dark:text-white">${item.name}</div>
-                                <div class="mt-1">${assessmentBadge(item.name)}</div>
+                                <div class="mt-1">${assessmentBadge(item.name)}</div>${gradeDeadlineBadge(item.name)}
                                 <div class="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5">${item.startDate ? 'Iniciada em ' + item.startDate : (item.endDate ? 'Concluído em ' + item.endDate : item.note || '')}</div>
                             </div>
                             <span class="px-2 py-0.5 rounded text-[9px] font-black border ${badgeClass} shrink-0">${badgeStatus}</span>
@@ -1721,7 +1739,7 @@
                             <div class="flex items-start justify-between gap-2">
                                 <div>
                                     <div class="font-bold text-xs text-slate-900 dark:text-white">${item.name}</div>
-                                <div class="mt-1">${assessmentBadge(item.name)}</div>
+                                <div class="mt-1">${assessmentBadge(item.name)}</div>${gradeDeadlineBadge(item.name)}
                                     <div class="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5">${item.startDate ? 'Iniciada em ' + item.startDate : (item.endDate ? 'Concluído em ' + item.endDate : item.note || '')}</div>
                                 </div>
                                 <span class="px-2 py-0.5 rounded text-[9px] font-black border ${badgeClass} shrink-0">${badgeStatus}</span>
